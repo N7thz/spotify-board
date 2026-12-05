@@ -1,0 +1,4942 @@
+{
+  "generated_at": "2026-12-04T23:53:49.082Z",
+  "ranges": {
+    "short_term": [
+      {
+        "rank": 1,
+        "track": "Tudo Mudou Depois do Show da Lauryn",
+        "album": {
+          "id": "1X1l368U6GH4EJNyTiCcG4",
+          "name": "Tudo Mudou Depois do Show da Lauryn",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2026-09-07",
+          "url": "https://open.spotify.com/album/1X1l368U6GH4EJNyTiCcG4",
+          "image": "https://i.scdn.co/image/ab67616d0000b2732d1173fc03f6d0fb47e7d881",
+          "artists": [
+            "Jotapê",
+            "Torelli"
+          ]
+        }
+      },
+      {
+        "rank": 2,
+        "track": "Malefícios do Dinheiro - Ao Vivo no SALA",
+        "album": {
+          "id": "4keceXyeWUHUISTQ3cDgyS",
+          "name": "LEALL Ao Vivo no SALA",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-10-29",
+          "url": "https://open.spotify.com/album/4keceXyeWUHUISTQ3cDgyS",
+          "image": "https://i.scdn.co/image/ab67616d0000b27305c9821fd1e9851c3208e098",
+          "artists": [
+            "LEALL",
+            "Podpah Records"
+          ]
+        }
+      },
+      {
+        "rank": 3,
+        "track": "Chorei Afinadin",
+        "album": {
+          "id": "3IMZzWMHzYfFnfbZledbmd",
+          "name": "Chorei Afinadin",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2026-09-07",
+          "url": "https://open.spotify.com/album/3IMZzWMHzYfFnfbZledbmd",
+          "image": "https://i.scdn.co/image/ab67616d0000b273356abd98040861c364df459c",
+          "artists": [
+            "Jotapê",
+            "Ananda",
+            "Kawe",
+            "Barretinho"
+          ]
+        }
+      },
+      {
+        "rank": 4,
+        "track": "Ensinamentos de Mama",
+        "album": {
+          "id": "4WbSGzf675SeLfEy0VgQQs",
+          "name": "Ensinamentos de Mama",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2026-09-07",
+          "url": "https://open.spotify.com/album/4WbSGzf675SeLfEy0VgQQs",
+          "image": "https://i.scdn.co/image/ab67616d0000b273c3174fbd08a215eee07811f3",
+          "artists": [
+            "Jotapê",
+            "T-Rex",
+            "Kawe",
+            "Barretinho"
+          ]
+        }
+      },
+      {
+        "rank": 5,
+        "track": "Dom ou Maldição¿",
+        "album": {
+          "id": "3HbGTHcZSFii5wcaI3maNn",
+          "name": "Dom ou Maldição¿",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2026-09-07",
+          "url": "https://open.spotify.com/album/3HbGTHcZSFii5wcaI3maNn",
+          "image": "https://i.scdn.co/image/ab67616d0000b273859cf84c1507d08dc664093f",
+          "artists": [
+            "Jotapê",
+            "Barretinho",
+            "Torelli",
+            "Lucca Sayao"
+          ]
+        }
+      },
+      {
+        "rank": 6,
+        "track": "Inteligência Marginal 3 - Mais um Silva",
+        "album": {
+          "id": "0bNeY0HEl8SqIJ3Xjg6ShX",
+          "name": "Inteligência Marginal 3 - Mais um Silva",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2026-08-20",
+          "url": "https://open.spotify.com/album/0bNeY0HEl8SqIJ3Xjg6ShX",
+          "image": "https://i.scdn.co/image/ab67616d0000b2738dd07e82c58c472d10342fa3",
+          "artists": [
+            "UCLÃ",
+            "Duzz",
+            "NOG",
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 7,
+        "track": "Confusão",
+        "album": {
+          "id": "2a0EEAPuWlBXV80ypP6Nv8",
+          "name": "Confusão",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2026-09-06",
+          "url": "https://open.spotify.com/album/2a0EEAPuWlBXV80ypP6Nv8",
+          "image": "https://i.scdn.co/image/ab67616d0000b273999b661cf5da37ca496ab9e4",
+          "artists": [
+            "Jotapê",
+            "Nenny",
+            "Barretinho"
+          ]
+        }
+      },
+      {
+        "rank": 8,
+        "track": "Quarto de Despejo - Ao Vivo no SALA",
+        "album": {
+          "id": "4keceXyeWUHUISTQ3cDgyS",
+          "name": "LEALL Ao Vivo no SALA",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-10-29",
+          "url": "https://open.spotify.com/album/4keceXyeWUHUISTQ3cDgyS",
+          "image": "https://i.scdn.co/image/ab67616d0000b27305c9821fd1e9851c3208e098",
+          "artists": [
+            "LEALL",
+            "Podpah Records"
+          ]
+        }
+      },
+      {
+        "rank": 9,
+        "track": "SUA FAVORITA",
+        "album": {
+          "id": "3qbfxWGIF45fv8btLzrsDR",
+          "name": "FREQUÊNCIA LUNAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-05-28",
+          "url": "https://open.spotify.com/album/3qbfxWGIF45fv8btLzrsDR",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a9ddb70d995c3045551e07c3",
+          "artists": [
+            "BUDAH"
+          ]
+        }
+      },
+      {
+        "rank": 10,
+        "track": "ai se eu te amasse",
+        "album": {
+          "id": "49JyCnJ8tLd0CJ4Lrm2ZzB",
+          "name": "ai se eu te amasse",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2026-09-30",
+          "url": "https://open.spotify.com/album/49JyCnJ8tLd0CJ4Lrm2ZzB",
+          "image": "https://i.scdn.co/image/ab67616d0000b2736442c759e490e60a396a813a",
+          "artists": [
+            "Apollo",
+            "Pelé MilFlows"
+          ]
+        }
+      },
+      {
+        "rank": 11,
+        "track": "INTRO - Uma conversa com o Diabo",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 12,
+        "track": "Vivência Maldita - Ao Vivo no SALA",
+        "album": {
+          "id": "4keceXyeWUHUISTQ3cDgyS",
+          "name": "LEALL Ao Vivo no SALA",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-10-29",
+          "url": "https://open.spotify.com/album/4keceXyeWUHUISTQ3cDgyS",
+          "image": "https://i.scdn.co/image/ab67616d0000b27305c9821fd1e9851c3208e098",
+          "artists": [
+            "LEALL",
+            "Podpah Records"
+          ]
+        }
+      },
+      {
+        "rank": 13,
+        "track": "Onde que Nós Taria? - Ao Vivo no SALA",
+        "album": {
+          "id": "4keceXyeWUHUISTQ3cDgyS",
+          "name": "LEALL Ao Vivo no SALA",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-10-29",
+          "url": "https://open.spotify.com/album/4keceXyeWUHUISTQ3cDgyS",
+          "image": "https://i.scdn.co/image/ab67616d0000b27305c9821fd1e9851c3208e098",
+          "artists": [
+            "LEALL",
+            "Podpah Records"
+          ]
+        }
+      },
+      {
+        "rank": 14,
+        "track": "Posso Mudar Meu Destino - Ao Vivo no SALA",
+        "album": {
+          "id": "4keceXyeWUHUISTQ3cDgyS",
+          "name": "LEALL Ao Vivo no SALA",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-10-29",
+          "url": "https://open.spotify.com/album/4keceXyeWUHUISTQ3cDgyS",
+          "image": "https://i.scdn.co/image/ab67616d0000b27305c9821fd1e9851c3208e098",
+          "artists": [
+            "LEALL",
+            "Podpah Records"
+          ]
+        }
+      },
+      {
+        "rank": 15,
+        "track": "Pela Minha Área - Ao Vivo no SALA",
+        "album": {
+          "id": "4keceXyeWUHUISTQ3cDgyS",
+          "name": "LEALL Ao Vivo no SALA",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-10-29",
+          "url": "https://open.spotify.com/album/4keceXyeWUHUISTQ3cDgyS",
+          "image": "https://i.scdn.co/image/ab67616d0000b27305c9821fd1e9851c3208e098",
+          "artists": [
+            "LEALL",
+            "Podpah Records"
+          ]
+        }
+      },
+      {
+        "rank": 16,
+        "track": "Era Digital - Ao Vivo no SALA",
+        "album": {
+          "id": "4keceXyeWUHUISTQ3cDgyS",
+          "name": "LEALL Ao Vivo no SALA",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-10-29",
+          "url": "https://open.spotify.com/album/4keceXyeWUHUISTQ3cDgyS",
+          "image": "https://i.scdn.co/image/ab67616d0000b27305c9821fd1e9851c3208e098",
+          "artists": [
+            "LEALL",
+            "Podpah Records"
+          ]
+        }
+      },
+      {
+        "rank": 17,
+        "track": "TODOS ESSES MANOS",
+        "album": {
+          "id": "1isEZTDWqASfLOXpzAWVlA",
+          "name": "ESSÊNCIA DE RISCO",
+          "type": "album",
+          "total_tracks": 18,
+          "release_date": "2026-10-02",
+          "url": "https://open.spotify.com/album/1isEZTDWqASfLOXpzAWVlA",
+          "image": "https://i.scdn.co/image/ab67616d0000b27323941484192e290cc3fd3481",
+          "artists": [
+            "Niink",
+            "Supernova Ent"
+          ]
+        }
+      },
+      {
+        "rank": 18,
+        "track": "3AM (PXT4 RASA) - Remix",
+        "album": {
+          "id": "1acHuLX2pd5QNZ46ZvHD8r",
+          "name": "3AM (PXT4 RASA) [Remix]",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2023-04-21",
+          "url": "https://open.spotify.com/album/1acHuLX2pd5QNZ46ZvHD8r",
+          "image": "https://i.scdn.co/image/ab67616d0000b27301d2e8cb940edb2b3b2bec7e",
+          "artists": [
+            "Sotam",
+            "AJULLIACOSTA",
+            "Matheus Muniz"
+          ]
+        }
+      },
+      {
+        "rank": 19,
+        "track": "4 Manos",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 20,
+        "track": "C’EST LA VIE",
+        "album": {
+          "id": "3qbfxWGIF45fv8btLzrsDR",
+          "name": "FREQUÊNCIA LUNAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-05-28",
+          "url": "https://open.spotify.com/album/3qbfxWGIF45fv8btLzrsDR",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a9ddb70d995c3045551e07c3",
+          "artists": [
+            "BUDAH"
+          ]
+        }
+      },
+      {
+        "rank": 21,
+        "track": "Vagabundo",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 22,
+        "track": "GR FREESTYLE",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 23,
+        "track": "Corre",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 24,
+        "track": "Calma Aí Senhor",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 25,
+        "track": "SALTO 15",
+        "album": {
+          "id": "3qbfxWGIF45fv8btLzrsDR",
+          "name": "FREQUÊNCIA LUNAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-05-28",
+          "url": "https://open.spotify.com/album/3qbfxWGIF45fv8btLzrsDR",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a9ddb70d995c3045551e07c3",
+          "artists": [
+            "BUDAH"
+          ]
+        }
+      },
+      {
+        "rank": 26,
+        "track": "Ímpios e Puros",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 27,
+        "track": "NOVO VOO",
+        "album": {
+          "id": "3qbfxWGIF45fv8btLzrsDR",
+          "name": "FREQUÊNCIA LUNAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-05-28",
+          "url": "https://open.spotify.com/album/3qbfxWGIF45fv8btLzrsDR",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a9ddb70d995c3045551e07c3",
+          "artists": [
+            "BUDAH"
+          ]
+        }
+      },
+      {
+        "rank": 28,
+        "track": "INTUIÇÃO",
+        "album": {
+          "id": "3qbfxWGIF45fv8btLzrsDR",
+          "name": "FREQUÊNCIA LUNAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-05-28",
+          "url": "https://open.spotify.com/album/3qbfxWGIF45fv8btLzrsDR",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a9ddb70d995c3045551e07c3",
+          "artists": [
+            "BUDAH"
+          ]
+        }
+      },
+      {
+        "rank": 29,
+        "track": "QUEM VOCÊ ESCOLHE?",
+        "album": {
+          "id": "3qbfxWGIF45fv8btLzrsDR",
+          "name": "FREQUÊNCIA LUNAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-05-28",
+          "url": "https://open.spotify.com/album/3qbfxWGIF45fv8btLzrsDR",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a9ddb70d995c3045551e07c3",
+          "artists": [
+            "BUDAH"
+          ]
+        }
+      },
+      {
+        "rank": 30,
+        "track": "Sobre Ratos e Homens",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 31,
+        "track": "Q Se Foda",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 32,
+        "track": "SKIN AFROPATY",
+        "album": {
+          "id": "3qbfxWGIF45fv8btLzrsDR",
+          "name": "FREQUÊNCIA LUNAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-05-28",
+          "url": "https://open.spotify.com/album/3qbfxWGIF45fv8btLzrsDR",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a9ddb70d995c3045551e07c3",
+          "artists": [
+            "BUDAH"
+          ]
+        }
+      },
+      {
+        "rank": 33,
+        "track": "Cowabunga!",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 34,
+        "track": "VIDA DE ARTISTA",
+        "album": {
+          "id": "3qbfxWGIF45fv8btLzrsDR",
+          "name": "FREQUÊNCIA LUNAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-05-28",
+          "url": "https://open.spotify.com/album/3qbfxWGIF45fv8btLzrsDR",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a9ddb70d995c3045551e07c3",
+          "artists": [
+            "BUDAH"
+          ]
+        }
+      },
+      {
+        "rank": 35,
+        "track": "VAMPIRA",
+        "album": {
+          "id": "3qbfxWGIF45fv8btLzrsDR",
+          "name": "FREQUÊNCIA LUNAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-05-28",
+          "url": "https://open.spotify.com/album/3qbfxWGIF45fv8btLzrsDR",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a9ddb70d995c3045551e07c3",
+          "artists": [
+            "BUDAH"
+          ]
+        }
+      },
+      {
+        "rank": 36,
+        "track": "Passado Presente",
+        "album": {
+          "id": "7H5BPDj13U6ZyohcUtFQyX",
+          "name": "Achei que era Doce",
+          "type": "album",
+          "total_tracks": 13,
+          "release_date": "2026-07-30",
+          "url": "https://open.spotify.com/album/7H5BPDj13U6ZyohcUtFQyX",
+          "image": "https://i.scdn.co/image/ab67616d0000b273d1a2d403c54d3a3eba2a97d9",
+          "artists": [
+            "Rô Rosa",
+            "Patricio Sid",
+            "EME Lab"
+          ]
+        }
+      },
+      {
+        "rank": 37,
+        "track": "Plug Pizza",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 38,
+        "track": "A Anunciação",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 39,
+        "track": "Mon Amour",
+        "album": {
+          "id": "7CGVeBieYqzryYS7HIUwQB",
+          "name": "Mon Amour",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2026-11-05",
+          "url": "https://open.spotify.com/album/7CGVeBieYqzryYS7HIUwQB",
+          "image": "https://i.scdn.co/image/ab67616d0000b2736d308b7683cf5aad72ca2ef9",
+          "artists": [
+            "Baco Exu do Blues",
+            "Marina Sena"
+          ]
+        }
+      },
+      {
+        "rank": 40,
+        "track": "Nós Que Tá",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 41,
+        "track": "Aventura",
+        "album": {
+          "id": "0PwwCnbPX0A6AiiRolXUJm",
+          "name": "ERREJOTACULTDRILL, Vol. 2 - Esquema Novo",
+          "type": "album",
+          "total_tracks": 8,
+          "release_date": "2023-07-28",
+          "url": "https://open.spotify.com/album/0PwwCnbPX0A6AiiRolXUJm",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737687df99c7b344e0a4e626e4",
+          "artists": [
+            "Big Bllakk",
+            "Rock Danger"
+          ]
+        }
+      },
+      {
+        "rank": 42,
+        "track": "VIP (ninguém te conhece)",
+        "album": {
+          "id": "3qbfxWGIF45fv8btLzrsDR",
+          "name": "FREQUÊNCIA LUNAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-05-28",
+          "url": "https://open.spotify.com/album/3qbfxWGIF45fv8btLzrsDR",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a9ddb70d995c3045551e07c3",
+          "artists": [
+            "BUDAH"
+          ]
+        }
+      },
+      {
+        "rank": 43,
+        "track": "O Que Ele Sentiu?",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 44,
+        "track": "Maria, Pt. 2",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 45,
+        "track": "INTACTO",
+        "album": {
+          "id": "2O2Hm7i2J5gEqJ3IrHh0Xe",
+          "name": "INTACTO",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2025-03-14",
+          "url": "https://open.spotify.com/album/2O2Hm7i2J5gEqJ3IrHh0Xe",
+          "image": "https://i.scdn.co/image/ab67616d0000b27326e928c0e663b4e9470a3499",
+          "artists": [
+            "Jotapê",
+            "Original Quality",
+            "Dj Ricch"
+          ]
+        }
+      },
+      {
+        "rank": 46,
+        "track": "MEU CRIME É EXISTIR",
+        "album": {
+          "id": "3qbfxWGIF45fv8btLzrsDR",
+          "name": "FREQUÊNCIA LUNAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-05-28",
+          "url": "https://open.spotify.com/album/3qbfxWGIF45fv8btLzrsDR",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a9ddb70d995c3045551e07c3",
+          "artists": [
+            "BUDAH"
+          ]
+        }
+      },
+      {
+        "rank": 47,
+        "track": "Obrigado Boémia",
+        "album": {
+          "id": "6k9jVRNVQRkPrqrT8PGpGI",
+          "name": "Até o Próximo Carnaval, Vol. 3",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-02-12",
+          "url": "https://open.spotify.com/album/6k9jVRNVQRkPrqrT8PGpGI",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ad4a0699e444c24c35448e13",
+          "artists": [
+            "Sotam"
+          ]
+        }
+      },
+      {
+        "rank": 48,
+        "track": "SUBMUNDO",
+        "album": {
+          "id": "3qbfxWGIF45fv8btLzrsDR",
+          "name": "FREQUÊNCIA LUNAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-05-28",
+          "url": "https://open.spotify.com/album/3qbfxWGIF45fv8btLzrsDR",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a9ddb70d995c3045551e07c3",
+          "artists": [
+            "BUDAH"
+          ]
+        }
+      },
+      {
+        "rank": 49,
+        "track": "Sono Leve",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 50,
+        "track": "QUEBREI SUA CASA",
+        "album": {
+          "id": "3qbfxWGIF45fv8btLzrsDR",
+          "name": "FREQUÊNCIA LUNAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-05-28",
+          "url": "https://open.spotify.com/album/3qbfxWGIF45fv8btLzrsDR",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a9ddb70d995c3045551e07c3",
+          "artists": [
+            "BUDAH"
+          ]
+        }
+      },
+      {
+        "rank": 51,
+        "track": "Vai Matar ou Vai Morrer",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 52,
+        "track": "Capítulo 1",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 53,
+        "track": "de volta ao início",
+        "album": {
+          "id": "4ydY7PhtT9OjUQMgjNW1nt",
+          "name": "de volta ao início",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2022-09-30",
+          "url": "https://open.spotify.com/album/4ydY7PhtT9OjUQMgjNW1nt",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ba4d62e549bc5ecb0c6f3cc2",
+          "artists": [
+            "Sotam",
+            "Rob"
+          ]
+        }
+      },
+      {
+        "rank": 54,
+        "track": "Mãe",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 55,
+        "track": "PONTO MAIS ALTO",
+        "album": {
+          "id": "3qbfxWGIF45fv8btLzrsDR",
+          "name": "FREQUÊNCIA LUNAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-05-28",
+          "url": "https://open.spotify.com/album/3qbfxWGIF45fv8btLzrsDR",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a9ddb70d995c3045551e07c3",
+          "artists": [
+            "BUDAH"
+          ]
+        }
+      },
+      {
+        "rank": 56,
+        "track": "Biquíni",
+        "album": {
+          "id": "6k9jVRNVQRkPrqrT8PGpGI",
+          "name": "Até o Próximo Carnaval, Vol. 3",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-02-12",
+          "url": "https://open.spotify.com/album/6k9jVRNVQRkPrqrT8PGpGI",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ad4a0699e444c24c35448e13",
+          "artists": [
+            "Sotam"
+          ]
+        }
+      },
+      {
+        "rank": 57,
+        "track": "Voo Turbulento",
+        "album": {
+          "id": "5eixCZVRZN0g8YQapSpr2N",
+          "name": "Amor & Ego",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2025-05-08",
+          "url": "https://open.spotify.com/album/5eixCZVRZN0g8YQapSpr2N",
+          "image": "https://i.scdn.co/image/ab67616d0000b273457cae61a703126d0818853d",
+          "artists": [
+            "Apollo"
+          ]
+        }
+      },
+      {
+        "rank": 58,
+        "track": "Líder",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 59,
+        "track": "Caravelas",
+        "album": {
+          "id": "7eKjbCk2rSfN4qIo1gCFAK",
+          "name": "Até o Próximo Carnaval",
+          "type": "single",
+          "total_tracks": 2,
+          "release_date": "2022-05-27",
+          "url": "https://open.spotify.com/album/7eKjbCk2rSfN4qIo1gCFAK",
+          "image": "https://i.scdn.co/image/ab67616d0000b273eb0ea96cc27ead3f2859515c",
+          "artists": [
+            "Sotam",
+            "Carla Sol",
+            "Rob"
+          ]
+        }
+      },
+      {
+        "rank": 60,
+        "track": "Alice e o Jaguadarte",
+        "album": {
+          "id": "0q7BnzgfpF9TiaYAN01K3E",
+          "name": "Até A Última Rima",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-09-02",
+          "url": "https://open.spotify.com/album/0q7BnzgfpF9TiaYAN01K3E",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a4b42a2a9bf7df4c7033f9c0",
+          "artists": [
+            "Jotapê",
+            "Papatinho"
+          ]
+        }
+      },
+      {
+        "rank": 61,
+        "track": "Perigo e Adrenalina",
+        "album": {
+          "id": "0PwwCnbPX0A6AiiRolXUJm",
+          "name": "ERREJOTACULTDRILL, Vol. 2 - Esquema Novo",
+          "type": "album",
+          "total_tracks": 8,
+          "release_date": "2023-07-28",
+          "url": "https://open.spotify.com/album/0PwwCnbPX0A6AiiRolXUJm",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737687df99c7b344e0a4e626e4",
+          "artists": [
+            "Big Bllakk",
+            "Rock Danger"
+          ]
+        }
+      },
+      {
+        "rank": 62,
+        "track": "2h30",
+        "album": {
+          "id": "3XopVdEcVEZHbk1yJQlXHO",
+          "name": "Fique o tempo que precisar",
+          "type": "single",
+          "total_tracks": 3,
+          "release_date": "2025-09-16",
+          "url": "https://open.spotify.com/album/3XopVdEcVEZHbk1yJQlXHO",
+          "image": "https://i.scdn.co/image/ab67616d0000b273144899d34dca33f91b1e7f3e",
+          "artists": [
+            "Sotam",
+            "Rob",
+            "Pulim"
+          ]
+        }
+      },
+      {
+        "rank": 63,
+        "track": "Púrpura",
+        "album": {
+          "id": "2SXORkzxQrYi0ueO5v6wCC",
+          "name": "Púrpura",
+          "type": "album",
+          "total_tracks": 15,
+          "release_date": "2024-10-04",
+          "url": "https://open.spotify.com/album/2SXORkzxQrYi0ueO5v6wCC",
+          "image": "https://i.scdn.co/image/ab67616d0000b2731740d107679e490f38fe1f48",
+          "artists": [
+            "BUDAH"
+          ]
+        }
+      },
+      {
+        "rank": 64,
+        "track": "Splinter",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 65,
+        "track": "Leave Me Alone - 2012 Remaster",
+        "album": {
+          "id": "3Us57CjssWnHjTUIXBuIeH",
+          "name": "Bad (Remastered)",
+          "type": "album",
+          "total_tracks": 11,
+          "release_date": "1987-08-31",
+          "url": "https://open.spotify.com/album/3Us57CjssWnHjTUIXBuIeH",
+          "image": "https://i.scdn.co/image/ab67616d0000b273eb2087dcd1eb61f833bdedff",
+          "artists": [
+            "Michael Jackson"
+          ]
+        }
+      },
+      {
+        "rank": 66,
+        "track": "Azul - Ao Vivo",
+        "album": {
+          "id": "2WWakvH7foDm8RjWFMDcL7",
+          "name": "Djavan (Ao Vivo)",
+          "type": "album",
+          "total_tracks": 24,
+          "release_date": "1999-03-25",
+          "url": "https://open.spotify.com/album/2WWakvH7foDm8RjWFMDcL7",
+          "image": "https://i.scdn.co/image/ab67616d0000b273e84d18937e46c24bcdff259a",
+          "artists": [
+            "Djavan"
+          ]
+        }
+      },
+      {
+        "rank": 67,
+        "track": "Nosso Carnaval",
+        "album": {
+          "id": "6k9jVRNVQRkPrqrT8PGpGI",
+          "name": "Até o Próximo Carnaval, Vol. 3",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-02-12",
+          "url": "https://open.spotify.com/album/6k9jVRNVQRkPrqrT8PGpGI",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ad4a0699e444c24c35448e13",
+          "artists": [
+            "Sotam"
+          ]
+        }
+      },
+      {
+        "rank": 68,
+        "track": "Sózin",
+        "album": {
+          "id": "7fSiapRFBXxlbVTjJxAe8X",
+          "name": "Até o Próximo Carnaval Vol.2",
+          "type": "single",
+          "total_tracks": 6,
+          "release_date": "2025-02-27",
+          "url": "https://open.spotify.com/album/7fSiapRFBXxlbVTjJxAe8X",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b8c6985a433be98c89c81b32",
+          "artists": [
+            "Sotam"
+          ]
+        }
+      },
+      {
+        "rank": 69,
+        "track": "1 Coríntios 6:12",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 70,
+        "track": "Apuração",
+        "album": {
+          "id": "7fSiapRFBXxlbVTjJxAe8X",
+          "name": "Até o Próximo Carnaval Vol.2",
+          "type": "single",
+          "total_tracks": 6,
+          "release_date": "2025-02-27",
+          "url": "https://open.spotify.com/album/7fSiapRFBXxlbVTjJxAe8X",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b8c6985a433be98c89c81b32",
+          "artists": [
+            "Sotam"
+          ]
+        }
+      },
+      {
+        "rank": 71,
+        "track": "Bloquinho",
+        "album": {
+          "id": "7fSiapRFBXxlbVTjJxAe8X",
+          "name": "Até o Próximo Carnaval Vol.2",
+          "type": "single",
+          "total_tracks": 6,
+          "release_date": "2025-02-27",
+          "url": "https://open.spotify.com/album/7fSiapRFBXxlbVTjJxAe8X",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b8c6985a433be98c89c81b32",
+          "artists": [
+            "Sotam"
+          ]
+        }
+      },
+      {
+        "rank": 72,
+        "track": "Dez e Faixa",
+        "album": {
+          "id": "2zBsNCMQxokxViSI9kiaQX",
+          "name": "Músicas Para Fumar Balão",
+          "type": "album",
+          "total_tracks": 11,
+          "release_date": "2023-04-20",
+          "url": "https://open.spotify.com/album/2zBsNCMQxokxViSI9kiaQX",
+          "image": "https://i.scdn.co/image/ab67616d0000b2739ba5d5faa864268753f6b08b",
+          "artists": [
+            "Pineapple StormTv",
+            "Derxan",
+            "Big Bllakk"
+          ]
+        }
+      },
+      {
+        "rank": 73,
+        "track": "Vem Fácil",
+        "album": {
+          "id": "0PwwCnbPX0A6AiiRolXUJm",
+          "name": "ERREJOTACULTDRILL, Vol. 2 - Esquema Novo",
+          "type": "album",
+          "total_tracks": 8,
+          "release_date": "2023-07-28",
+          "url": "https://open.spotify.com/album/0PwwCnbPX0A6AiiRolXUJm",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737687df99c7b344e0a4e626e4",
+          "artists": [
+            "Big Bllakk",
+            "Rock Danger"
+          ]
+        }
+      },
+      {
+        "rank": 74,
+        "track": "INTRO",
+        "album": {
+          "id": "0GFb1J3CPd9yxDwyD5d6iC",
+          "name": "PARA: TODAS QUE FINGI AMAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-02-24",
+          "url": "https://open.spotify.com/album/0GFb1J3CPd9yxDwyD5d6iC",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ff2978d9b1bad290df2ba589",
+          "artists": [
+            "Alee",
+            "Klisman"
+          ]
+        }
+      },
+      {
+        "rank": 75,
+        "track": "JULIANA",
+        "album": {
+          "id": "0GFb1J3CPd9yxDwyD5d6iC",
+          "name": "PARA: TODAS QUE FINGI AMAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-02-24",
+          "url": "https://open.spotify.com/album/0GFb1J3CPd9yxDwyD5d6iC",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ff2978d9b1bad290df2ba589",
+          "artists": [
+            "Alee",
+            "Klisman"
+          ]
+        }
+      },
+      {
+        "rank": 76,
+        "track": "Encaixa",
+        "album": {
+          "id": "7eKjbCk2rSfN4qIo1gCFAK",
+          "name": "Até o Próximo Carnaval",
+          "type": "single",
+          "total_tracks": 2,
+          "release_date": "2022-05-27",
+          "url": "https://open.spotify.com/album/7eKjbCk2rSfN4qIo1gCFAK",
+          "image": "https://i.scdn.co/image/ab67616d0000b273eb0ea96cc27ead3f2859515c",
+          "artists": [
+            "Sotam",
+            "Carla Sol",
+            "Rob"
+          ]
+        }
+      },
+      {
+        "rank": 77,
+        "track": "Bloco dos Apaixonados",
+        "album": {
+          "id": "6k9jVRNVQRkPrqrT8PGpGI",
+          "name": "Até o Próximo Carnaval, Vol. 3",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-02-12",
+          "url": "https://open.spotify.com/album/6k9jVRNVQRkPrqrT8PGpGI",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ad4a0699e444c24c35448e13",
+          "artists": [
+            "Sotam"
+          ]
+        }
+      },
+      {
+        "rank": 78,
+        "track": "Motorola",
+        "album": {
+          "id": "2zBsNCMQxokxViSI9kiaQX",
+          "name": "Músicas Para Fumar Balão",
+          "type": "album",
+          "total_tracks": 11,
+          "release_date": "2023-04-20",
+          "url": "https://open.spotify.com/album/2zBsNCMQxokxViSI9kiaQX",
+          "image": "https://i.scdn.co/image/ab67616d0000b2739ba5d5faa864268753f6b08b",
+          "artists": [
+            "Pineapple StormTv",
+            "Derxan",
+            "Big Bllakk"
+          ]
+        }
+      },
+      {
+        "rank": 79,
+        "track": "Sinceramente",
+        "album": {
+          "id": "2bYvStQ8QvwuAKvq7H0FK2",
+          "name": "Sinceramente",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2025-11-13",
+          "url": "https://open.spotify.com/album/2bYvStQ8QvwuAKvq7H0FK2",
+          "image": "https://i.scdn.co/image/ab67616d0000b273e6e501587e56bb2730b6cb4a",
+          "artists": [
+            "Sotam",
+            "Rob",
+            "Vertigo"
+          ]
+        }
+      },
+      {
+        "rank": 80,
+        "track": "Menor Quente",
+        "album": {
+          "id": "6I2eUQfaNkZKsZmdlDoHQI",
+          "name": "Mixtape Supernova Vol.1",
+          "type": "album",
+          "total_tracks": 15,
+          "release_date": "2024-12-12",
+          "url": "https://open.spotify.com/album/6I2eUQfaNkZKsZmdlDoHQI",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a69e16501d8e84f238747bf4",
+          "artists": [
+            "Supernova Ent"
+          ]
+        }
+      },
+      {
+        "rank": 81,
+        "track": "Pior Que o Mal",
+        "album": {
+          "id": "0T6NLOJMmjD6xyvzNswmnn",
+          "name": "HASOS",
+          "type": "album",
+          "total_tracks": 18,
+          "release_date": "2025-11-18",
+          "url": "https://open.spotify.com/album/0T6NLOJMmjD6xyvzNswmnn",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737a50c33e8a24caabaf0f2376",
+          "artists": [
+            "Baco Exu do Blues"
+          ]
+        }
+      },
+      {
+        "rank": 82,
+        "track": "Demar Derozan",
+        "album": {
+          "id": "0q7BnzgfpF9TiaYAN01K3E",
+          "name": "Até A Última Rima",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-09-02",
+          "url": "https://open.spotify.com/album/0q7BnzgfpF9TiaYAN01K3E",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a4b42a2a9bf7df4c7033f9c0",
+          "artists": [
+            "Jotapê",
+            "Papatinho"
+          ]
+        }
+      },
+      {
+        "rank": 83,
+        "track": "Sertão Sem Flor",
+        "album": {
+          "id": "0T6NLOJMmjD6xyvzNswmnn",
+          "name": "HASOS",
+          "type": "album",
+          "total_tracks": 18,
+          "release_date": "2025-11-18",
+          "url": "https://open.spotify.com/album/0T6NLOJMmjD6xyvzNswmnn",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737a50c33e8a24caabaf0f2376",
+          "artists": [
+            "Baco Exu do Blues"
+          ]
+        }
+      },
+      {
+        "rank": 84,
+        "track": "O Que Será (À Flor Da Terra)",
+        "album": {
+          "id": "7dCJBJ6x6xJqlUMSDkPejs",
+          "name": "O Que Será (À Flor Da Terra)",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2026-08-21",
+          "url": "https://open.spotify.com/album/7dCJBJ6x6xJqlUMSDkPejs",
+          "image": "https://i.scdn.co/image/ab67616d0000b27352a4cceb5f64ec8fc94b2f99",
+          "artists": [
+            "VANDAL",
+            "Don L",
+            "Felipe Poeta"
+          ]
+        }
+      },
+      {
+        "rank": 85,
+        "track": "Caravaggio Com Colar de Gandhy",
+        "album": {
+          "id": "0T6NLOJMmjD6xyvzNswmnn",
+          "name": "HASOS",
+          "type": "album",
+          "total_tracks": 18,
+          "release_date": "2025-11-18",
+          "url": "https://open.spotify.com/album/0T6NLOJMmjD6xyvzNswmnn",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737a50c33e8a24caabaf0f2376",
+          "artists": [
+            "Baco Exu do Blues"
+          ]
+        }
+      },
+      {
+        "rank": 86,
+        "track": "Reunião Dos Cria",
+        "album": {
+          "id": "2oqaYk1IfIY8HwOinCT2Pq",
+          "name": "Reunião Dos Cria",
+          "type": "compilation",
+          "total_tracks": 1,
+          "release_date": "2020-05-15",
+          "url": "https://open.spotify.com/album/2oqaYk1IfIY8HwOinCT2Pq",
+          "image": "https://i.scdn.co/image/ab67616d0000b273db33f2b1fa0607928b090088",
+          "artists": [
+            "Various Artists"
+          ]
+        }
+      },
+      {
+        "rank": 87,
+        "track": "Umas e Outras",
+        "album": {
+          "id": "0WgKF0bDe8aY4ZYK7qe8ii",
+          "name": "Para nunca nos tornarmos estranhos",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2024-10-10",
+          "url": "https://open.spotify.com/album/0WgKF0bDe8aY4ZYK7qe8ii",
+          "image": "https://i.scdn.co/image/ab67616d0000b27336b65e06fe3f8bc7319bc826",
+          "artists": [
+            "Sotam",
+            "Rob"
+          ]
+        }
+      },
+      {
+        "rank": 88,
+        "track": "Ponto30",
+        "album": {
+          "id": "2zBsNCMQxokxViSI9kiaQX",
+          "name": "Músicas Para Fumar Balão",
+          "type": "album",
+          "total_tracks": 11,
+          "release_date": "2023-04-20",
+          "url": "https://open.spotify.com/album/2zBsNCMQxokxViSI9kiaQX",
+          "image": "https://i.scdn.co/image/ab67616d0000b2739ba5d5faa864268753f6b08b",
+          "artists": [
+            "Pineapple StormTv",
+            "Derxan",
+            "Big Bllakk"
+          ]
+        }
+      },
+      {
+        "rank": 89,
+        "track": "FOME",
+        "album": {
+          "id": "5t78IIG7tiWQ9RUYApAJFG",
+          "name": "Quanto Mais Eu Como, Mais Fome Eu Sinto !",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2025-03-13",
+          "url": "https://open.spotify.com/album/5t78IIG7tiWQ9RUYApAJFG",
+          "image": "https://i.scdn.co/image/ab67616d0000b273e9bb41626c8d91fb7c35f791",
+          "artists": [
+            "Djonga"
+          ]
+        }
+      },
+      {
+        "rank": 90,
+        "track": "Linha De Frente",
+        "album": {
+          "id": "2SXORkzxQrYi0ueO5v6wCC",
+          "name": "Púrpura",
+          "type": "album",
+          "total_tracks": 15,
+          "release_date": "2024-10-04",
+          "url": "https://open.spotify.com/album/2SXORkzxQrYi0ueO5v6wCC",
+          "image": "https://i.scdn.co/image/ab67616d0000b2731740d107679e490f38fe1f48",
+          "artists": [
+            "BUDAH"
+          ]
+        }
+      },
+      {
+        "rank": 91,
+        "track": "Um Dois",
+        "album": {
+          "id": "0PwwCnbPX0A6AiiRolXUJm",
+          "name": "ERREJOTACULTDRILL, Vol. 2 - Esquema Novo",
+          "type": "album",
+          "total_tracks": 8,
+          "release_date": "2023-07-28",
+          "url": "https://open.spotify.com/album/0PwwCnbPX0A6AiiRolXUJm",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737687df99c7b344e0a4e626e4",
+          "artists": [
+            "Big Bllakk",
+            "Rock Danger"
+          ]
+        }
+      },
+      {
+        "rank": 92,
+        "track": "Roteiro de J. Peele",
+        "album": {
+          "id": "0q7BnzgfpF9TiaYAN01K3E",
+          "name": "Até A Última Rima",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-09-02",
+          "url": "https://open.spotify.com/album/0q7BnzgfpF9TiaYAN01K3E",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a4b42a2a9bf7df4c7033f9c0",
+          "artists": [
+            "Jotapê",
+            "Papatinho"
+          ]
+        }
+      },
+      {
+        "rank": 93,
+        "track": "Sigo na Sombra - Nave Remix",
+        "album": {
+          "id": "21uTK3w6H6sFibWdRrefaY",
+          "name": "Castelos & Ruínas (Remix 10 Anos)",
+          "type": "album",
+          "total_tracks": 13,
+          "release_date": "2026-11-17",
+          "url": "https://open.spotify.com/album/21uTK3w6H6sFibWdRrefaY",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b6a6fa5afea34fa8239c7f56",
+          "artists": [
+            "BK"
+          ]
+        }
+      },
+      {
+        "rank": 94,
+        "track": "Concreto",
+        "album": {
+          "id": "0PwwCnbPX0A6AiiRolXUJm",
+          "name": "ERREJOTACULTDRILL, Vol. 2 - Esquema Novo",
+          "type": "album",
+          "total_tracks": 8,
+          "release_date": "2023-07-28",
+          "url": "https://open.spotify.com/album/0PwwCnbPX0A6AiiRolXUJm",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737687df99c7b344e0a4e626e4",
+          "artists": [
+            "Big Bllakk",
+            "Rock Danger"
+          ]
+        }
+      },
+      {
+        "rank": 95,
+        "track": "Blame It on the Boogie",
+        "album": {
+          "id": "46yTC334aJI4QTv4lkzj3a",
+          "name": "Destiny",
+          "type": "album",
+          "total_tracks": 8,
+          "release_date": "1978-12-17",
+          "url": "https://open.spotify.com/album/46yTC334aJI4QTv4lkzj3a",
+          "image": "https://i.scdn.co/image/ab67616d0000b2739daf7b461a827acbbb0e4971",
+          "artists": [
+            "The Jacksons"
+          ]
+        }
+      },
+      {
+        "rank": 96,
+        "track": "Melhor Forma",
+        "album": {
+          "id": "0PwwCnbPX0A6AiiRolXUJm",
+          "name": "ERREJOTACULTDRILL, Vol. 2 - Esquema Novo",
+          "type": "album",
+          "total_tracks": 8,
+          "release_date": "2023-07-28",
+          "url": "https://open.spotify.com/album/0PwwCnbPX0A6AiiRolXUJm",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737687df99c7b344e0a4e626e4",
+          "artists": [
+            "Big Bllakk",
+            "Rock Danger"
+          ]
+        }
+      },
+      {
+        "rank": 97,
+        "track": "Somethin' Stupid",
+        "album": {
+          "id": "67Evm6gPc9wFSUf1aXOrKO",
+          "name": "The World We Knew",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "1967-08",
+          "url": "https://open.spotify.com/album/67Evm6gPc9wFSUf1aXOrKO",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733e2331ff09f59ea3c87fe5d6",
+          "artists": [
+            "Frank Sinatra"
+          ]
+        }
+      },
+      {
+        "rank": 98,
+        "track": "Passado Presente",
+        "album": {
+          "id": "4F4HNuGoS18yJ56DU3SX9G",
+          "name": "Passado Presente",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2026-08-04",
+          "url": "https://open.spotify.com/album/4F4HNuGoS18yJ56DU3SX9G",
+          "image": "https://i.scdn.co/image/ab6742d3000053b779eab0e8fadf40800b39088f",
+          "artists": [
+            "Rô Rosa",
+            "Sotam",
+            "Patricio Sid",
+            "EME Lab"
+          ]
+        }
+      },
+      {
+        "rank": 99,
+        "track": "Poetas no Topo 4",
+        "album": {
+          "id": "18qyfUQL7yiBIfSGwk8kco",
+          "name": "Poetas no Topo 4",
+          "type": "compilation",
+          "total_tracks": 1,
+          "release_date": "2024-11-01",
+          "url": "https://open.spotify.com/album/18qyfUQL7yiBIfSGwk8kco",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737e10812d9b103f2656dc91c6",
+          "artists": [
+            "Various Artists"
+          ]
+        }
+      }
+    ],
+    "medium_term": [
+      {
+        "rank": 1,
+        "track": "Tudo Mudou Depois do Show da Lauryn",
+        "album": {
+          "id": "1X1l368U6GH4EJNyTiCcG4",
+          "name": "Tudo Mudou Depois do Show da Lauryn",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2026-09-07",
+          "url": "https://open.spotify.com/album/1X1l368U6GH4EJNyTiCcG4",
+          "image": "https://i.scdn.co/image/ab67616d0000b2732d1173fc03f6d0fb47e7d881",
+          "artists": [
+            "Jotapê",
+            "Torelli"
+          ]
+        }
+      },
+      {
+        "rank": 2,
+        "track": "Chorei Afinadin",
+        "album": {
+          "id": "3IMZzWMHzYfFnfbZledbmd",
+          "name": "Chorei Afinadin",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2026-09-07",
+          "url": "https://open.spotify.com/album/3IMZzWMHzYfFnfbZledbmd",
+          "image": "https://i.scdn.co/image/ab67616d0000b273356abd98040861c364df459c",
+          "artists": [
+            "Jotapê",
+            "Ananda",
+            "Kawe",
+            "Barretinho"
+          ]
+        }
+      },
+      {
+        "rank": 3,
+        "track": "Dom ou Maldição¿",
+        "album": {
+          "id": "3HbGTHcZSFii5wcaI3maNn",
+          "name": "Dom ou Maldição¿",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2026-09-07",
+          "url": "https://open.spotify.com/album/3HbGTHcZSFii5wcaI3maNn",
+          "image": "https://i.scdn.co/image/ab67616d0000b273859cf84c1507d08dc664093f",
+          "artists": [
+            "Jotapê",
+            "Barretinho",
+            "Torelli",
+            "Lucca Sayao"
+          ]
+        }
+      },
+      {
+        "rank": 4,
+        "track": "Ensinamentos de Mama",
+        "album": {
+          "id": "4WbSGzf675SeLfEy0VgQQs",
+          "name": "Ensinamentos de Mama",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2026-09-07",
+          "url": "https://open.spotify.com/album/4WbSGzf675SeLfEy0VgQQs",
+          "image": "https://i.scdn.co/image/ab67616d0000b273c3174fbd08a215eee07811f3",
+          "artists": [
+            "Jotapê",
+            "T-Rex",
+            "Kawe",
+            "Barretinho"
+          ]
+        }
+      },
+      {
+        "rank": 5,
+        "track": "Confusão",
+        "album": {
+          "id": "2a0EEAPuWlBXV80ypP6Nv8",
+          "name": "Confusão",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2026-09-06",
+          "url": "https://open.spotify.com/album/2a0EEAPuWlBXV80ypP6Nv8",
+          "image": "https://i.scdn.co/image/ab67616d0000b273999b661cf5da37ca496ab9e4",
+          "artists": [
+            "Jotapê",
+            "Nenny",
+            "Barretinho"
+          ]
+        }
+      },
+      {
+        "rank": 6,
+        "track": "Fresh Sesh #02 - Sinais de Sucessagem",
+        "album": {
+          "id": "1uoUpCO6SWml6hqHwfDTy9",
+          "name": "Fresh Sesh #02 - Sinais de Sucessagem",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2023-10-27",
+          "url": "https://open.spotify.com/album/1uoUpCO6SWml6hqHwfDTy9",
+          "image": "https://i.scdn.co/image/ab67616d0000b273f9e926bf4b8295de4f3f7604",
+          "artists": [
+            "Fresh Records",
+            "SD9",
+            "Pior Versão de Mim"
+          ]
+        }
+      },
+      {
+        "rank": 7,
+        "track": "Obrigado Boémia",
+        "album": {
+          "id": "6k9jVRNVQRkPrqrT8PGpGI",
+          "name": "Até o Próximo Carnaval, Vol. 3",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-02-12",
+          "url": "https://open.spotify.com/album/6k9jVRNVQRkPrqrT8PGpGI",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ad4a0699e444c24c35448e13",
+          "artists": [
+            "Sotam"
+          ]
+        }
+      },
+      {
+        "rank": 8,
+        "track": "Ímpios e Puros",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 9,
+        "track": "GR FREESTYLE",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 10,
+        "track": "Malefícios do Dinheiro - Ao Vivo no SALA",
+        "album": {
+          "id": "4keceXyeWUHUISTQ3cDgyS",
+          "name": "LEALL Ao Vivo no SALA",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-10-29",
+          "url": "https://open.spotify.com/album/4keceXyeWUHUISTQ3cDgyS",
+          "image": "https://i.scdn.co/image/ab67616d0000b27305c9821fd1e9851c3208e098",
+          "artists": [
+            "LEALL",
+            "Podpah Records"
+          ]
+        }
+      },
+      {
+        "rank": 11,
+        "track": "Cowabunga!",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 12,
+        "track": "The Girl Is Mine (with Paul McCartney)",
+        "album": {
+          "id": "2ANVost0y2y52ema1E9xAZ",
+          "name": "Thriller",
+          "type": "album",
+          "total_tracks": 9,
+          "release_date": "1982-11-30",
+          "url": "https://open.spotify.com/album/2ANVost0y2y52ema1E9xAZ",
+          "image": "https://i.scdn.co/image/ab67616d0000b27332a7d87248d1b75463483df5",
+          "artists": [
+            "Michael Jackson"
+          ]
+        }
+      },
+      {
+        "rank": 13,
+        "track": "Sobre Ratos e Homens",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 14,
+        "track": "Caravelas",
+        "album": {
+          "id": "7eKjbCk2rSfN4qIo1gCFAK",
+          "name": "Até o Próximo Carnaval",
+          "type": "single",
+          "total_tracks": 2,
+          "release_date": "2022-05-27",
+          "url": "https://open.spotify.com/album/7eKjbCk2rSfN4qIo1gCFAK",
+          "image": "https://i.scdn.co/image/ab67616d0000b273eb0ea96cc27ead3f2859515c",
+          "artists": [
+            "Sotam",
+            "Carla Sol",
+            "Rob"
+          ]
+        }
+      },
+      {
+        "rank": 15,
+        "track": "INTRO - Uma conversa com o Diabo",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 16,
+        "track": "Wanna Be Startin' Somethin'",
+        "album": {
+          "id": "2ANVost0y2y52ema1E9xAZ",
+          "name": "Thriller",
+          "type": "album",
+          "total_tracks": 9,
+          "release_date": "1982-11-30",
+          "url": "https://open.spotify.com/album/2ANVost0y2y52ema1E9xAZ",
+          "image": "https://i.scdn.co/image/ab67616d0000b27332a7d87248d1b75463483df5",
+          "artists": [
+            "Michael Jackson"
+          ]
+        }
+      },
+      {
+        "rank": 17,
+        "track": "A Anunciação",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 18,
+        "track": "4 Manos",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 19,
+        "track": "Nosso Carnaval",
+        "album": {
+          "id": "6k9jVRNVQRkPrqrT8PGpGI",
+          "name": "Até o Próximo Carnaval, Vol. 3",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-02-12",
+          "url": "https://open.spotify.com/album/6k9jVRNVQRkPrqrT8PGpGI",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ad4a0699e444c24c35448e13",
+          "artists": [
+            "Sotam"
+          ]
+        }
+      },
+      {
+        "rank": 20,
+        "track": "Aventura",
+        "album": {
+          "id": "0PwwCnbPX0A6AiiRolXUJm",
+          "name": "ERREJOTACULTDRILL, Vol. 2 - Esquema Novo",
+          "type": "album",
+          "total_tracks": 8,
+          "release_date": "2023-07-28",
+          "url": "https://open.spotify.com/album/0PwwCnbPX0A6AiiRolXUJm",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737687df99c7b344e0a4e626e4",
+          "artists": [
+            "Big Bllakk",
+            "Rock Danger"
+          ]
+        }
+      },
+      {
+        "rank": 21,
+        "track": "Inteligência Marginal 3 - Mais um Silva",
+        "album": {
+          "id": "0bNeY0HEl8SqIJ3Xjg6ShX",
+          "name": "Inteligência Marginal 3 - Mais um Silva",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2026-08-20",
+          "url": "https://open.spotify.com/album/0bNeY0HEl8SqIJ3Xjg6ShX",
+          "image": "https://i.scdn.co/image/ab67616d0000b2738dd07e82c58c472d10342fa3",
+          "artists": [
+            "UCLÃ",
+            "Duzz",
+            "NOG",
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 22,
+        "track": "Eu sou feliz assim - Ao vivo",
+        "album": {
+          "id": "3SkOXrdSri5EIpDpUvfdm3",
+          "name": "Prazer, eu sou Ferrugem (Ao vivo)",
+          "type": "album",
+          "total_tracks": 25,
+          "release_date": "2018-03-16",
+          "url": "https://open.spotify.com/album/3SkOXrdSri5EIpDpUvfdm3",
+          "image": "https://i.scdn.co/image/ab67616d0000b273dd8f10865e3481b206b17f1e",
+          "artists": [
+            "Ferrugem"
+          ]
+        }
+      },
+      {
+        "rank": 23,
+        "track": "Pior Que o Mal",
+        "album": {
+          "id": "0T6NLOJMmjD6xyvzNswmnn",
+          "name": "HASOS",
+          "type": "album",
+          "total_tracks": 18,
+          "release_date": "2025-11-18",
+          "url": "https://open.spotify.com/album/0T6NLOJMmjD6xyvzNswmnn",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737a50c33e8a24caabaf0f2376",
+          "artists": [
+            "Baco Exu do Blues"
+          ]
+        }
+      },
+      {
+        "rank": 24,
+        "track": "Remember the Time",
+        "album": {
+          "id": "0oX4SealMgNXrvRDhqqOKg",
+          "name": "Dangerous",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "1991-11-13",
+          "url": "https://open.spotify.com/album/0oX4SealMgNXrvRDhqqOKg",
+          "image": "https://i.scdn.co/image/ab67616d0000b273bf4cf0f48b94d0c8297b751a",
+          "artists": [
+            "Michael Jackson"
+          ]
+        }
+      },
+      {
+        "rank": 25,
+        "track": "Vagabundo",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 26,
+        "track": "Bloco dos Apaixonados",
+        "album": {
+          "id": "6k9jVRNVQRkPrqrT8PGpGI",
+          "name": "Até o Próximo Carnaval, Vol. 3",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-02-12",
+          "url": "https://open.spotify.com/album/6k9jVRNVQRkPrqrT8PGpGI",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ad4a0699e444c24c35448e13",
+          "artists": [
+            "Sotam"
+          ]
+        }
+      },
+      {
+        "rank": 27,
+        "track": "Quarto de Despejo - Ao Vivo no SALA",
+        "album": {
+          "id": "4keceXyeWUHUISTQ3cDgyS",
+          "name": "LEALL Ao Vivo no SALA",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-10-29",
+          "url": "https://open.spotify.com/album/4keceXyeWUHUISTQ3cDgyS",
+          "image": "https://i.scdn.co/image/ab67616d0000b27305c9821fd1e9851c3208e098",
+          "artists": [
+            "LEALL",
+            "Podpah Records"
+          ]
+        }
+      },
+      {
+        "rank": 28,
+        "track": "Calma Aí Senhor",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 29,
+        "track": "Rock With You",
+        "album": {
+          "id": "2M0Y7n65qK3SGtaoWHQg6g",
+          "name": "Rock With You",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "1980",
+          "url": "https://open.spotify.com/album/2M0Y7n65qK3SGtaoWHQg6g",
+          "image": "https://i.scdn.co/image/ab6742d3000053b7ff281bcdda8bdf2d817c727b",
+          "artists": [
+            "Michael Jackson"
+          ]
+        }
+      },
+      {
+        "rank": 30,
+        "track": "Sono Leve",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 31,
+        "track": "Chicago",
+        "album": {
+          "id": "7pomP86PUhoJpY3fsC0WDQ",
+          "name": "XSCAPE",
+          "type": "album",
+          "total_tracks": 17,
+          "release_date": "2014-05-09",
+          "url": "https://open.spotify.com/album/7pomP86PUhoJpY3fsC0WDQ",
+          "image": "https://i.scdn.co/image/ab67616d0000b27335f36cb686b0d5a12ab3a9f0",
+          "artists": [
+            "Michael Jackson"
+          ]
+        }
+      },
+      {
+        "rank": 32,
+        "track": "ai se eu te amasse",
+        "album": {
+          "id": "49JyCnJ8tLd0CJ4Lrm2ZzB",
+          "name": "ai se eu te amasse",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2026-09-30",
+          "url": "https://open.spotify.com/album/49JyCnJ8tLd0CJ4Lrm2ZzB",
+          "image": "https://i.scdn.co/image/ab67616d0000b2736442c759e490e60a396a813a",
+          "artists": [
+            "Apollo",
+            "Pelé MilFlows"
+          ]
+        }
+      },
+      {
+        "rank": 33,
+        "track": "SUA FAVORITA",
+        "album": {
+          "id": "3qbfxWGIF45fv8btLzrsDR",
+          "name": "FREQUÊNCIA LUNAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-05-28",
+          "url": "https://open.spotify.com/album/3qbfxWGIF45fv8btLzrsDR",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a9ddb70d995c3045551e07c3",
+          "artists": [
+            "BUDAH"
+          ]
+        }
+      },
+      {
+        "rank": 34,
+        "track": "Encaixa",
+        "album": {
+          "id": "7eKjbCk2rSfN4qIo1gCFAK",
+          "name": "Até o Próximo Carnaval",
+          "type": "single",
+          "total_tracks": 2,
+          "release_date": "2022-05-27",
+          "url": "https://open.spotify.com/album/7eKjbCk2rSfN4qIo1gCFAK",
+          "image": "https://i.scdn.co/image/ab67616d0000b273eb0ea96cc27ead3f2859515c",
+          "artists": [
+            "Sotam",
+            "Carla Sol",
+            "Rob"
+          ]
+        }
+      },
+      {
+        "rank": 35,
+        "track": "Perigo e Adrenalina",
+        "album": {
+          "id": "0PwwCnbPX0A6AiiRolXUJm",
+          "name": "ERREJOTACULTDRILL, Vol. 2 - Esquema Novo",
+          "type": "album",
+          "total_tracks": 8,
+          "release_date": "2023-07-28",
+          "url": "https://open.spotify.com/album/0PwwCnbPX0A6AiiRolXUJm",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737687df99c7b344e0a4e626e4",
+          "artists": [
+            "Big Bllakk",
+            "Rock Danger"
+          ]
+        }
+      },
+      {
+        "rank": 36,
+        "track": "Vivência Maldita - Ao Vivo no SALA",
+        "album": {
+          "id": "4keceXyeWUHUISTQ3cDgyS",
+          "name": "LEALL Ao Vivo no SALA",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-10-29",
+          "url": "https://open.spotify.com/album/4keceXyeWUHUISTQ3cDgyS",
+          "image": "https://i.scdn.co/image/ab67616d0000b27305c9821fd1e9851c3208e098",
+          "artists": [
+            "LEALL",
+            "Podpah Records"
+          ]
+        }
+      },
+      {
+        "rank": 37,
+        "track": "Corre",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 38,
+        "track": "2h30",
+        "album": {
+          "id": "3XopVdEcVEZHbk1yJQlXHO",
+          "name": "Fique o tempo que precisar",
+          "type": "single",
+          "total_tracks": 3,
+          "release_date": "2025-09-16",
+          "url": "https://open.spotify.com/album/3XopVdEcVEZHbk1yJQlXHO",
+          "image": "https://i.scdn.co/image/ab67616d0000b273144899d34dca33f91b1e7f3e",
+          "artists": [
+            "Sotam",
+            "Rob",
+            "Pulim"
+          ]
+        }
+      },
+      {
+        "rank": 39,
+        "track": "Q Se Foda",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 40,
+        "track": "Biquíni",
+        "album": {
+          "id": "6k9jVRNVQRkPrqrT8PGpGI",
+          "name": "Até o Próximo Carnaval, Vol. 3",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-02-12",
+          "url": "https://open.spotify.com/album/6k9jVRNVQRkPrqrT8PGpGI",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ad4a0699e444c24c35448e13",
+          "artists": [
+            "Sotam"
+          ]
+        }
+      },
+      {
+        "rank": 41,
+        "track": "Leave Me Alone - 2012 Remaster",
+        "album": {
+          "id": "3Us57CjssWnHjTUIXBuIeH",
+          "name": "Bad (Remastered)",
+          "type": "album",
+          "total_tracks": 11,
+          "release_date": "1987-08-31",
+          "url": "https://open.spotify.com/album/3Us57CjssWnHjTUIXBuIeH",
+          "image": "https://i.scdn.co/image/ab67616d0000b273eb2087dcd1eb61f833bdedff",
+          "artists": [
+            "Michael Jackson"
+          ]
+        }
+      },
+      {
+        "rank": 42,
+        "track": "TODOS ESSES MANOS",
+        "album": {
+          "id": "1isEZTDWqASfLOXpzAWVlA",
+          "name": "ESSÊNCIA DE RISCO",
+          "type": "album",
+          "total_tracks": 18,
+          "release_date": "2026-10-02",
+          "url": "https://open.spotify.com/album/1isEZTDWqASfLOXpzAWVlA",
+          "image": "https://i.scdn.co/image/ab67616d0000b27323941484192e290cc3fd3481",
+          "artists": [
+            "Niink",
+            "Supernova Ent"
+          ]
+        }
+      },
+      {
+        "rank": 43,
+        "track": "Salad Caesar",
+        "album": {
+          "id": "0WgKF0bDe8aY4ZYK7qe8ii",
+          "name": "Para nunca nos tornarmos estranhos",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2024-10-10",
+          "url": "https://open.spotify.com/album/0WgKF0bDe8aY4ZYK7qe8ii",
+          "image": "https://i.scdn.co/image/ab67616d0000b27336b65e06fe3f8bc7319bc826",
+          "artists": [
+            "Sotam",
+            "Rob"
+          ]
+        }
+      },
+      {
+        "rank": 44,
+        "track": "Onde que Nós Taria? - Ao Vivo no SALA",
+        "album": {
+          "id": "4keceXyeWUHUISTQ3cDgyS",
+          "name": "LEALL Ao Vivo no SALA",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-10-29",
+          "url": "https://open.spotify.com/album/4keceXyeWUHUISTQ3cDgyS",
+          "image": "https://i.scdn.co/image/ab67616d0000b27305c9821fd1e9851c3208e098",
+          "artists": [
+            "LEALL",
+            "Podpah Records"
+          ]
+        }
+      },
+      {
+        "rank": 45,
+        "track": "Posso Mudar Meu Destino - Ao Vivo no SALA",
+        "album": {
+          "id": "4keceXyeWUHUISTQ3cDgyS",
+          "name": "LEALL Ao Vivo no SALA",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-10-29",
+          "url": "https://open.spotify.com/album/4keceXyeWUHUISTQ3cDgyS",
+          "image": "https://i.scdn.co/image/ab67616d0000b27305c9821fd1e9851c3208e098",
+          "artists": [
+            "LEALL",
+            "Podpah Records"
+          ]
+        }
+      },
+      {
+        "rank": 46,
+        "track": "Pela Minha Área - Ao Vivo no SALA",
+        "album": {
+          "id": "4keceXyeWUHUISTQ3cDgyS",
+          "name": "LEALL Ao Vivo no SALA",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-10-29",
+          "url": "https://open.spotify.com/album/4keceXyeWUHUISTQ3cDgyS",
+          "image": "https://i.scdn.co/image/ab67616d0000b27305c9821fd1e9851c3208e098",
+          "artists": [
+            "LEALL",
+            "Podpah Records"
+          ]
+        }
+      },
+      {
+        "rank": 47,
+        "track": "Era Digital - Ao Vivo no SALA",
+        "album": {
+          "id": "4keceXyeWUHUISTQ3cDgyS",
+          "name": "LEALL Ao Vivo no SALA",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-10-29",
+          "url": "https://open.spotify.com/album/4keceXyeWUHUISTQ3cDgyS",
+          "image": "https://i.scdn.co/image/ab67616d0000b27305c9821fd1e9851c3208e098",
+          "artists": [
+            "LEALL",
+            "Podpah Records"
+          ]
+        }
+      },
+      {
+        "rank": 48,
+        "track": "Don't Stop 'Til You Get Enough",
+        "album": {
+          "id": "2ZytN2cY4Zjrr9ukb2rqTP",
+          "name": "Off the Wall",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "1979-08-10",
+          "url": "https://open.spotify.com/album/2ZytN2cY4Zjrr9ukb2rqTP",
+          "image": "https://i.scdn.co/image/ab67616d0000b2732b74bf21c7e4f56758610949",
+          "artists": [
+            "Michael Jackson"
+          ]
+        }
+      },
+      {
+        "rank": 49,
+        "track": "Plug Pizza",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 50,
+        "track": "Sózin",
+        "album": {
+          "id": "7fSiapRFBXxlbVTjJxAe8X",
+          "name": "Até o Próximo Carnaval Vol.2",
+          "type": "single",
+          "total_tracks": 6,
+          "release_date": "2025-02-27",
+          "url": "https://open.spotify.com/album/7fSiapRFBXxlbVTjJxAe8X",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b8c6985a433be98c89c81b32",
+          "artists": [
+            "Sotam"
+          ]
+        }
+      },
+      {
+        "rank": 51,
+        "track": "Mandrake - Ao Vivo no SALA",
+        "album": {
+          "id": "6yUcI0K6YY37m1Tgs6Nuq6",
+          "name": "Kyan Ao Vivo no SALA",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-07-30",
+          "url": "https://open.spotify.com/album/6yUcI0K6YY37m1Tgs6Nuq6",
+          "image": "https://i.scdn.co/image/ab67616d0000b2731981bee752757613cdc0a0d5",
+          "artists": [
+            "Podpah Records",
+            "Kyan"
+          ]
+        }
+      },
+      {
+        "rank": 52,
+        "track": "Blame It on the Boogie",
+        "album": {
+          "id": "46yTC334aJI4QTv4lkzj3a",
+          "name": "Destiny",
+          "type": "album",
+          "total_tracks": 8,
+          "release_date": "1978-12-17",
+          "url": "https://open.spotify.com/album/46yTC334aJI4QTv4lkzj3a",
+          "image": "https://i.scdn.co/image/ab67616d0000b2739daf7b461a827acbbb0e4971",
+          "artists": [
+            "The Jacksons"
+          ]
+        }
+      },
+      {
+        "rank": 53,
+        "track": "Who's Lovin' You",
+        "album": {
+          "id": "51uoKRa8vT5SULrlF8s2t1",
+          "name": "Diana Ross Presents The Jackson 5",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "1969-12-18",
+          "url": "https://open.spotify.com/album/51uoKRa8vT5SULrlF8s2t1",
+          "image": "https://i.scdn.co/image/ab67616d0000b27316aaf05fe82237576a7d0e38",
+          "artists": [
+            "The Jackson 5"
+          ]
+        }
+      },
+      {
+        "rank": 54,
+        "track": "Sinceramente",
+        "album": {
+          "id": "2bYvStQ8QvwuAKvq7H0FK2",
+          "name": "Sinceramente",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2025-11-13",
+          "url": "https://open.spotify.com/album/2bYvStQ8QvwuAKvq7H0FK2",
+          "image": "https://i.scdn.co/image/ab67616d0000b273e6e501587e56bb2730b6cb4a",
+          "artists": [
+            "Sotam",
+            "Rob",
+            "Vertigo"
+          ]
+        }
+      },
+      {
+        "rank": 55,
+        "track": "INTRO",
+        "album": {
+          "id": "0GFb1J3CPd9yxDwyD5d6iC",
+          "name": "PARA: TODAS QUE FINGI AMAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-02-24",
+          "url": "https://open.spotify.com/album/0GFb1J3CPd9yxDwyD5d6iC",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ff2978d9b1bad290df2ba589",
+          "artists": [
+            "Alee",
+            "Klisman"
+          ]
+        }
+      },
+      {
+        "rank": 56,
+        "track": "Cura",
+        "album": {
+          "id": "6k9jVRNVQRkPrqrT8PGpGI",
+          "name": "Até o Próximo Carnaval, Vol. 3",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-02-12",
+          "url": "https://open.spotify.com/album/6k9jVRNVQRkPrqrT8PGpGI",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ad4a0699e444c24c35448e13",
+          "artists": [
+            "Sotam"
+          ]
+        }
+      },
+      {
+        "rank": 57,
+        "track": "Bloquinho",
+        "album": {
+          "id": "7fSiapRFBXxlbVTjJxAe8X",
+          "name": "Até o Próximo Carnaval Vol.2",
+          "type": "single",
+          "total_tracks": 6,
+          "release_date": "2025-02-27",
+          "url": "https://open.spotify.com/album/7fSiapRFBXxlbVTjJxAe8X",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b8c6985a433be98c89c81b32",
+          "artists": [
+            "Sotam"
+          ]
+        }
+      },
+      {
+        "rank": 58,
+        "track": "O Que Será (À Flor Da Terra)",
+        "album": {
+          "id": "7dCJBJ6x6xJqlUMSDkPejs",
+          "name": "O Que Será (À Flor Da Terra)",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2026-08-21",
+          "url": "https://open.spotify.com/album/7dCJBJ6x6xJqlUMSDkPejs",
+          "image": "https://i.scdn.co/image/ab67616d0000b27352a4cceb5f64ec8fc94b2f99",
+          "artists": [
+            "VANDAL",
+            "Don L",
+            "Felipe Poeta"
+          ]
+        }
+      },
+      {
+        "rank": 59,
+        "track": "Apuração",
+        "album": {
+          "id": "7fSiapRFBXxlbVTjJxAe8X",
+          "name": "Até o Próximo Carnaval Vol.2",
+          "type": "single",
+          "total_tracks": 6,
+          "release_date": "2025-02-27",
+          "url": "https://open.spotify.com/album/7fSiapRFBXxlbVTjJxAe8X",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b8c6985a433be98c89c81b32",
+          "artists": [
+            "Sotam"
+          ]
+        }
+      },
+      {
+        "rank": 60,
+        "track": "Umas e Outras",
+        "album": {
+          "id": "0WgKF0bDe8aY4ZYK7qe8ii",
+          "name": "Para nunca nos tornarmos estranhos",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2024-10-10",
+          "url": "https://open.spotify.com/album/0WgKF0bDe8aY4ZYK7qe8ii",
+          "image": "https://i.scdn.co/image/ab67616d0000b27336b65e06fe3f8bc7319bc826",
+          "artists": [
+            "Sotam",
+            "Rob"
+          ]
+        }
+      },
+      {
+        "rank": 61,
+        "track": "JENNIFER",
+        "album": {
+          "id": "0GFb1J3CPd9yxDwyD5d6iC",
+          "name": "PARA: TODAS QUE FINGI AMAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-02-24",
+          "url": "https://open.spotify.com/album/0GFb1J3CPd9yxDwyD5d6iC",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ff2978d9b1bad290df2ba589",
+          "artists": [
+            "Alee",
+            "Klisman"
+          ]
+        }
+      },
+      {
+        "rank": 62,
+        "track": "Nós Que Tá",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 63,
+        "track": "Off the Wall",
+        "album": {
+          "id": "2ZytN2cY4Zjrr9ukb2rqTP",
+          "name": "Off the Wall",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "1979-08-10",
+          "url": "https://open.spotify.com/album/2ZytN2cY4Zjrr9ukb2rqTP",
+          "image": "https://i.scdn.co/image/ab67616d0000b2732b74bf21c7e4f56758610949",
+          "artists": [
+            "Michael Jackson"
+          ]
+        }
+      },
+      {
+        "rank": 64,
+        "track": "Sucessagem",
+        "album": {
+          "id": "5PFd9qeZkm2U9DjHxWNb7F",
+          "name": "Sucessagem",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2024-04-30",
+          "url": "https://open.spotify.com/album/5PFd9qeZkm2U9DjHxWNb7F",
+          "image": "https://i.scdn.co/image/ab67616d0000b2731ce3b94b91c7dc0680b7d3d2",
+          "artists": [
+            "Mulambo",
+            "ykymani"
+          ]
+        }
+      },
+      {
+        "rank": 65,
+        "track": "Workin' Day and Night",
+        "album": {
+          "id": "2ZytN2cY4Zjrr9ukb2rqTP",
+          "name": "Off the Wall",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "1979-08-10",
+          "url": "https://open.spotify.com/album/2ZytN2cY4Zjrr9ukb2rqTP",
+          "image": "https://i.scdn.co/image/ab67616d0000b2732b74bf21c7e4f56758610949",
+          "artists": [
+            "Michael Jackson"
+          ]
+        }
+      },
+      {
+        "rank": 66,
+        "track": "3AM (PXT4 RASA) - Remix",
+        "album": {
+          "id": "1acHuLX2pd5QNZ46ZvHD8r",
+          "name": "3AM (PXT4 RASA) [Remix]",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2023-04-21",
+          "url": "https://open.spotify.com/album/1acHuLX2pd5QNZ46ZvHD8r",
+          "image": "https://i.scdn.co/image/ab67616d0000b27301d2e8cb940edb2b3b2bec7e",
+          "artists": [
+            "Sotam",
+            "AJULLIACOSTA",
+            "Matheus Muniz"
+          ]
+        }
+      },
+      {
+        "rank": 67,
+        "track": "Human Nature",
+        "album": {
+          "id": "2ANVost0y2y52ema1E9xAZ",
+          "name": "Thriller",
+          "type": "album",
+          "total_tracks": 9,
+          "release_date": "1982-11-30",
+          "url": "https://open.spotify.com/album/2ANVost0y2y52ema1E9xAZ",
+          "image": "https://i.scdn.co/image/ab67616d0000b27332a7d87248d1b75463483df5",
+          "artists": [
+            "Michael Jackson"
+          ]
+        }
+      },
+      {
+        "rank": 68,
+        "track": "sintomas de saudade",
+        "album": {
+          "id": "5hegLclkT2Nt4zt5I3dWSx",
+          "name": "Nos Tornamos Estranhos",
+          "type": "album",
+          "total_tracks": 8,
+          "release_date": "2025-06-25",
+          "url": "https://open.spotify.com/album/5hegLclkT2Nt4zt5I3dWSx",
+          "image": "https://i.scdn.co/image/ab67616d0000b27344179ae578b62df7536e09e2",
+          "artists": [
+            "Sotam",
+            "Rob"
+          ]
+        }
+      },
+      {
+        "rank": 69,
+        "track": "O Que Ele Sentiu?",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 70,
+        "track": "Maria, Pt. 2",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 71,
+        "track": "Recaída",
+        "album": {
+          "id": "2e5eqvR4bgZoPEuJzS2w02",
+          "name": "Recaída",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2025-02-14",
+          "url": "https://open.spotify.com/album/2e5eqvR4bgZoPEuJzS2w02",
+          "image": "https://i.scdn.co/image/ab67616d0000b273baf5436c3b1aa7178c4a22d1",
+          "artists": [
+            "Sotam",
+            "Carla Sol"
+          ]
+        }
+      },
+      {
+        "rank": 72,
+        "track": "Vem Fácil",
+        "album": {
+          "id": "0PwwCnbPX0A6AiiRolXUJm",
+          "name": "ERREJOTACULTDRILL, Vol. 2 - Esquema Novo",
+          "type": "album",
+          "total_tracks": 8,
+          "release_date": "2023-07-28",
+          "url": "https://open.spotify.com/album/0PwwCnbPX0A6AiiRolXUJm",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737687df99c7b344e0a4e626e4",
+          "artists": [
+            "Big Bllakk",
+            "Rock Danger"
+          ]
+        }
+      },
+      {
+        "rank": 73,
+        "track": "Smooth Criminal - 2012 Remaster",
+        "album": {
+          "id": "3Us57CjssWnHjTUIXBuIeH",
+          "name": "Bad (Remastered)",
+          "type": "album",
+          "total_tracks": 11,
+          "release_date": "1987-08-31",
+          "url": "https://open.spotify.com/album/3Us57CjssWnHjTUIXBuIeH",
+          "image": "https://i.scdn.co/image/ab67616d0000b273eb2087dcd1eb61f833bdedff",
+          "artists": [
+            "Michael Jackson"
+          ]
+        }
+      },
+      {
+        "rank": 74,
+        "track": "Maçã",
+        "album": {
+          "id": "7vRgYe1RGL5md2vIZQadmW",
+          "name": "MIXTAPE EU MERMO",
+          "type": "album",
+          "total_tracks": 11,
+          "release_date": "2023-10-26",
+          "url": "https://open.spotify.com/album/7vRgYe1RGL5md2vIZQadmW",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733ea2d2bd7b609c03fe5b0aae",
+          "artists": [
+            "Pineapple StormTv",
+            "Derxan"
+          ]
+        }
+      },
+      {
+        "rank": 75,
+        "track": "tóxico freestyle",
+        "album": {
+          "id": "5hegLclkT2Nt4zt5I3dWSx",
+          "name": "Nos Tornamos Estranhos",
+          "type": "album",
+          "total_tracks": 8,
+          "release_date": "2025-06-25",
+          "url": "https://open.spotify.com/album/5hegLclkT2Nt4zt5I3dWSx",
+          "image": "https://i.scdn.co/image/ab67616d0000b27344179ae578b62df7536e09e2",
+          "artists": [
+            "Sotam",
+            "Rob"
+          ]
+        }
+      },
+      {
+        "rank": 76,
+        "track": "Quarta de cinzas",
+        "album": {
+          "id": "7fSiapRFBXxlbVTjJxAe8X",
+          "name": "Até o Próximo Carnaval Vol.2",
+          "type": "single",
+          "total_tracks": 6,
+          "release_date": "2025-02-27",
+          "url": "https://open.spotify.com/album/7fSiapRFBXxlbVTjJxAe8X",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b8c6985a433be98c89c81b32",
+          "artists": [
+            "Sotam"
+          ]
+        }
+      },
+      {
+        "rank": 77,
+        "track": "Los Pollos",
+        "album": {
+          "id": "7vRgYe1RGL5md2vIZQadmW",
+          "name": "MIXTAPE EU MERMO",
+          "type": "album",
+          "total_tracks": 11,
+          "release_date": "2023-10-26",
+          "url": "https://open.spotify.com/album/7vRgYe1RGL5md2vIZQadmW",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733ea2d2bd7b609c03fe5b0aae",
+          "artists": [
+            "Pineapple StormTv",
+            "Derxan"
+          ]
+        }
+      },
+      {
+        "rank": 78,
+        "track": "Bad - 2012 Remaster",
+        "album": {
+          "id": "3Us57CjssWnHjTUIXBuIeH",
+          "name": "Bad (Remastered)",
+          "type": "album",
+          "total_tracks": 11,
+          "release_date": "1987-08-31",
+          "url": "https://open.spotify.com/album/3Us57CjssWnHjTUIXBuIeH",
+          "image": "https://i.scdn.co/image/ab67616d0000b273eb2087dcd1eb61f833bdedff",
+          "artists": [
+            "Michael Jackson"
+          ]
+        }
+      },
+      {
+        "rank": 79,
+        "track": "Caravaggio Com Colar de Gandhy",
+        "album": {
+          "id": "0T6NLOJMmjD6xyvzNswmnn",
+          "name": "HASOS",
+          "type": "album",
+          "total_tracks": 18,
+          "release_date": "2025-11-18",
+          "url": "https://open.spotify.com/album/0T6NLOJMmjD6xyvzNswmnn",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737a50c33e8a24caabaf0f2376",
+          "artists": [
+            "Baco Exu do Blues"
+          ]
+        }
+      },
+      {
+        "rank": 80,
+        "track": "P.Y.T. (Pretty Young Thing)",
+        "album": {
+          "id": "2ANVost0y2y52ema1E9xAZ",
+          "name": "Thriller",
+          "type": "album",
+          "total_tracks": 9,
+          "release_date": "1982-11-30",
+          "url": "https://open.spotify.com/album/2ANVost0y2y52ema1E9xAZ",
+          "image": "https://i.scdn.co/image/ab67616d0000b27332a7d87248d1b75463483df5",
+          "artists": [
+            "Michael Jackson"
+          ]
+        }
+      },
+      {
+        "rank": 81,
+        "track": "NUEVAYoL",
+        "album": {
+          "id": "5K79FLRUCSysQnVESLcTdb",
+          "name": "DeBÍ TiRAR MáS FOToS",
+          "type": "album",
+          "total_tracks": 17,
+          "release_date": "2025-01-05",
+          "url": "https://open.spotify.com/album/5K79FLRUCSysQnVESLcTdb",
+          "image": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411",
+          "artists": [
+            "Bad Bunny"
+          ]
+        }
+      },
+      {
+        "rank": 82,
+        "track": "ROBERTA",
+        "album": {
+          "id": "0GFb1J3CPd9yxDwyD5d6iC",
+          "name": "PARA: TODAS QUE FINGI AMAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-02-24",
+          "url": "https://open.spotify.com/album/0GFb1J3CPd9yxDwyD5d6iC",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ff2978d9b1bad290df2ba589",
+          "artists": [
+            "Alee",
+            "Klisman"
+          ]
+        }
+      },
+      {
+        "rank": 83,
+        "track": "Vai Matar ou Vai Morrer",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 84,
+        "track": "cara ruim",
+        "album": {
+          "id": "5hegLclkT2Nt4zt5I3dWSx",
+          "name": "Nos Tornamos Estranhos",
+          "type": "album",
+          "total_tracks": 8,
+          "release_date": "2025-06-25",
+          "url": "https://open.spotify.com/album/5hegLclkT2Nt4zt5I3dWSx",
+          "image": "https://i.scdn.co/image/ab67616d0000b27344179ae578b62df7536e09e2",
+          "artists": [
+            "Sotam",
+            "Rob"
+          ]
+        }
+      },
+      {
+        "rank": 85,
+        "track": "Nuvem",
+        "album": {
+          "id": "0WgKF0bDe8aY4ZYK7qe8ii",
+          "name": "Para nunca nos tornarmos estranhos",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2024-10-10",
+          "url": "https://open.spotify.com/album/0WgKF0bDe8aY4ZYK7qe8ii",
+          "image": "https://i.scdn.co/image/ab67616d0000b27336b65e06fe3f8bc7319bc826",
+          "artists": [
+            "Sotam",
+            "Rob"
+          ]
+        }
+      },
+      {
+        "rank": 86,
+        "track": "C’EST LA VIE",
+        "album": {
+          "id": "3qbfxWGIF45fv8btLzrsDR",
+          "name": "FREQUÊNCIA LUNAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-05-28",
+          "url": "https://open.spotify.com/album/3qbfxWGIF45fv8btLzrsDR",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a9ddb70d995c3045551e07c3",
+          "artists": [
+            "BUDAH"
+          ]
+        }
+      },
+      {
+        "rank": 87,
+        "track": "Capítulo 1",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 88,
+        "track": "Splinter",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 89,
+        "track": "Dez e Faixa",
+        "album": {
+          "id": "2zBsNCMQxokxViSI9kiaQX",
+          "name": "Músicas Para Fumar Balão",
+          "type": "album",
+          "total_tracks": 11,
+          "release_date": "2023-04-20",
+          "url": "https://open.spotify.com/album/2zBsNCMQxokxViSI9kiaQX",
+          "image": "https://i.scdn.co/image/ab67616d0000b2739ba5d5faa864268753f6b08b",
+          "artists": [
+            "Pineapple StormTv",
+            "Derxan",
+            "Big Bllakk"
+          ]
+        }
+      },
+      {
+        "rank": 90,
+        "track": "Tanto faz",
+        "album": {
+          "id": "7fSiapRFBXxlbVTjJxAe8X",
+          "name": "Até o Próximo Carnaval Vol.2",
+          "type": "single",
+          "total_tracks": 6,
+          "release_date": "2025-02-27",
+          "url": "https://open.spotify.com/album/7fSiapRFBXxlbVTjJxAe8X",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b8c6985a433be98c89c81b32",
+          "artists": [
+            "Sotam"
+          ]
+        }
+      },
+      {
+        "rank": 91,
+        "track": "Passado Presente",
+        "album": {
+          "id": "7H5BPDj13U6ZyohcUtFQyX",
+          "name": "Achei que era Doce",
+          "type": "album",
+          "total_tracks": 13,
+          "release_date": "2026-07-30",
+          "url": "https://open.spotify.com/album/7H5BPDj13U6ZyohcUtFQyX",
+          "image": "https://i.scdn.co/image/ab67616d0000b273d1a2d403c54d3a3eba2a97d9",
+          "artists": [
+            "Rô Rosa",
+            "Patricio Sid",
+            "EME Lab"
+          ]
+        }
+      },
+      {
+        "rank": 92,
+        "track": "Mãe",
+        "album": {
+          "id": "2AgttFsLZ4V3hRuxuH6DZe",
+          "name": "Uma Conversa Com o Diabo",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-05-15",
+          "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+          "artists": [
+            "Drizzy"
+          ]
+        }
+      },
+      {
+        "rank": 93,
+        "track": "1 Coríntios 6:12",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 94,
+        "track": "Poetas No Topo - Democracia",
+        "album": {
+          "id": "1YwamDRxBDy5oNaxreXEz6",
+          "name": "Poetas No Topo - Democracia",
+          "type": "compilation",
+          "total_tracks": 1,
+          "release_date": "2026-10-23",
+          "url": "https://open.spotify.com/album/1YwamDRxBDy5oNaxreXEz6",
+          "image": "https://i.scdn.co/image/ab67616d0000b27339c2d481077cd4c9f46accf4",
+          "artists": [
+            "Various Artists"
+          ]
+        }
+      },
+      {
+        "rank": 95,
+        "track": "N*Guin",
+        "album": {
+          "id": "43KSg1Gi3ZV3NBsUAnH2jH",
+          "name": "Dai a Cesar o Que É de Cesar",
+          "type": "compilation",
+          "total_tracks": 7,
+          "release_date": "2021-09-09",
+          "url": "https://open.spotify.com/album/43KSg1Gi3ZV3NBsUAnH2jH",
+          "image": "https://i.scdn.co/image/ab67616d0000b27398c6280f714db45d3f88aff5",
+          "artists": [
+            "Various Artists"
+          ]
+        }
+      },
+      {
+        "rank": 96,
+        "track": "TAPC",
+        "album": {
+          "id": "5hegLclkT2Nt4zt5I3dWSx",
+          "name": "Nos Tornamos Estranhos",
+          "type": "album",
+          "total_tracks": 8,
+          "release_date": "2025-06-25",
+          "url": "https://open.spotify.com/album/5hegLclkT2Nt4zt5I3dWSx",
+          "image": "https://i.scdn.co/image/ab67616d0000b27344179ae578b62df7536e09e2",
+          "artists": [
+            "Sotam",
+            "Rob"
+          ]
+        }
+      },
+      {
+        "rank": 97,
+        "track": "You Rock My World",
+        "album": {
+          "id": "52E4RP7XDzalpIrOgSTgiQ",
+          "name": "Invincible",
+          "type": "album",
+          "total_tracks": 16,
+          "release_date": "2001-10-29",
+          "url": "https://open.spotify.com/album/52E4RP7XDzalpIrOgSTgiQ",
+          "image": "https://i.scdn.co/image/ab67616d0000b27376bfd700e0c47fae7f2c7b75",
+          "artists": [
+            "Michael Jackson"
+          ]
+        }
+      },
+      {
+        "rank": 98,
+        "track": "nós",
+        "album": {
+          "id": "5hegLclkT2Nt4zt5I3dWSx",
+          "name": "Nos Tornamos Estranhos",
+          "type": "album",
+          "total_tracks": 8,
+          "release_date": "2025-06-25",
+          "url": "https://open.spotify.com/album/5hegLclkT2Nt4zt5I3dWSx",
+          "image": "https://i.scdn.co/image/ab67616d0000b27344179ae578b62df7536e09e2",
+          "artists": [
+            "Sotam",
+            "Rob"
+          ]
+        }
+      },
+      {
+        "rank": 99,
+        "track": "Arrependidaço (Onde Você Anda)",
+        "album": {
+          "id": "3q2x3jEOwVOL0BUU5F5k1E",
+          "name": "Sentimento",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2026-01-22",
+          "url": "https://open.spotify.com/album/3q2x3jEOwVOL0BUU5F5k1E",
+          "image": "https://i.scdn.co/image/ab67616d0000b273345704e17026f0cad49fc34a",
+          "artists": [
+            "Ferrugem"
+          ]
+        }
+      }
+    ],
+    "long_term": [
+      {
+        "rank": 1,
+        "track": "Tudo Mudou Depois do Show da Lauryn",
+        "album": {
+          "id": "71Su9gwBJWGZfcALMbK73I",
+          "name": "Entre Praças, Papéis e Pastéis de Nata",
+          "type": "single",
+          "total_tracks": 5,
+          "release_date": "2026-09-08",
+          "url": "https://open.spotify.com/album/71Su9gwBJWGZfcALMbK73I",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b8071efc570e7cb31d68242e",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 2,
+        "track": "Chorei Afinadin",
+        "album": {
+          "id": "71Su9gwBJWGZfcALMbK73I",
+          "name": "Entre Praças, Papéis e Pastéis de Nata",
+          "type": "single",
+          "total_tracks": 5,
+          "release_date": "2026-09-08",
+          "url": "https://open.spotify.com/album/71Su9gwBJWGZfcALMbK73I",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b8071efc570e7cb31d68242e",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 3,
+        "track": "LUZ, CAMA E AÇÃO",
+        "album": {
+          "id": "4F0IyhC2CjV5DtBK0uo5eM",
+          "name": "CAOS DLX",
+          "type": "album",
+          "total_tracks": 24,
+          "release_date": "2025-07-24",
+          "url": "https://open.spotify.com/album/4F0IyhC2CjV5DtBK0uo5eM",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733d0c0a54ae4d46f8cbe496a5",
+          "artists": [
+            "Alee"
+          ]
+        }
+      },
+      {
+        "rank": 4,
+        "track": "This Is How It Feels (with Laufey)",
+        "album": {
+          "id": "3rrrTOHiXGzuW4FP7t0O1A",
+          "name": "Petals to Thorns",
+          "type": "single",
+          "total_tracks": 9,
+          "release_date": "2023-05-26",
+          "url": "https://open.spotify.com/album/3rrrTOHiXGzuW4FP7t0O1A",
+          "image": "https://i.scdn.co/image/ab67616d0000b27364fa1bda999f4fbd2b7c4bb7",
+          "artists": [
+            "d4vd"
+          ]
+        }
+      },
+      {
+        "rank": 5,
+        "track": "Ela Foi Embora",
+        "album": {
+          "id": "3NFFMgSqukbyO7xkVEBGfv",
+          "name": "Ela Foi Embora",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2024-12-12",
+          "url": "https://open.spotify.com/album/3NFFMgSqukbyO7xkVEBGfv",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ca4b6870706037268f1b8db1",
+          "artists": [
+            "Various Artists"
+          ]
+        }
+      },
+      {
+        "rank": 6,
+        "track": "Dom ou Maldição¿",
+        "album": {
+          "id": "71Su9gwBJWGZfcALMbK73I",
+          "name": "Entre Praças, Papéis e Pastéis de Nata",
+          "type": "single",
+          "total_tracks": 5,
+          "release_date": "2026-09-08",
+          "url": "https://open.spotify.com/album/71Su9gwBJWGZfcALMbK73I",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b8071efc570e7cb31d68242e",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 7,
+        "track": "Ensinamentos de Mama",
+        "album": {
+          "id": "71Su9gwBJWGZfcALMbK73I",
+          "name": "Entre Praças, Papéis e Pastéis de Nata",
+          "type": "single",
+          "total_tracks": 5,
+          "release_date": "2026-09-08",
+          "url": "https://open.spotify.com/album/71Su9gwBJWGZfcALMbK73I",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b8071efc570e7cb31d68242e",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 8,
+        "track": "MULHER BRASILEIRA",
+        "album": {
+          "id": "4530wDuVkqhhnJsGma5qKX",
+          "name": "Você Precisa do Álibi",
+          "type": "single",
+          "total_tracks": 6,
+          "release_date": "2025-12-11",
+          "url": "https://open.spotify.com/album/4530wDuVkqhhnJsGma5qKX",
+          "image": "https://i.scdn.co/image/ab67616d0000b273fd244fa04b37e18e33591a09",
+          "artists": [
+            "LEALL",
+            "Rock Danger"
+          ]
+        }
+      },
+      {
+        "rank": 9,
+        "track": "Alice e o Jaguadarte",
+        "album": {
+          "id": "0q7BnzgfpF9TiaYAN01K3E",
+          "name": "Até A Última Rima",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-09-02",
+          "url": "https://open.spotify.com/album/0q7BnzgfpF9TiaYAN01K3E",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a4b42a2a9bf7df4c7033f9c0",
+          "artists": [
+            "Jotapê",
+            "Papatinho"
+          ]
+        }
+      },
+      {
+        "rank": 10,
+        "track": "QQ CÊ QUER AQUI ?",
+        "album": {
+          "id": "5t78IIG7tiWQ9RUYApAJFG",
+          "name": "Quanto Mais Eu Como, Mais Fome Eu Sinto !",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2025-03-13",
+          "url": "https://open.spotify.com/album/5t78IIG7tiWQ9RUYApAJFG",
+          "image": "https://i.scdn.co/image/ab67616d0000b273e9bb41626c8d91fb7c35f791",
+          "artists": [
+            "Djonga"
+          ]
+        }
+      },
+      {
+        "rank": 11,
+        "track": "Confusão",
+        "album": {
+          "id": "71Su9gwBJWGZfcALMbK73I",
+          "name": "Entre Praças, Papéis e Pastéis de Nata",
+          "type": "single",
+          "total_tracks": 5,
+          "release_date": "2026-09-08",
+          "url": "https://open.spotify.com/album/71Su9gwBJWGZfcALMbK73I",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b8071efc570e7cb31d68242e",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 12,
+        "track": "INTRO",
+        "album": {
+          "id": "0GFb1J3CPd9yxDwyD5d6iC",
+          "name": "PARA: TODAS QUE FINGI AMAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-02-24",
+          "url": "https://open.spotify.com/album/0GFb1J3CPd9yxDwyD5d6iC",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ff2978d9b1bad290df2ba589",
+          "artists": [
+            "Alee",
+            "Klisman"
+          ]
+        }
+      },
+      {
+        "rank": 13,
+        "track": "Sleep Well",
+        "album": {
+          "id": "3rrrTOHiXGzuW4FP7t0O1A",
+          "name": "Petals to Thorns",
+          "type": "single",
+          "total_tracks": 9,
+          "release_date": "2023-05-26",
+          "url": "https://open.spotify.com/album/3rrrTOHiXGzuW4FP7t0O1A",
+          "image": "https://i.scdn.co/image/ab67616d0000b27364fa1bda999f4fbd2b7c4bb7",
+          "artists": [
+            "d4vd"
+          ]
+        }
+      },
+      {
+        "rank": 14,
+        "track": "Jam #01 - Pente Longo",
+        "album": {
+          "id": "04DORdVCPAw3R24dYhO9jR",
+          "name": "Jam #1",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2024-10-03",
+          "url": "https://open.spotify.com/album/04DORdVCPAw3R24dYhO9jR",
+          "image": "https://i.scdn.co/image/ab67616d0000b273cf607cbb3b0bd9a109b04358",
+          "artists": [
+            "NADAMAL"
+          ]
+        }
+      },
+      {
+        "rank": 15,
+        "track": "Dez e Faixa",
+        "album": {
+          "id": "2zBsNCMQxokxViSI9kiaQX",
+          "name": "Músicas Para Fumar Balão",
+          "type": "album",
+          "total_tracks": 11,
+          "release_date": "2023-04-20",
+          "url": "https://open.spotify.com/album/2zBsNCMQxokxViSI9kiaQX",
+          "image": "https://i.scdn.co/image/ab67616d0000b2739ba5d5faa864268753f6b08b",
+          "artists": [
+            "Pineapple StormTv",
+            "Derxan",
+            "Big Bllakk"
+          ]
+        }
+      },
+      {
+        "rank": 16,
+        "track": "FOME",
+        "album": {
+          "id": "5t78IIG7tiWQ9RUYApAJFG",
+          "name": "Quanto Mais Eu Como, Mais Fome Eu Sinto !",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2025-03-13",
+          "url": "https://open.spotify.com/album/5t78IIG7tiWQ9RUYApAJFG",
+          "image": "https://i.scdn.co/image/ab67616d0000b273e9bb41626c8d91fb7c35f791",
+          "artists": [
+            "Djonga"
+          ]
+        }
+      },
+      {
+        "rank": 17,
+        "track": "Pior Que o Mal",
+        "album": {
+          "id": "0T6NLOJMmjD6xyvzNswmnn",
+          "name": "HASOS",
+          "type": "album",
+          "total_tracks": 18,
+          "release_date": "2025-11-18",
+          "url": "https://open.spotify.com/album/0T6NLOJMmjD6xyvzNswmnn",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737a50c33e8a24caabaf0f2376",
+          "artists": [
+            "Baco Exu do Blues"
+          ]
+        }
+      },
+      {
+        "rank": 18,
+        "track": "ALPINISTA SOCIAL",
+        "album": {
+          "id": "6fgLXQA1I40kOPXy8G4BK8",
+          "name": "CAOS",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2024-09-23",
+          "url": "https://open.spotify.com/album/6fgLXQA1I40kOPXy8G4BK8",
+          "image": "https://i.scdn.co/image/ab67616d0000b273eb021b18fcead1189954756d",
+          "artists": [
+            "Alee"
+          ]
+        }
+      },
+      {
+        "rank": 19,
+        "track": "TEMPO DO OURO",
+        "album": {
+          "id": "6fgLXQA1I40kOPXy8G4BK8",
+          "name": "CAOS",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2024-09-23",
+          "url": "https://open.spotify.com/album/6fgLXQA1I40kOPXy8G4BK8",
+          "image": "https://i.scdn.co/image/ab67616d0000b273eb021b18fcead1189954756d",
+          "artists": [
+            "Alee"
+          ]
+        }
+      },
+      {
+        "rank": 20,
+        "track": "Esquema de Pirâmide (feat. Veigh)",
+        "album": {
+          "id": "0YjB0YhxamEA5CgPJrWdAb",
+          "name": "Mixtape Supernova Vol.1",
+          "type": "album",
+          "total_tracks": 15,
+          "release_date": "2024-12-12",
+          "url": "https://open.spotify.com/album/0YjB0YhxamEA5CgPJrWdAb",
+          "image": "https://i.scdn.co/image/ab67616d0000b273713d95d98ccacb9f6f4f14d1",
+          "artists": [
+            "Supernova Ent"
+          ]
+        }
+      },
+      {
+        "rank": 21,
+        "track": "Aventura",
+        "album": {
+          "id": "0PwwCnbPX0A6AiiRolXUJm",
+          "name": "ERREJOTACULTDRILL, Vol. 2 - Esquema Novo",
+          "type": "album",
+          "total_tracks": 8,
+          "release_date": "2023-07-28",
+          "url": "https://open.spotify.com/album/0PwwCnbPX0A6AiiRolXUJm",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737687df99c7b344e0a4e626e4",
+          "artists": [
+            "Big Bllakk",
+            "Rock Danger"
+          ]
+        }
+      },
+      {
+        "rank": 22,
+        "track": "Remember the Time",
+        "album": {
+          "id": "0oX4SealMgNXrvRDhqqOKg",
+          "name": "Dangerous",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "1991-11-13",
+          "url": "https://open.spotify.com/album/0oX4SealMgNXrvRDhqqOKg",
+          "image": "https://i.scdn.co/image/ab67616d0000b273bf4cf0f48b94d0c8297b751a",
+          "artists": [
+            "Michael Jackson"
+          ]
+        }
+      },
+      {
+        "rank": 23,
+        "track": "LULU (incidental O Último Romântico)",
+        "album": {
+          "id": "0q7BnzgfpF9TiaYAN01K3E",
+          "name": "Até A Última Rima",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-09-02",
+          "url": "https://open.spotify.com/album/0q7BnzgfpF9TiaYAN01K3E",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a4b42a2a9bf7df4c7033f9c0",
+          "artists": [
+            "Jotapê",
+            "Papatinho"
+          ]
+        }
+      },
+      {
+        "rank": 24,
+        "track": "EDUARDA",
+        "album": {
+          "id": "0GFb1J3CPd9yxDwyD5d6iC",
+          "name": "PARA: TODAS QUE FINGI AMAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-02-24",
+          "url": "https://open.spotify.com/album/0GFb1J3CPd9yxDwyD5d6iC",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ff2978d9b1bad290df2ba589",
+          "artists": [
+            "Alee",
+            "Klisman"
+          ]
+        }
+      },
+      {
+        "rank": 25,
+        "track": "Fresh Sesh #02 - Sinais de Sucessagem",
+        "album": {
+          "id": "1uoUpCO6SWml6hqHwfDTy9",
+          "name": "Fresh Sesh #02 - Sinais de Sucessagem",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2023-10-27",
+          "url": "https://open.spotify.com/album/1uoUpCO6SWml6hqHwfDTy9",
+          "image": "https://i.scdn.co/image/ab67616d0000b273f9e926bf4b8295de4f3f7604",
+          "artists": [
+            "Fresh Records",
+            "SD9",
+            "Pior Versão de Mim"
+          ]
+        }
+      },
+      {
+        "rank": 26,
+        "track": "GR FREESTYLE",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 27,
+        "track": "ÚLTIMA VEZ",
+        "album": {
+          "id": "6fgLXQA1I40kOPXy8G4BK8",
+          "name": "CAOS",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2024-09-23",
+          "url": "https://open.spotify.com/album/6fgLXQA1I40kOPXy8G4BK8",
+          "image": "https://i.scdn.co/image/ab67616d0000b273eb021b18fcead1189954756d",
+          "artists": [
+            "Alee"
+          ]
+        }
+      },
+      {
+        "rank": 28,
+        "track": "Tanto faz",
+        "album": {
+          "id": "7fSiapRFBXxlbVTjJxAe8X",
+          "name": "Até o Próximo Carnaval Vol.2",
+          "type": "single",
+          "total_tracks": 6,
+          "release_date": "2025-02-27",
+          "url": "https://open.spotify.com/album/7fSiapRFBXxlbVTjJxAe8X",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b8c6985a433be98c89c81b32",
+          "artists": [
+            "Sotam"
+          ]
+        }
+      },
+      {
+        "rank": 29,
+        "track": "Púrpura (Púrpura Session)",
+        "album": {
+          "id": "0z9Hd4clonKlcQY6fGcZUy",
+          "name": "Púrpura Session",
+          "type": "single",
+          "total_tracks": 7,
+          "release_date": "2025-08-22",
+          "url": "https://open.spotify.com/album/0z9Hd4clonKlcQY6fGcZUy",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b3e8ebac58c2aa46dff41186",
+          "artists": [
+            "BUDAH"
+          ]
+        }
+      },
+      {
+        "rank": 30,
+        "track": "INTRO MALANDRAGEM",
+        "album": {
+          "id": "4F0IyhC2CjV5DtBK0uo5eM",
+          "name": "CAOS DLX",
+          "type": "album",
+          "total_tracks": 24,
+          "release_date": "2025-07-24",
+          "url": "https://open.spotify.com/album/4F0IyhC2CjV5DtBK0uo5eM",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733d0c0a54ae4d46f8cbe496a5",
+          "artists": [
+            "Alee"
+          ]
+        }
+      },
+      {
+        "rank": 31,
+        "track": "COMPASSO",
+        "album": {
+          "id": "4F0IyhC2CjV5DtBK0uo5eM",
+          "name": "CAOS DLX",
+          "type": "album",
+          "total_tracks": 24,
+          "release_date": "2025-07-24",
+          "url": "https://open.spotify.com/album/4F0IyhC2CjV5DtBK0uo5eM",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733d0c0a54ae4d46f8cbe496a5",
+          "artists": [
+            "Alee"
+          ]
+        }
+      },
+      {
+        "rank": 32,
+        "track": "Médio Versalico",
+        "album": {
+          "id": "68in7bmnv2YgoEFyx6hpD7",
+          "name": "Médio Versalico",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2024-11-30",
+          "url": "https://open.spotify.com/album/68in7bmnv2YgoEFyx6hpD7",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730e03fa290e77f50f58a6c82b",
+          "artists": [
+            "DJ OLIVEIRA ORIGINAL",
+            "MC Nito"
+          ]
+        }
+      },
+      {
+        "rank": 33,
+        "track": "Demar Derozan",
+        "album": {
+          "id": "0q7BnzgfpF9TiaYAN01K3E",
+          "name": "Até A Última Rima",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-09-02",
+          "url": "https://open.spotify.com/album/0q7BnzgfpF9TiaYAN01K3E",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a4b42a2a9bf7df4c7033f9c0",
+          "artists": [
+            "Jotapê",
+            "Papatinho"
+          ]
+        }
+      },
+      {
+        "rank": 34,
+        "track": "O Legado de Pryor",
+        "album": {
+          "id": "0q7BnzgfpF9TiaYAN01K3E",
+          "name": "Até A Última Rima",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-09-02",
+          "url": "https://open.spotify.com/album/0q7BnzgfpF9TiaYAN01K3E",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a4b42a2a9bf7df4c7033f9c0",
+          "artists": [
+            "Jotapê",
+            "Papatinho"
+          ]
+        }
+      },
+      {
+        "rank": 35,
+        "track": "Só me ligar",
+        "album": {
+          "id": "4YxPiDQY2qbVb0tJHEhAxS",
+          "name": "ICARUS",
+          "type": "album",
+          "total_tracks": 13,
+          "release_date": "2022-11-17",
+          "url": "https://open.spotify.com/album/4YxPiDQY2qbVb0tJHEhAxS",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737b2dba12da4b7f8e18cba810",
+          "artists": [
+            "BK",
+            "Gigantes",
+            "JXNV$"
+          ]
+        }
+      },
+      {
+        "rank": 36,
+        "track": "TÚNEL REBOUÇAS",
+        "album": {
+          "id": "4530wDuVkqhhnJsGma5qKX",
+          "name": "Você Precisa do Álibi",
+          "type": "single",
+          "total_tracks": 6,
+          "release_date": "2025-12-11",
+          "url": "https://open.spotify.com/album/4530wDuVkqhhnJsGma5qKX",
+          "image": "https://i.scdn.co/image/ab67616d0000b273fd244fa04b37e18e33591a09",
+          "artists": [
+            "LEALL",
+            "Rock Danger"
+          ]
+        }
+      },
+      {
+        "rank": 37,
+        "track": "ROBERTA",
+        "album": {
+          "id": "0GFb1J3CPd9yxDwyD5d6iC",
+          "name": "PARA: TODAS QUE FINGI AMAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-02-24",
+          "url": "https://open.spotify.com/album/0GFb1J3CPd9yxDwyD5d6iC",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ff2978d9b1bad290df2ba589",
+          "artists": [
+            "Alee",
+            "Klisman"
+          ]
+        }
+      },
+      {
+        "rank": 38,
+        "track": "NEGÓCIOS",
+        "album": {
+          "id": "4F0IyhC2CjV5DtBK0uo5eM",
+          "name": "CAOS DLX",
+          "type": "album",
+          "total_tracks": 24,
+          "release_date": "2025-07-24",
+          "url": "https://open.spotify.com/album/4F0IyhC2CjV5DtBK0uo5eM",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733d0c0a54ae4d46f8cbe496a5",
+          "artists": [
+            "Alee"
+          ]
+        }
+      },
+      {
+        "rank": 39,
+        "track": "MINA",
+        "album": {
+          "id": "0GFb1J3CPd9yxDwyD5d6iC",
+          "name": "PARA: TODAS QUE FINGI AMAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-02-24",
+          "url": "https://open.spotify.com/album/0GFb1J3CPd9yxDwyD5d6iC",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ff2978d9b1bad290df2ba589",
+          "artists": [
+            "Alee",
+            "Klisman"
+          ]
+        }
+      },
+      {
+        "rank": 40,
+        "track": "Maçã",
+        "album": {
+          "id": "7vRgYe1RGL5md2vIZQadmW",
+          "name": "MIXTAPE EU MERMO",
+          "type": "album",
+          "total_tracks": 11,
+          "release_date": "2023-10-26",
+          "url": "https://open.spotify.com/album/7vRgYe1RGL5md2vIZQadmW",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733ea2d2bd7b609c03fe5b0aae",
+          "artists": [
+            "Pineapple StormTv",
+            "Derxan"
+          ]
+        }
+      },
+      {
+        "rank": 41,
+        "track": "Medo De Mim",
+        "album": {
+          "id": "5FVM8teszzq7kZyIjkI4Vu",
+          "name": "Diamantes, Lágrimas e Rostos para Esquecer",
+          "type": "album",
+          "total_tracks": 16,
+          "release_date": "2025-01-28",
+          "url": "https://open.spotify.com/album/5FVM8teszzq7kZyIjkI4Vu",
+          "image": "https://i.scdn.co/image/ab67616d0000b273c078b8ed0b04b814d7457646",
+          "artists": [
+            "BK"
+          ]
+        }
+      },
+      {
+        "rank": 42,
+        "track": "Perigo e Adrenalina",
+        "album": {
+          "id": "0PwwCnbPX0A6AiiRolXUJm",
+          "name": "ERREJOTACULTDRILL, Vol. 2 - Esquema Novo",
+          "type": "album",
+          "total_tracks": 8,
+          "release_date": "2023-07-28",
+          "url": "https://open.spotify.com/album/0PwwCnbPX0A6AiiRolXUJm",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737687df99c7b344e0a4e626e4",
+          "artists": [
+            "Big Bllakk",
+            "Rock Danger"
+          ]
+        }
+      },
+      {
+        "rank": 43,
+        "track": "CAJU",
+        "album": {
+          "id": "1HRONdLhKvok05NgMKtKpj",
+          "name": "CAJU",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2024-08-19",
+          "url": "https://open.spotify.com/album/1HRONdLhKvok05NgMKtKpj",
+          "image": "https://i.scdn.co/image/ab67616d0000b27326a14ff78bab8237ed83726b",
+          "artists": [
+            "Liniker"
+          ]
+        }
+      },
+      {
+        "rank": 44,
+        "track": "TUDO DE NOVO",
+        "album": {
+          "id": "4F0IyhC2CjV5DtBK0uo5eM",
+          "name": "CAOS DLX",
+          "type": "album",
+          "total_tracks": 24,
+          "release_date": "2025-07-24",
+          "url": "https://open.spotify.com/album/4F0IyhC2CjV5DtBK0uo5eM",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733d0c0a54ae4d46f8cbe496a5",
+          "artists": [
+            "Alee"
+          ]
+        }
+      },
+      {
+        "rank": 45,
+        "track": "Motorola",
+        "album": {
+          "id": "2zBsNCMQxokxViSI9kiaQX",
+          "name": "Músicas Para Fumar Balão",
+          "type": "album",
+          "total_tracks": 11,
+          "release_date": "2023-04-20",
+          "url": "https://open.spotify.com/album/2zBsNCMQxokxViSI9kiaQX",
+          "image": "https://i.scdn.co/image/ab67616d0000b2739ba5d5faa864268753f6b08b",
+          "artists": [
+            "Pineapple StormTv",
+            "Derxan",
+            "Big Bllakk"
+          ]
+        }
+      },
+      {
+        "rank": 46,
+        "track": "111",
+        "album": {
+          "id": "1y6ac0icJ80lpV4wIADU7U",
+          "name": "111",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2022-11-11",
+          "url": "https://open.spotify.com/album/1y6ac0icJ80lpV4wIADU7U",
+          "image": "https://i.scdn.co/image/ab67616d0000b273cefa9e718d5c35d4fdf4ba70",
+          "artists": [
+            "JnrBeats",
+            "Yas",
+            "Alee"
+          ]
+        }
+      },
+      {
+        "rank": 47,
+        "track": "Here With Me",
+        "album": {
+          "id": "3rrrTOHiXGzuW4FP7t0O1A",
+          "name": "Petals to Thorns",
+          "type": "single",
+          "total_tracks": 9,
+          "release_date": "2023-05-26",
+          "url": "https://open.spotify.com/album/3rrrTOHiXGzuW4FP7t0O1A",
+          "image": "https://i.scdn.co/image/ab67616d0000b27364fa1bda999f4fbd2b7c4bb7",
+          "artists": [
+            "d4vd"
+          ]
+        }
+      },
+      {
+        "rank": 48,
+        "track": "JENNIFER",
+        "album": {
+          "id": "0GFb1J3CPd9yxDwyD5d6iC",
+          "name": "PARA: TODAS QUE FINGI AMAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-02-24",
+          "url": "https://open.spotify.com/album/0GFb1J3CPd9yxDwyD5d6iC",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ff2978d9b1bad290df2ba589",
+          "artists": [
+            "Alee",
+            "Klisman"
+          ]
+        }
+      },
+      {
+        "rank": 49,
+        "track": "INTRO MALANDRAGEM",
+        "album": {
+          "id": "6fgLXQA1I40kOPXy8G4BK8",
+          "name": "CAOS",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2024-09-23",
+          "url": "https://open.spotify.com/album/6fgLXQA1I40kOPXy8G4BK8",
+          "image": "https://i.scdn.co/image/ab67616d0000b273eb021b18fcead1189954756d",
+          "artists": [
+            "Alee"
+          ]
+        }
+      },
+      {
+        "rank": 50,
+        "track": "Barbarela",
+        "album": {
+          "id": "2zBsNCMQxokxViSI9kiaQX",
+          "name": "Músicas Para Fumar Balão",
+          "type": "album",
+          "total_tracks": 11,
+          "release_date": "2023-04-20",
+          "url": "https://open.spotify.com/album/2zBsNCMQxokxViSI9kiaQX",
+          "image": "https://i.scdn.co/image/ab67616d0000b2739ba5d5faa864268753f6b08b",
+          "artists": [
+            "Pineapple StormTv",
+            "Derxan",
+            "Big Bllakk"
+          ]
+        }
+      },
+      {
+        "rank": 51,
+        "track": "Esqueceu Seu Brinco",
+        "album": {
+          "id": "0sWbcFVKXAW84cbUIb3qPJ",
+          "name": "CJota: We4Sessions",
+          "type": "single",
+          "total_tracks": 6,
+          "release_date": "2025-05-15",
+          "url": "https://open.spotify.com/album/0sWbcFVKXAW84cbUIb3qPJ",
+          "image": "https://i.scdn.co/image/ab67616d0000b273abe92ddb14765ffa32bd75ec",
+          "artists": [
+            "WE4Sessions",
+            "CJota"
+          ]
+        }
+      },
+      {
+        "rank": 52,
+        "track": "You and I",
+        "album": {
+          "id": "3rrrTOHiXGzuW4FP7t0O1A",
+          "name": "Petals to Thorns",
+          "type": "single",
+          "total_tracks": 9,
+          "release_date": "2023-05-26",
+          "url": "https://open.spotify.com/album/3rrrTOHiXGzuW4FP7t0O1A",
+          "image": "https://i.scdn.co/image/ab67616d0000b27364fa1bda999f4fbd2b7c4bb7",
+          "artists": [
+            "d4vd"
+          ]
+        }
+      },
+      {
+        "rank": 53,
+        "track": "CLARA",
+        "album": {
+          "id": "0GFb1J3CPd9yxDwyD5d6iC",
+          "name": "PARA: TODAS QUE FINGI AMAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-02-24",
+          "url": "https://open.spotify.com/album/0GFb1J3CPd9yxDwyD5d6iC",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ff2978d9b1bad290df2ba589",
+          "artists": [
+            "Alee",
+            "Klisman"
+          ]
+        }
+      },
+      {
+        "rank": 54,
+        "track": "Sózin",
+        "album": {
+          "id": "7fSiapRFBXxlbVTjJxAe8X",
+          "name": "Até o Próximo Carnaval Vol.2",
+          "type": "single",
+          "total_tracks": 6,
+          "release_date": "2025-02-27",
+          "url": "https://open.spotify.com/album/7fSiapRFBXxlbVTjJxAe8X",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b8c6985a433be98c89c81b32",
+          "artists": [
+            "Sotam"
+          ]
+        }
+      },
+      {
+        "rank": 55,
+        "track": "BIG MONEY",
+        "album": {
+          "id": "4F0IyhC2CjV5DtBK0uo5eM",
+          "name": "CAOS DLX",
+          "type": "album",
+          "total_tracks": 24,
+          "release_date": "2025-07-24",
+          "url": "https://open.spotify.com/album/4F0IyhC2CjV5DtBK0uo5eM",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733d0c0a54ae4d46f8cbe496a5",
+          "artists": [
+            "Alee"
+          ]
+        }
+      },
+      {
+        "rank": 56,
+        "track": "ÚLTIMA VEZ",
+        "album": {
+          "id": "4F0IyhC2CjV5DtBK0uo5eM",
+          "name": "CAOS DLX",
+          "type": "album",
+          "total_tracks": 24,
+          "release_date": "2025-07-24",
+          "url": "https://open.spotify.com/album/4F0IyhC2CjV5DtBK0uo5eM",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733d0c0a54ae4d46f8cbe496a5",
+          "artists": [
+            "Alee"
+          ]
+        }
+      },
+      {
+        "rank": 57,
+        "track": "Fui Mlk",
+        "album": {
+          "id": "7mEKSrjUwJjp4QaZD8fp8r",
+          "name": "Fui Mlk",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2024-11-22",
+          "url": "https://open.spotify.com/album/7mEKSrjUwJjp4QaZD8fp8r",
+          "image": "https://i.scdn.co/image/ab67616d0000b27347cbd521916fc422be1a5c9a",
+          "artists": [
+            "Nilo",
+            "Mc Paiva ZS",
+            "DJ Di Marques",
+            "Tropa da W&S"
+          ]
+        }
+      },
+      {
+        "rank": 58,
+        "track": "Eu So Comi Ela uma Vez",
+        "album": {
+          "id": "3Wt4fIdsPcbuOHpQvASMkQ",
+          "name": "Eu So Comi Ela uma Vez",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2023-11-19",
+          "url": "https://open.spotify.com/album/3Wt4fIdsPcbuOHpQvASMkQ",
+          "image": "https://i.scdn.co/image/ab67616d0000b273e653e3050b5ff6c1d510c99c",
+          "artists": [
+            "Dj VN Maestro",
+            "MC G DS"
+          ]
+        }
+      },
+      {
+        "rank": 59,
+        "track": "Poesia Acústica 17",
+        "album": {
+          "id": "12r1EaYmRBiavcIMmcwWPU",
+          "name": "Poesia Acústica 17",
+          "type": "compilation",
+          "total_tracks": 1,
+          "release_date": "2025-07-17",
+          "url": "https://open.spotify.com/album/12r1EaYmRBiavcIMmcwWPU",
+          "image": "https://i.scdn.co/image/ab67616d0000b273254f7757442918a51b485fef",
+          "artists": [
+            "Various Artists"
+          ]
+        }
+      },
+      {
+        "rank": 60,
+        "track": "THE BOX MEDLEY 8",
+        "album": {
+          "id": "76uk8PJEw73A8ElxrSCqFk",
+          "name": "THE BOX MEDLEY 8",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2024-11-26",
+          "url": "https://open.spotify.com/album/76uk8PJEw73A8ElxrSCqFk",
+          "image": "https://i.scdn.co/image/ab67616d0000b273247126ea4b897f4c334280f8",
+          "artists": [
+            "THE BOX",
+            "Salvador Da Rima",
+            "Borges"
+          ]
+        }
+      },
+      {
+        "rank": 61,
+        "track": "Risada Boa",
+        "album": {
+          "id": "0db1hU0YXsJH64CRgGUYgA",
+          "name": "Gritos e Sussurros",
+          "type": "single",
+          "total_tracks": 3,
+          "release_date": "2025-09-22",
+          "url": "https://open.spotify.com/album/0db1hU0YXsJH64CRgGUYgA",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737ab07cede182029117523f45",
+          "artists": [
+            "Elana Dara"
+          ]
+        }
+      },
+      {
+        "rank": 62,
+        "track": "O Sonho de Brida",
+        "album": {
+          "id": "0q7BnzgfpF9TiaYAN01K3E",
+          "name": "Até A Última Rima",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-09-02",
+          "url": "https://open.spotify.com/album/0q7BnzgfpF9TiaYAN01K3E",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a4b42a2a9bf7df4c7033f9c0",
+          "artists": [
+            "Jotapê",
+            "Papatinho"
+          ]
+        }
+      },
+      {
+        "rank": 63,
+        "track": "JOÃO E MARIA",
+        "album": {
+          "id": "5t78IIG7tiWQ9RUYApAJFG",
+          "name": "Quanto Mais Eu Como, Mais Fome Eu Sinto !",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2025-03-13",
+          "url": "https://open.spotify.com/album/5t78IIG7tiWQ9RUYApAJFG",
+          "image": "https://i.scdn.co/image/ab67616d0000b273e9bb41626c8d91fb7c35f791",
+          "artists": [
+            "Djonga"
+          ]
+        }
+      },
+      {
+        "rank": 64,
+        "track": "Cowabunga!",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 65,
+        "track": "My House Is Not A Home",
+        "album": {
+          "id": "2vx0QJQQAIkQFJJpdlD3u1",
+          "name": "My House Is Not A Home",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2024-03-08",
+          "url": "https://open.spotify.com/album/2vx0QJQQAIkQFJJpdlD3u1",
+          "image": "https://i.scdn.co/image/ab67616d0000b2734960e5c1a43252d2b5dbca9b",
+          "artists": [
+            "d4vd"
+          ]
+        }
+      },
+      {
+        "rank": 66,
+        "track": "TEMPO DO OURO",
+        "album": {
+          "id": "4F0IyhC2CjV5DtBK0uo5eM",
+          "name": "CAOS DLX",
+          "type": "album",
+          "total_tracks": 24,
+          "release_date": "2025-07-24",
+          "url": "https://open.spotify.com/album/4F0IyhC2CjV5DtBK0uo5eM",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733d0c0a54ae4d46f8cbe496a5",
+          "artists": [
+            "Alee"
+          ]
+        }
+      },
+      {
+        "rank": 67,
+        "track": "Você Pode Ir Além",
+        "album": {
+          "id": "5FVM8teszzq7kZyIjkI4Vu",
+          "name": "Diamantes, Lágrimas e Rostos para Esquecer",
+          "type": "album",
+          "total_tracks": 16,
+          "release_date": "2025-01-28",
+          "url": "https://open.spotify.com/album/5FVM8teszzq7kZyIjkI4Vu",
+          "image": "https://i.scdn.co/image/ab67616d0000b273c078b8ed0b04b814d7457646",
+          "artists": [
+            "BK"
+          ]
+        }
+      },
+      {
+        "rank": 68,
+        "track": "Romance Fdp",
+        "album": {
+          "id": "0mxdIehDYd7hCDrdk2mhUT",
+          "name": "Romance Fdp",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2024-10-12",
+          "url": "https://open.spotify.com/album/0mxdIehDYd7hCDrdk2mhUT",
+          "image": "https://i.scdn.co/image/ab67616d0000b273783221ba8a3ab2d503ec6318",
+          "artists": [
+            "DJ Voltz",
+            "Mc Jhey",
+            "FreesTyle Sounds"
+          ]
+        }
+      },
+      {
+        "rank": 69,
+        "track": "Neurose de Novinha",
+        "album": {
+          "id": "0Qt2hpRLSy619swlL5dp54",
+          "name": "Neurose de Novinha",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2022-05-03",
+          "url": "https://open.spotify.com/album/0Qt2hpRLSy619swlL5dp54",
+          "image": "https://i.scdn.co/image/ab67616d0000b273731e02f3b3be2efb13903bc7",
+          "artists": [
+            "Puterrier",
+            "Pique Raro"
+          ]
+        }
+      },
+      {
+        "rank": 70,
+        "track": "SEGREDO",
+        "album": {
+          "id": "6fgLXQA1I40kOPXy8G4BK8",
+          "name": "CAOS",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2024-09-23",
+          "url": "https://open.spotify.com/album/6fgLXQA1I40kOPXy8G4BK8",
+          "image": "https://i.scdn.co/image/ab67616d0000b273eb021b18fcead1189954756d",
+          "artists": [
+            "Alee"
+          ]
+        }
+      },
+      {
+        "rank": 71,
+        "track": "SÃO PAULO",
+        "album": {
+          "id": "4F0IyhC2CjV5DtBK0uo5eM",
+          "name": "CAOS DLX",
+          "type": "album",
+          "total_tracks": 24,
+          "release_date": "2025-07-24",
+          "url": "https://open.spotify.com/album/4F0IyhC2CjV5DtBK0uo5eM",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733d0c0a54ae4d46f8cbe496a5",
+          "artists": [
+            "Alee"
+          ]
+        }
+      },
+      {
+        "rank": 72,
+        "track": "MELHOR QUE ONTEM",
+        "album": {
+          "id": "5t78IIG7tiWQ9RUYApAJFG",
+          "name": "Quanto Mais Eu Como, Mais Fome Eu Sinto !",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2025-03-13",
+          "url": "https://open.spotify.com/album/5t78IIG7tiWQ9RUYApAJFG",
+          "image": "https://i.scdn.co/image/ab67616d0000b273e9bb41626c8d91fb7c35f791",
+          "artists": [
+            "Djonga"
+          ]
+        }
+      },
+      {
+        "rank": 73,
+        "track": "Recaída",
+        "album": {
+          "id": "7fSiapRFBXxlbVTjJxAe8X",
+          "name": "Até o Próximo Carnaval Vol.2",
+          "type": "single",
+          "total_tracks": 6,
+          "release_date": "2025-02-27",
+          "url": "https://open.spotify.com/album/7fSiapRFBXxlbVTjJxAe8X",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b8c6985a433be98c89c81b32",
+          "artists": [
+            "Sotam"
+          ]
+        }
+      },
+      {
+        "rank": 74,
+        "track": "Ímpios e Puros",
+        "album": {
+          "id": "6jZs7InRgqQ7hiI5V99SwP",
+          "name": "LáDoEsgoto",
+          "type": "album",
+          "total_tracks": 10,
+          "release_date": "2024-07-03",
+          "url": "https://open.spotify.com/album/6jZs7InRgqQ7hiI5V99SwP",
+          "image": "https://i.scdn.co/image/ab67616d0000b27359e1709e8639dff5fc4a4ef3",
+          "artists": [
+            "Jotapê"
+          ]
+        }
+      },
+      {
+        "rank": 75,
+        "track": "REAL DEMAIS",
+        "album": {
+          "id": "5t78IIG7tiWQ9RUYApAJFG",
+          "name": "Quanto Mais Eu Como, Mais Fome Eu Sinto !",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2025-03-13",
+          "url": "https://open.spotify.com/album/5t78IIG7tiWQ9RUYApAJFG",
+          "image": "https://i.scdn.co/image/ab67616d0000b273e9bb41626c8d91fb7c35f791",
+          "artists": [
+            "Djonga"
+          ]
+        }
+      },
+      {
+        "rank": 76,
+        "track": "Furacão Elis",
+        "album": {
+          "id": "0q7BnzgfpF9TiaYAN01K3E",
+          "name": "Até A Última Rima",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-09-02",
+          "url": "https://open.spotify.com/album/0q7BnzgfpF9TiaYAN01K3E",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a4b42a2a9bf7df4c7033f9c0",
+          "artists": [
+            "Jotapê",
+            "Papatinho"
+          ]
+        }
+      },
+      {
+        "rank": 77,
+        "track": "Bloquinho",
+        "album": {
+          "id": "7fSiapRFBXxlbVTjJxAe8X",
+          "name": "Até o Próximo Carnaval Vol.2",
+          "type": "single",
+          "total_tracks": 6,
+          "release_date": "2025-02-27",
+          "url": "https://open.spotify.com/album/7fSiapRFBXxlbVTjJxAe8X",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b8c6985a433be98c89c81b32",
+          "artists": [
+            "Sotam"
+          ]
+        }
+      },
+      {
+        "rank": 78,
+        "track": "Pobre é o diabo",
+        "album": {
+          "id": "2zBsNCMQxokxViSI9kiaQX",
+          "name": "Músicas Para Fumar Balão",
+          "type": "album",
+          "total_tracks": 11,
+          "release_date": "2023-04-20",
+          "url": "https://open.spotify.com/album/2zBsNCMQxokxViSI9kiaQX",
+          "image": "https://i.scdn.co/image/ab67616d0000b2739ba5d5faa864268753f6b08b",
+          "artists": [
+            "Pineapple StormTv",
+            "Derxan",
+            "Big Bllakk"
+          ]
+        }
+      },
+      {
+        "rank": 79,
+        "track": "Marlboro",
+        "album": {
+          "id": "5oZDe1sGUZ2cLaMH0FuIVa",
+          "name": "Perfumes e Cigarros",
+          "type": "single",
+          "total_tracks": 3,
+          "release_date": "2025-12-08",
+          "url": "https://open.spotify.com/album/5oZDe1sGUZ2cLaMH0FuIVa",
+          "image": "https://i.scdn.co/image/ab67616d0000b27315a20622811d41cfad123812",
+          "artists": [
+            "Elana Dara"
+          ]
+        }
+      },
+      {
+        "rank": 80,
+        "track": "JULIANA",
+        "album": {
+          "id": "0GFb1J3CPd9yxDwyD5d6iC",
+          "name": "PARA: TODAS QUE FINGI AMAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-02-24",
+          "url": "https://open.spotify.com/album/0GFb1J3CPd9yxDwyD5d6iC",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ff2978d9b1bad290df2ba589",
+          "artists": [
+            "Alee",
+            "Klisman"
+          ]
+        }
+      },
+      {
+        "rank": 81,
+        "track": "ALPINISTA SOCIAL",
+        "album": {
+          "id": "4F0IyhC2CjV5DtBK0uo5eM",
+          "name": "CAOS DLX",
+          "type": "album",
+          "total_tracks": 24,
+          "release_date": "2025-07-24",
+          "url": "https://open.spotify.com/album/4F0IyhC2CjV5DtBK0uo5eM",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733d0c0a54ae4d46f8cbe496a5",
+          "artists": [
+            "Alee"
+          ]
+        }
+      },
+      {
+        "rank": 82,
+        "track": "ATRIZ",
+        "album": {
+          "id": "4F0IyhC2CjV5DtBK0uo5eM",
+          "name": "CAOS DLX",
+          "type": "album",
+          "total_tracks": 24,
+          "release_date": "2025-07-24",
+          "url": "https://open.spotify.com/album/4F0IyhC2CjV5DtBK0uo5eM",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733d0c0a54ae4d46f8cbe496a5",
+          "artists": [
+            "Alee"
+          ]
+        }
+      },
+      {
+        "rank": 83,
+        "track": "MILÊNIO",
+        "album": {
+          "id": "4F0IyhC2CjV5DtBK0uo5eM",
+          "name": "CAOS DLX",
+          "type": "album",
+          "total_tracks": 24,
+          "release_date": "2025-07-24",
+          "url": "https://open.spotify.com/album/4F0IyhC2CjV5DtBK0uo5eM",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733d0c0a54ae4d46f8cbe496a5",
+          "artists": [
+            "Alee"
+          ]
+        }
+      },
+      {
+        "rank": 84,
+        "track": "DISCOVERY",
+        "album": {
+          "id": "4F0IyhC2CjV5DtBK0uo5eM",
+          "name": "CAOS DLX",
+          "type": "album",
+          "total_tracks": 24,
+          "release_date": "2025-07-24",
+          "url": "https://open.spotify.com/album/4F0IyhC2CjV5DtBK0uo5eM",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733d0c0a54ae4d46f8cbe496a5",
+          "artists": [
+            "Alee"
+          ]
+        }
+      },
+      {
+        "rank": 85,
+        "track": "Privacy Dela (Gosta Que Pega Bolado)",
+        "album": {
+          "id": "300lKZZXRKFUKuj2qjZLmW",
+          "name": "Privacy Dela (Gosta Que Pega Bolado)",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2023-06-02",
+          "url": "https://open.spotify.com/album/300lKZZXRKFUKuj2qjZLmW",
+          "image": "https://i.scdn.co/image/ab67616d0000b273d249aebdbe82a65da3a16aec",
+          "artists": [
+            "DJ FAISCA",
+            "Mc Rodrigo do CN",
+            "MC Xenon"
+          ]
+        }
+      },
+      {
+        "rank": 86,
+        "track": "ESTRESSE",
+        "album": {
+          "id": "4F0IyhC2CjV5DtBK0uo5eM",
+          "name": "CAOS DLX",
+          "type": "album",
+          "total_tracks": 24,
+          "release_date": "2025-07-24",
+          "url": "https://open.spotify.com/album/4F0IyhC2CjV5DtBK0uo5eM",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733d0c0a54ae4d46f8cbe496a5",
+          "artists": [
+            "Alee"
+          ]
+        }
+      },
+      {
+        "rank": 87,
+        "track": "Ponto30",
+        "album": {
+          "id": "2zBsNCMQxokxViSI9kiaQX",
+          "name": "Músicas Para Fumar Balão",
+          "type": "album",
+          "total_tracks": 11,
+          "release_date": "2023-04-20",
+          "url": "https://open.spotify.com/album/2zBsNCMQxokxViSI9kiaQX",
+          "image": "https://i.scdn.co/image/ab67616d0000b2739ba5d5faa864268753f6b08b",
+          "artists": [
+            "Pineapple StormTv",
+            "Derxan",
+            "Big Bllakk"
+          ]
+        }
+      },
+      {
+        "rank": 88,
+        "track": "Fresh Sesh #01 - Se você não me mama",
+        "album": {
+          "id": "2hjuKrV2keXfTbZrlqLj3N",
+          "name": "Fresh Sesh #01 - Se você não me mama",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2023-10-06",
+          "url": "https://open.spotify.com/album/2hjuKrV2keXfTbZrlqLj3N",
+          "image": "https://i.scdn.co/image/ab67616d0000b2735d2bdbfa0ff8535adb001dee",
+          "artists": [
+            "Derxan",
+            "Dudu",
+            "Fresh Records"
+          ]
+        }
+      },
+      {
+        "rank": 89,
+        "track": "Músicas de Amor no Meu LP",
+        "album": {
+          "id": "0db1hU0YXsJH64CRgGUYgA",
+          "name": "Gritos e Sussurros",
+          "type": "single",
+          "total_tracks": 3,
+          "release_date": "2025-09-22",
+          "url": "https://open.spotify.com/album/0db1hU0YXsJH64CRgGUYgA",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737ab07cede182029117523f45",
+          "artists": [
+            "Elana Dara"
+          ]
+        }
+      },
+      {
+        "rank": 90,
+        "track": "PASSADO DE UM VILÃO",
+        "album": {
+          "id": "6fgLXQA1I40kOPXy8G4BK8",
+          "name": "CAOS",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2024-09-23",
+          "url": "https://open.spotify.com/album/6fgLXQA1I40kOPXy8G4BK8",
+          "image": "https://i.scdn.co/image/ab67616d0000b273eb021b18fcead1189954756d",
+          "artists": [
+            "Alee"
+          ]
+        }
+      },
+      {
+        "rank": 91,
+        "track": "PPRT !",
+        "album": {
+          "id": "5t78IIG7tiWQ9RUYApAJFG",
+          "name": "Quanto Mais Eu Como, Mais Fome Eu Sinto !",
+          "type": "album",
+          "total_tracks": 12,
+          "release_date": "2025-03-13",
+          "url": "https://open.spotify.com/album/5t78IIG7tiWQ9RUYApAJFG",
+          "image": "https://i.scdn.co/image/ab67616d0000b273e9bb41626c8d91fb7c35f791",
+          "artists": [
+            "Djonga"
+          ]
+        }
+      },
+      {
+        "rank": 92,
+        "track": "Joga Y Joga",
+        "album": {
+          "id": "4mVE1d00uzuU8mzt7yrPGs",
+          "name": "Joga Y Joga",
+          "type": "single",
+          "total_tracks": 1,
+          "release_date": "2024-12-05",
+          "url": "https://open.spotify.com/album/4mVE1d00uzuU8mzt7yrPGs",
+          "image": "https://i.scdn.co/image/ab67616d0000b27369fe204149a0cea3f4fe050c",
+          "artists": [
+            "Various Artists"
+          ]
+        }
+      },
+      {
+        "rank": 93,
+        "track": "Jay Jay",
+        "album": {
+          "id": "0q7BnzgfpF9TiaYAN01K3E",
+          "name": "Até A Última Rima",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-09-02",
+          "url": "https://open.spotify.com/album/0q7BnzgfpF9TiaYAN01K3E",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a4b42a2a9bf7df4c7033f9c0",
+          "artists": [
+            "Jotapê",
+            "Papatinho"
+          ]
+        }
+      },
+      {
+        "rank": 94,
+        "track": "REBECA",
+        "album": {
+          "id": "0GFb1J3CPd9yxDwyD5d6iC",
+          "name": "PARA: TODAS QUE FINGI AMAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-02-24",
+          "url": "https://open.spotify.com/album/0GFb1J3CPd9yxDwyD5d6iC",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ff2978d9b1bad290df2ba589",
+          "artists": [
+            "Alee",
+            "Klisman"
+          ]
+        }
+      },
+      {
+        "rank": 95,
+        "track": "Obrigado Boémia",
+        "album": {
+          "id": "6k9jVRNVQRkPrqrT8PGpGI",
+          "name": "Até o Próximo Carnaval, Vol. 3",
+          "type": "album",
+          "total_tracks": 7,
+          "release_date": "2026-02-12",
+          "url": "https://open.spotify.com/album/6k9jVRNVQRkPrqrT8PGpGI",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ad4a0699e444c24c35448e13",
+          "artists": [
+            "Sotam"
+          ]
+        }
+      },
+      {
+        "rank": 96,
+        "track": "Vem Fácil",
+        "album": {
+          "id": "0PwwCnbPX0A6AiiRolXUJm",
+          "name": "ERREJOTACULTDRILL, Vol. 2 - Esquema Novo",
+          "type": "album",
+          "total_tracks": 8,
+          "release_date": "2023-07-28",
+          "url": "https://open.spotify.com/album/0PwwCnbPX0A6AiiRolXUJm",
+          "image": "https://i.scdn.co/image/ab67616d0000b2737687df99c7b344e0a4e626e4",
+          "artists": [
+            "Big Bllakk",
+            "Rock Danger"
+          ]
+        }
+      },
+      {
+        "rank": 97,
+        "track": "97",
+        "album": {
+          "id": "2zBsNCMQxokxViSI9kiaQX",
+          "name": "Músicas Para Fumar Balão",
+          "type": "album",
+          "total_tracks": 11,
+          "release_date": "2023-04-20",
+          "url": "https://open.spotify.com/album/2zBsNCMQxokxViSI9kiaQX",
+          "image": "https://i.scdn.co/image/ab67616d0000b2739ba5d5faa864268753f6b08b",
+          "artists": [
+            "Pineapple StormTv",
+            "Derxan",
+            "Big Bllakk"
+          ]
+        }
+      },
+      {
+        "rank": 98,
+        "track": "DANDARA",
+        "album": {
+          "id": "0GFb1J3CPd9yxDwyD5d6iC",
+          "name": "PARA: TODAS QUE FINGI AMAR",
+          "type": "album",
+          "total_tracks": 14,
+          "release_date": "2026-02-24",
+          "url": "https://open.spotify.com/album/0GFb1J3CPd9yxDwyD5d6iC",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ff2978d9b1bad290df2ba589",
+          "artists": [
+            "Alee",
+            "Klisman"
+          ]
+        }
+      },
+      {
+        "rank": 99,
+        "track": "NUEVAYoL",
+        "album": {
+          "id": "5K79FLRUCSysQnVESLcTdb",
+          "name": "DeBÍ TiRAR MáS FOToS",
+          "type": "album",
+          "total_tracks": 17,
+          "release_date": "2025-01-05",
+          "url": "https://open.spotify.com/album/5K79FLRUCSysQnVESLcTdb",
+          "image": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411",
+          "artists": [
+            "Bad Bunny"
+          ]
+        }
+      }
+    ]
+  }
+}

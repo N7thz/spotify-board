@@ -1,0 +1,8 @@
+.env
+.env*.local
+.spotify-token.json
+node_modules
+.next
+next-env.d.ts
+.claude/
+tsconfig.tsbuildinfo

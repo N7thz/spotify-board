@@ -1,0 +1,259 @@
+{
+  "items": [
+    {
+      "album": {
+        "id": "77iFfJuIIWGZs1PJZF39m4",
+        "name": "O Dono do Lugar",
+        "artists": [
+          "Djonga"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273a76808aeebe1d33acd737530",
+        "url": "https://open.spotify.com/album/77iFfJuIIWGZs1PJZF39m4",
+        "year": "2022",
+        "type": "album"
+      },
+      "scale": 100
+    },
+    {
+      "album": {
+        "id": "4530wDuVkqhhnJsGma5qKX",
+        "name": "Você Precisa do Álibi",
+        "artists": [
+          "LEALL",
+          "Rock Danger"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273fd244fa04b37e18e33591a09",
+        "url": "https://open.spotify.com/album/4530wDuVkqhhnJsGma5qKX",
+        "year": "2025"
+      },
+      "scale": 75
+    },
+    {
+      "album": {
+        "id": "5K79FLRUCSysQnVESLcTdb",
+        "name": "DeBÍ TiRAR MáS FOToS",
+        "artists": [
+          "Bad Bunny"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411",
+        "url": "https://open.spotify.com/album/5K79FLRUCSysQnVESLcTdb",
+        "year": "2025"
+      },
+      "scale": 75
+    },
+    {
+      "album": {
+        "id": "4PLPuHFM0cnpLLWYBCzuY9",
+        "name": "Castelos & Ruínas",
+        "artists": [
+          "BK",
+          "El Lif Beatz",
+          "JXNV$"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273db0575a1263dce6d0607cd3d",
+        "url": "https://open.spotify.com/album/4PLPuHFM0cnpLLWYBCzuY9",
+        "year": "2016",
+        "type": "album"
+      },
+      "scale": 50,
+      "crop": {
+        "zoom": 1.3,
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "album": {
+        "id": "7aJuG4TFXa2hmE4z1yxc3n",
+        "name": "HIT ME HARD AND SOFT",
+        "artists": [
+          "Billie Eilish"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b27371d62ea7ea8a5be92d3c1f62",
+        "url": "https://open.spotify.com/album/7aJuG4TFXa2hmE4z1yxc3n",
+        "year": "2024",
+        "type": "album"
+      },
+      "scale": 75,
+      "crop": {
+        "zoom": 1.05,
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "album": {
+        "id": "0PwwCnbPX0A6AiiRolXUJm",
+        "name": "ERREJOTACULTDRILL, Vol. 2 - Esquema Novo",
+        "artists": [
+          "Big Bllakk",
+          "Rock Danger"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2737687df99c7b344e0a4e626e4",
+        "url": "https://open.spotify.com/album/0PwwCnbPX0A6AiiRolXUJm",
+        "year": "2023"
+      },
+      "scale": 50
+    },
+    {
+      "album": {
+        "id": "2zBsNCMQxokxViSI9kiaQX",
+        "name": "Músicas Para Fumar Balão",
+        "artists": [
+          "Pineapple StormTv",
+          "Derxan",
+          "Big Bllakk"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2739ba5d5faa864268753f6b08b",
+        "url": "https://open.spotify.com/album/2zBsNCMQxokxViSI9kiaQX",
+        "year": "2023"
+      },
+      "scale": 75
+    },
+    {
+      "album": {
+        "id": "5t78IIG7tiWQ9RUYApAJFG",
+        "name": "Quanto Mais Eu Como, Mais Fome Eu Sinto !",
+        "artists": [
+          "Djonga"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273e9bb41626c8d91fb7c35f791",
+        "url": "https://open.spotify.com/album/5t78IIG7tiWQ9RUYApAJFG",
+        "year": "2025"
+      },
+      "scale": 50
+    },
+    {
+      "album": {
+        "id": "2ZytN2cY4Zjrr9ukb2rqTP",
+        "name": "Off the Wall",
+        "artists": [
+          "Michael Jackson"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2732b74bf21c7e4f56758610949",
+        "url": "https://open.spotify.com/album/2ZytN2cY4Zjrr9ukb2rqTP",
+        "year": "1979",
+        "type": "album"
+      },
+      "scale": 50
+    },
+    {
+      "album": {
+        "id": "71Su9gwBJWGZfcALMbK73I",
+        "name": "Entre Praças, Papéis e Pastéis de Nata",
+        "artists": [
+          "Jotapê"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273b8071efc570e7cb31d68242e",
+        "url": "https://open.spotify.com/album/71Su9gwBJWGZfcALMbK73I",
+        "year": "2026"
+      },
+      "scale": 50
+    },
+    {
+      "album": {
+        "id": "1HRONdLhKvok05NgMKtKpj",
+        "name": "CAJU",
+        "artists": [
+          "Liniker"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b27326a14ff78bab8237ed83726b",
+        "url": "https://open.spotify.com/album/1HRONdLhKvok05NgMKtKpj",
+        "year": "2024"
+      },
+      "scale": 50
+    },
+    {
+      "album": {
+        "id": "0q7BnzgfpF9TiaYAN01K3E",
+        "name": "Até A Última Rima",
+        "artists": [
+          "Jotapê",
+          "Papatinho"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273a4b42a2a9bf7df4c7033f9c0",
+        "url": "https://open.spotify.com/album/0q7BnzgfpF9TiaYAN01K3E",
+        "year": "2026"
+      },
+      "scale": 50
+    },
+    {
+      "album": {
+        "id": "2AgttFsLZ4V3hRuxuH6DZe",
+        "name": "Uma Conversa Com o Diabo",
+        "artists": [
+          "Drizzy"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2730a54772261836f023a3cc23d",
+        "url": "https://open.spotify.com/album/2AgttFsLZ4V3hRuxuH6DZe",
+        "year": "2026"
+      },
+      "scale": 50
+    },
+    {
+      "album": {
+        "id": "0b2iLDXb2gs0jRk4Vj7jlR",
+        "name": "OPROPRIO",
+        "artists": [
+          "Yago Oproprio",
+          "Patricio Sid"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2738855874e76e6747c529c49fb",
+        "url": "https://open.spotify.com/album/0b2iLDXb2gs0jRk4Vj7jlR",
+        "year": "2024",
+        "type": "album"
+      },
+      "scale": 75
+    },
+    {
+      "album": {
+        "id": "0GFb1J3CPd9yxDwyD5d6iC",
+        "name": "PARA: TODAS QUE FINGI AMAR",
+        "artists": [
+          "Alee",
+          "Klisman"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273ff2978d9b1bad290df2ba589",
+        "url": "https://open.spotify.com/album/0GFb1J3CPd9yxDwyD5d6iC",
+        "year": "2026"
+      },
+      "scale": 50
+    },
+    {
+      "album": {
+        "id": "0T6NLOJMmjD6xyvzNswmnn",
+        "name": "HASOS",
+        "artists": [
+          "Baco Exu do Blues"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b2737a50c33e8a24caabaf0f2376",
+        "url": "https://open.spotify.com/album/0T6NLOJMmjD6xyvzNswmnn",
+        "year": "2025"
+      },
+      "scale": 50
+    },
+    {
+      "album": {
+        "id": "3KOm7ouLh0kOz6sJ8AdpVI",
+        "name": "PATRONO",
+        "artists": [
+          "2ZDinizz"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d0000b273cf0274eee19f81a9d9462db8",
+        "url": "https://open.spotify.com/album/3KOm7ouLh0kOz6sJ8AdpVI",
+        "year": "2024",
+        "type": "album"
+      },
+      "scale": 50
+    }
+  ],
+  "settings": {
+    "format": "50x70",
+    "preset": "custom",
+    "seed": 1,
+    "overlap": 5,
+    "shadow": 100,
+    "border": 0,
+    "background": "#111111"
+  }
+}
