@@ -1,11 +1,12 @@
 'use client';
-import { useRef } from 'react';
+import { useRef, type ReactNode } from 'react';
 import type { Crop, Item } from '@/lib/types';
 import { clampCrop, cropBox, CROP_MAX_ZOOM } from '@/lib/layout';
+import { rangeFill } from '@/lib/range-fill';
 
 const FULL: Crop = { x: 0.5, y: 0.5, zoom: 1 };
 
-export default function CoverCrop({ item, onChange }: { item: Item; onChange: (crop: Crop | undefined) => void }) {
+export default function CoverCrop({ item, onChange, title }: { item: Item; onChange: (crop: Crop | undefined) => void; title?: ReactNode }) {
   const crop = item.crop ?? FULL;
   const box = cropBox(item.crop);
   const area = useRef<HTMLDivElement>(null);
@@ -57,9 +58,10 @@ export default function CoverCrop({ item, onChange }: { item: Item; onChange: (c
           onKeyDown={onKeyDown}
         />
       </div>
-      <div className="crop-controls">
+      {title}
+      <div className="crop-controls card">
         <label className="field">
-          <span className="row-between"><b>Zoom</b><output className="muted">{pct}%</output></span>
+          <span className="row-between"><b>Zoom do recorte</b><output className="muted">{pct}%</output></span>
           <input
             type="range"
             min={100}
@@ -67,6 +69,7 @@ export default function CoverCrop({ item, onChange }: { item: Item; onChange: (c
             step={5}
             value={pct}
             aria-valuetext={`${pct}%`}
+            style={rangeFill(pct, 100, CROP_MAX_ZOOM * 100)}
             onChange={e => set({ ...crop, zoom: Number(e.target.value) / 100 })}
           />
         </label>

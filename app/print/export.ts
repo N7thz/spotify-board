@@ -1,5 +1,6 @@
 import type { Item, Settings } from '@/lib/types';
-import { cropBox, hdUrl, type Layout } from '@/lib/layout';
+import { area, cropBox, hdUrl, paper, stackRanks, type Layout } from '@/lib/layout';
+import { coverAngle, coverBox, coverFilter, coverShadow, frameOn, marginColor, TEXTURE_BLEND, textureUrl } from '@/lib/look';
 
 export type FileFormat = 'png' | 'jpg' | 'webp' | 'pdf';
 export type Quality = 'print' | 'draft' | 'screen';
@@ -48,52 +49,142 @@ async function loadCover(url: string) {
   }
 }
 
-/** Desenha o poster num canvas, igual ao componente Poster (mesma ordem, recorte e sombra). */
+/** Desenha o poster num canvas, igual ao componente Poster (mesma ordem, recorte, moldura, edições e textura). */
 export async function renderPoster(layout: Layout, items: Item[], settings: Settings, size: { w: number; h: number }, onProgress?: (done: number, total: number) => void) {
   const covers = layout.covers.filter(c => items[c.i]);
   let done = 0;
-  const images = await Promise.all(covers.map(c => loadCover(items[c.i].album.image).finally(() => onProgress?.(++done, covers.length))));
+  const tex = settings.texture && settings.texture.kind !== 'none' && settings.texture.amount > 0 ? settings.texture : null;
+  const [images, texImg] = await Promise.all([
+    Promise.all(covers.map(c => loadCover(items[c.i].album.image).finally(() => onProgress?.(++done, covers.length)))),
+    tex ? loadImage(textureUrl(tex.kind, layout.W, layout.H)) : Promise.resolve(null),
+  ]);
 
   const canvas = document.createElement('canvas');
   canvas.width = size.w;
   canvas.height = size.h;
   const ctx = canvas.getContext('2d');
   if (!ctx) throw new Error('O navegador não conseguiu criar uma imagem desse tamanho');
-  const k = size.w / layout.W;
+  const k = size.w / layout.W; // px do arquivo por px do pôster
+  const mm = (layout.W / paper(settings).w) * k; // px do arquivo por mm
+  const canFilter = 'filter' in ctx;
   ctx.imageSmoothingQuality = 'high';
 
-  ctx.fillStyle = settings.background;
+  // margem (passe-partout ou fundo) e, dentro dela, a área da colagem
+  ctx.fillStyle = marginColor(settings);
   ctx.fillRect(0, 0, size.w, size.h);
-
-  // área interna (dentro da borda) recorta as capas
-  const inset = layout.inset * k;
+  const ix = layout.inset * k, iy = layout.insetY * k;
+  const { w: aw, h: ah } = area(layout);
   ctx.save();
   ctx.beginPath();
-  ctx.rect(inset, inset, size.w - 2 * inset, size.h - 2 * inset);
+  ctx.rect(ix, iy, aw * k, ah * k);
   ctx.clip();
-  ctx.translate(inset, inset);
+  ctx.fillStyle = settings.background;
+  ctx.fillRect(ix, iy, aw * k, ah * k);
+  ctx.translate(ix, iy);
 
-  const blur = (8 + settings.shadow / 6) * k;
-  const shadow = `rgba(0,0,0,${(settings.shadow / 100) * 0.85})`;
-  // a capa de índice 0 fica por cima: desenha da última para a primeira
-  const order = covers.map((c, n) => ({ c, img: images[n] })).sort((a, b) => b.c.i - a.c.i);
+  const gap = (settings.gap ?? 0) * mm;
+  const cb = settings.coverBorder && settings.coverBorder.width > 0 ? settings.coverBorder : null;
+  const bw = cb ? cb.width * mm : 0;
+  const radius = (settings.coverBorder?.radius ?? 0) * mm;
+  // desenha de baixo para cima, na mesma pilha do editor (camadas escolhidas à mão incluídas)
+  const rank = stackRanks(items);
+  const order = covers.map((c, n) => ({ c, img: images[n] })).sort((a, b) => rank[b.c.i] - rank[a.c.i]);
   for (const { c, img } of order) {
-    const x = c.x * k, y = c.y * k, s = c.s * k;
-    if (settings.shadow) {
+    const it = items[c.i];
+    const b = coverBox({ x: c.x * k, y: c.y * k, s: c.s * k }, gap);
+    const half = b.s / 2;
+    ctx.save();
+    if (it.opacity !== undefined && it.opacity < 100) ctx.globalAlpha = it.opacity / 100;
+    ctx.translate(b.x + half, b.y + half);
+    const angle = coverAngle(it);
+    if (angle) ctx.rotate((angle * Math.PI) / 180);
+
+    const box = new Path2D();
+    box.roundRect(-half, -half, b.s, b.s, Math.min(radius, half));
+    const sh = coverShadow(settings, it);
+    if (sh) {
       ctx.save();
-      ctx.shadowColor = shadow;
-      ctx.shadowBlur = blur;
-      ctx.fillStyle = '#222';
-      ctx.fillRect(x, y, s, s);
+      ctx.shadowColor = `rgba(0,0,0,${(sh / 100) * 0.85})`;
+      ctx.shadowBlur = (8 + sh / 6) * k;
+      ctx.fillStyle = cb ? cb.color : '#222';
+      ctx.fill(box);
       ctx.restore();
     }
-    // object-fit: cover (capas quase sempre já são quadradas)
-    const side = Math.min(img.naturalWidth, img.naturalHeight);
-    const box = cropBox(items[c.i].crop);
-    ctx.drawImage(img, (img.naturalWidth - side) / 2 + box.left * side, (img.naturalHeight - side) / 2 + box.top * side, side * box.side, side * box.side, x, y, s, s);
+    if (cb) { ctx.fillStyle = cb.color; ctx.fill(box); }
+
+    // imagem dentro da borda, com o recorte, os ajustes e o espelho
+    const inner = b.s - 2 * bw;
+    if (inner > 0) {
+      const clip = new Path2D();
+      clip.roundRect(-inner / 2, -inner / 2, inner, inner, Math.max(0, Math.min(radius, half) - bw));
+      ctx.clip(clip);
+      const filter = coverFilter(settings, it);
+      if (canFilter && filter !== 'none') ctx.filter = filter;
+      if (it.flip) ctx.scale(-1, 1);
+      // object-fit: cover (capas quase sempre já são quadradas)
+      const side = Math.min(img.naturalWidth, img.naturalHeight);
+      const cr = cropBox(it.crop);
+      ctx.drawImage(img, (img.naturalWidth - side) / 2 + cr.left * side, (img.naturalHeight - side) / 2 + cr.top * side, side * cr.side, side * cr.side, -inner / 2, -inner / 2, inner, inner);
+    }
+    ctx.restore();
   }
   ctx.restore();
+
+  if (tex && texImg) {
+    ctx.save();
+    ctx.globalAlpha = tex.amount / 100;
+    ctx.globalCompositeOperation = TEXTURE_BLEND[tex.kind as Exclude<typeof tex.kind, 'none'>];
+    ctx.drawImage(texImg, 0, 0, size.w, size.h);
+    ctx.restore();
+  }
+  if (frameOn(settings)) drawFrame(ctx, settings, settings.frame!.width * mm, size, k);
   return canvas;
+}
+
+/** Faixa entre a borda do papel (recuada `from` px) e `to` px para dentro. */
+function band(size: { w: number; h: number }, from: number, to: number) {
+  const p = new Path2D();
+  p.rect(from, from, size.w - 2 * from, size.h - 2 * from);
+  p.rect(to, to, size.w - 2 * to, size.h - 2 * to);
+  return p;
+}
+const mix = (hex: string, other: number, t: number) => {
+  const v = parseInt(hex.replace('#', '').padEnd(6, '0').slice(0, 6), 16);
+  const ch = [v >> 16, (v >> 8) & 255, v & 255].map(c => Math.round(c * (1 - t) + other * t));
+  return `rgb(${ch.join(',')})`;
+};
+
+/** Moldura desenhada: a mesma receita do PosterFrame em components/Poster.tsx. */
+function drawFrame(ctx: CanvasRenderingContext2D, s: Settings, px: number, size: { w: number; h: number }, k: number) {
+  const f = s.frame!;
+  ctx.save();
+  if (f.style === 'dupla') {
+    const a = px * 0.36, g = px * 0.28;
+    ctx.fillStyle = f.color; ctx.fill(band(size, 0, px), 'evenodd');
+    ctx.fillStyle = marginColor(s); ctx.fill(band(size, a, a + g), 'evenodd');
+  } else if (f.style === 'madeira') {
+    ctx.clip(band(size, 0, px), 'evenodd');
+    const tile = document.createElement('canvas');
+    tile.width = 15; tile.height = 1;
+    const t = tile.getContext('2d')!;
+    t.fillStyle = f.color; t.fillRect(0, 0, 7, 1);
+    t.fillStyle = mix(f.color, 0, 0.22); t.fillRect(7, 0, 2, 1);
+    t.fillStyle = mix(f.color, 255, 0.12); t.fillRect(9, 0, 6, 1);
+    const pat = ctx.createPattern(tile, 'repeat')!;
+    pat.setTransform(new DOMMatrix().scale(k).rotate(7));
+    ctx.fillStyle = pat;
+    ctx.fillRect(0, 0, size.w, size.h);
+    ctx.restore(); ctx.save();
+    ctx.strokeStyle = 'rgba(0,0,0,.35)'; ctx.lineWidth = 1.5 * k;
+    ctx.strokeRect(px - 0.75 * k, px - 0.75 * k, size.w - 2 * px + 1.5 * k, size.h - 2 * px + 1.5 * k);
+  } else {
+    ctx.fillStyle = f.color; ctx.fill(band(size, 0, px), 'evenodd');
+    if (f.style === 'galeria') {
+      ctx.strokeStyle = 'rgba(0,0,0,.18)'; ctx.lineWidth = 1.5 * k;
+      ctx.strokeRect(px + 0.75 * k, px + 0.75 * k, size.w - 2 * px - 1.5 * k, size.h - 2 * px - 1.5 * k);
+    }
+  }
+  ctx.restore();
 }
 
 function toBlob(canvas: HTMLCanvasElement, type: string, quality?: number) {

@@ -30,8 +30,6 @@ export default function CoverSearch({ items, ranking, target, onPick }: Props) {
   const reqId = useRef(0);
   const inputRef = useRef<HTMLInputElement>(null);
 
-  useEffect(() => { if (target !== null) inputRef.current?.focus(); }, [target]);
-
   async function run(query: string, offset = 0, prev: Result[] = []) {
     const id = ++reqId.current;
     if (!offset) setState({ kind: 'loading', slow: false });
@@ -63,7 +61,7 @@ export default function CoverSearch({ items, ranking, target, onPick }: Props) {
   const row = (a: Result) => {
     const pos = inPoster.get(a.id);
     const isTarget = pos !== undefined && pos === target;
-    const action = isTarget ? 'Já está aqui' : pos !== undefined ? (target !== null ? 'Trocar de lugar' : 'Já no poster') : target !== null ? 'Usar esta' : 'Adicionar';
+    const action = isTarget ? 'Já está aqui' : pos !== undefined ? (target !== null ? 'Trocar de lugar' : 'Já no pôster') : target !== null ? 'Usar esta' : 'Adicionar';
     const disabled = isTarget || (pos !== undefined && target === null);
     return (
       <li key={a.id}>
@@ -73,7 +71,7 @@ export default function CoverSearch({ items, ranking, target, onPick }: Props) {
           <span className="result-text">
             <b className="clamp2">{a.name}</b>
             <span className="muted clamp1">{a.artists.join(', ')}{a.year ? ` · ${a.year}` : ''}{a.type === 'single' ? ' · single' : ''}</span>
-            {pos !== undefined && <span className="tag">no poster · posição {pos + 1}</span>}
+            {pos !== undefined && <span className="tag">no pôster · posição {pos + 1}</span>}
           </span>
           <span className="result-action">{action}</span>
         </button>
@@ -83,23 +81,24 @@ export default function CoverSearch({ items, ranking, target, onPick }: Props) {
 
   return (
     <div className="search">
-      <label className="field">
-        <span className="field-label">{target !== null ? 'Buscar a nova capa' : 'Adicionar capa'}</span>
-        <input ref={inputRef} type="search" value={q} onChange={e => setQ(e.target.value)} placeholder="Buscar álbum ou artista no Spotify" />
+      <label className="search-box">
+        <span className="sr-only">{target !== null ? 'Buscar a nova capa' : 'Adicionar capa'}</span>
+        <svg viewBox="0 0 24 24" aria-hidden><path d="M10.5 3a7.5 7.5 0 0 1 5.92 12.1l4.24 4.24-1.41 1.41-4.24-4.24A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z" /></svg>
+        <input id="cover-search" ref={inputRef} type="search" value={q} onChange={e => setQ(e.target.value)} placeholder="Buscar álbum ou artista no Spotify" />
       </label>
 
       {state.kind === 'idle' && (
         <>
           <div className="row-between">
             <span className="field-label">Do seu ranking</span>
-            <div className="seg seg-sm" role="group" aria-label="Período do ranking">
+            <div className="chips chips-sm" role="group" aria-label="Período do ranking">
               {PERIODS.map(p => (
-                <button key={p.id} type="button" aria-pressed={period === p.id} onClick={() => setPeriod(p.id)}>{p.label}</button>
+                <button key={p.id} type="button" className="chip" aria-pressed={period === p.id} onClick={() => setPeriod(p.id)}>{p.label}</button>
               ))}
             </div>
           </div>
           {suggestions.length ? <ul className="results">{suggestions.slice(0, 30).map(row)}</ul>
-            : <p className="empty">Todos os álbuns desse período já estão no poster. Busque outro acima.</p>}
+            : <p className="empty">Todos os álbuns desse período já estão no pôster. Busque outro acima.</p>}
         </>
       )}
 
@@ -113,7 +112,7 @@ export default function CoverSearch({ items, ranking, target, onPick }: Props) {
       {state.kind === 'error' && (
         <div className="notice notice-error" role="alert">
           <p>Não consegui buscar no Spotify. {state.message}</p>
-          <button type="button" className="btn" onClick={() => run(q.trim())}>Tentar de novo</button>
+          <button type="button" className="btn btn-sm" onClick={() => run(q.trim())}>Tentar de novo</button>
         </div>
       )}
 

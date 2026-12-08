@@ -1,4 +1,5 @@
-import type { Crop, Item, Orientation, PosterFormat, PresetId, Settings } from './types';
+import type { Crop, Item, Orientation, Pos, PosterFormat, PresetId, Settings } from './types';
+import { margins, matStatus } from './look';
 
 /** Medidas em mm, sempre em retrato (w <= h); a orientação gira na hora de usar. */
 export const FORMATS: Record<PosterFormat, { name?: string; w: number; h: number }> = {
@@ -32,8 +33,12 @@ export function formatLabel(f: PosterFormat, o: Orientation = 'retrato') {
   return `${name ? name + ' · ' : ''}${cm(a)} × ${cm(b)} cm${w === h ? ' (quadrado)' : ''}`;
 }
 
-/** Medidas reais (mm) do poster já na orientação escolhida. */
-export function paper(s: Pick<Settings, 'format' | 'orientation'>) {
+/** Medidas reais (mm) do poster já na orientação escolhida; com passe-partout, o tamanho da moldura. */
+export function paper(s: Pick<Settings, 'format' | 'orientation' | 'mat'>) {
+  if (matStatus(s.mat)?.ok) {
+    const m = s.mat!;
+    return { w: m.frameW, h: m.frameH, label: `moldura ${cm(m.frameW)} × ${cm(m.frameH)} cm` };
+  }
   const { w, h } = FORMATS[s.format];
   const land = s.orientation === 'paisagem';
   return { w: land ? h : w, h: land ? w : h, label: formatLabel(s.format, s.orientation) };
@@ -48,7 +53,7 @@ export function normalizeSettings(s: Settings): Settings {
 
 /** O poster é desenhado com 1000 px de largura; a altura segue a proporção do formato. */
 export const BASE_W = 1000;
-export const posterHeight = (s: Pick<Settings, 'format' | 'orientation'>) => { const p = paper(s); return Math.round((BASE_W * p.h) / p.w); };
+export const posterHeight = (s: Pick<Settings, 'format' | 'orientation' | 'mat'>) => { const p = paper(s); return Math.round((BASE_W * p.h) / p.w); };
 
 export const PRESETS: Record<PresetId, { label: string; hint: string; scale: (i: number) => number }> = {
   destaques: { label: 'Destaques', hint: 'Os 5 primeiros grandes, o resto pequeno', scale: i => (i < 5 ? 200 : 100) },
@@ -59,6 +64,22 @@ export const PRESETS: Record<PresetId, { label: string; hint: string; scale: (i:
 
 export const SCALE = { min: 50, max: 400, step: 25 };
 const LEGACY_SCALE = [50, 100, 200, 300];
+
+/** Tamanhos com nome: atalhos para os valores do controle contínuo. */
+export const SIZES = [
+  { id: 'PP', scale: 50, hint: 'metade de uma P' },
+  { id: 'P', scale: 100, hint: 'capa pequena' },
+  { id: 'M', scale: 200, hint: 'ocupa o espaço de 4 P' },
+  { id: 'G', scale: 300, hint: 'ocupa o espaço de 9 P' },
+  { id: 'GG', scale: 400, hint: 'ocupa o espaço de 16 P' },
+] as const;
+/** "P", "M"… quando o tamanho é exato; entre dois, a faixa (ex.: 75% → "PP–P", 250% → "M–G"). */
+export const sizeName = (scale: number) => {
+  const exact = SIZES.find(s => s.scale === scale);
+  if (exact) return exact.id;
+  const above = SIZES.findIndex(s => s.scale > scale);
+  return above <= 0 ? SIZES[0].id : `${SIZES[above - 1].id}–${SIZES[above].id}`;
+};
 export const clampScale = (v: number) =>
   Math.min(SCALE.max, Math.max(SCALE.min, Math.round(v / SCALE.step) * SCALE.step));
 /** poster.json antigo guardava `size` 0–3 (PP/P/M/G) */
@@ -66,7 +87,108 @@ export const normalizeItem = (it: Item & { size?: number }): Item => ({
   album: it.album,
   scale: clampScale(it.scale ?? LEGACY_SCALE[it.size ?? 1] ?? 100),
   ...(it.crop && it.crop.zoom > 1 ? { crop: clampCrop(it.crop) } : {}),
+  ...(Number.isFinite(it.z) ? { z: it.z } : {}),
+  ...(it.pos && Number.isFinite(it.pos.x) && Number.isFinite(it.pos.y) ? { pos: clampPos(it.pos) } : {}),
+  // edições da capa
+  ...(it.fx && typeof it.fx === 'object' ? { fx: it.fx } : {}),
+  ...(Number.isFinite(it.tilt) && it.tilt ? { tilt: Math.max(-15, Math.min(15, it.tilt!)) } : {}),
+  ...([90, 180, 270].includes(it.rot90 as number) ? { rot90: it.rot90 } : {}),
+  ...(it.flip ? { flip: true } : {}),
+  ...(Number.isFinite(it.shadow) ? { shadow: Math.max(0, Math.min(100, it.shadow!)) } : {}),
+  ...(Number.isFinite(it.opacity) && it.opacity! < 100 ? { opacity: Math.max(10, it.opacity!) } : {}),
 });
+
+/** O centro da capa fica sempre dentro do quadro (a capa pode passar da borda, como as do layout automático). */
+export const clampPos = (p: Pos): Pos => ({
+  x: Math.min(1, Math.max(0, p.x)),
+  y: Math.min(1, Math.max(0, p.y)),
+  ...(p.s !== undefined && Number.isFinite(p.s) ? { s: Math.min(2, Math.max(0.01, p.s)) } : {}),
+});
+
+/** Área da colagem (px do poster) para um layout. */
+export const area = (l: Layout) => ({ w: l.W - 2 * l.inset, h: l.H - 2 * l.insetY });
+
+/**
+ * Fixa todas as capas onde estão agora (centro e tamanho), para que adicionar, remover ou redimensionar
+ * uma capa não mexa nas outras. Capas com lugar fixo continuam fixas; as demais ganham o lugar atual.
+ */
+export function freezeAll(items: Item[], layout: Layout): Item[] {
+  const { w, h } = area(layout);
+  return items.map((it, i) => {
+    const c = layout.covers.find(c => c.i === i);
+    if (!c) return it;
+    return { ...it, pos: { x: (c.x + c.s / 2) / w, y: (c.y + c.s / 2) / h, s: c.s / w } };
+  });
+}
+
+/** Lado (fração da largura) que uma capa com esse `scale` teria, pela proporção das capas que já estão no pôster. */
+export function sideFor(items: Item[], layout: Layout, scale: number) {
+  const { w } = area(layout);
+  const ratios = layout.covers.filter(c => items[c.i]).map(c => c.s / w / items[c.i].scale).sort((a, b) => a - b);
+  const k = ratios.length ? ratios[Math.floor(ratios.length / 2)] : 0.2 / 100;
+  return k * scale;
+}
+
+/** Procura o lugar mais livre para uma capa nova de lado `s` (fração da largura): o que menos cobre as outras e não sai do quadro. */
+export function placeNew(items: Item[], layout: Layout, s: number): Pos {
+  const { w, h } = area(layout);
+  const side = s * w;
+  const others = layout.covers.filter(c => items[c.i]);
+  const N = 28;
+  let best = { x: 0.5, y: 0.5, cost: Infinity };
+  for (let gy = 0; gy <= N; gy++) for (let gx = 0; gx <= N; gx++) {
+    // só centros que deixam a capa inteira dentro do quadro (se ela couber)
+    const x = side >= w ? w / 2 : side / 2 + (gx / N) * (w - side);
+    const y = side >= h ? h / 2 : side / 2 + (gy / N) * (h - side);
+    const x0 = x - side / 2, y0 = y - side / 2;
+    let cost = 0;
+    for (const o of others) {
+      const ix = Math.max(0, Math.min(x0 + side, o.x + o.s) - Math.max(x0, o.x));
+      const iy = Math.max(0, Math.min(y0 + side, o.y + o.s) - Math.max(y0, o.y));
+      cost += ix * iy;
+    }
+    // empate: prefere perto do centro
+    cost += Math.hypot(x - w / 2, y - h / 2) * 1e-3;
+    if (cost < best.cost) best = { x, y, cost };
+  }
+  return { x: best.x / w, y: best.y / h, s };
+}
+
+/** Posição de cada capa na pilha: 0 = a de cima. Capas com z (escolhido à mão) ficam por cima, maior z primeiro; as outras seguem a ordem da lista. */
+export function stackRanks(items: Item[]): number[] {
+  const key = (i: number) => items[i].z ?? -1e6 - i;
+  const order = items.map((_, i) => i).sort((a, b) => key(b) - key(a));
+  const rank = new Array<number>(items.length);
+  order.forEach((i, r) => { rank[i] = r; });
+  return rank;
+}
+
+const overlaps = (a: Cover, b: Cover) => a.x < b.x + b.s && b.x < a.x + a.s && a.y < b.y + b.s && b.y < a.y + a.s;
+
+/**
+ * Passa a capa i por cima (dir 1) ou por baixo (dir -1) da vizinha mais próxima na pilha que encosta nela.
+ * Devolve os itens com z para todos (a ordem fica explícita) ou null se não há vizinha para passar.
+ */
+export function moveLayer(items: Item[], covers: Cover[], i: number, dir: 1 | -1): Item[] | null {
+  const rank = stackRanks(items);
+  const me = covers.find(c => c.i === i);
+  if (!me) return null;
+  const nbrs = covers.filter(c => c.i !== i && items[c.i] && overlaps(me, c) && (dir === 1 ? rank[c.i] < rank[i] : rank[c.i] > rank[i]));
+  if (!nbrs.length) return null;
+  const target = nbrs.reduce((a, b) => (dir === 1 ? (rank[b.i] > rank[a.i] ? b : a) : (rank[b.i] < rank[a.i] ? b : a))).i;
+  const order = items.map((_, k) => k).sort((a, b) => rank[a] - rank[b]).filter(k => k !== i);
+  const at = order.indexOf(target);
+  order.splice(dir === 1 ? at : at + 1, 0, i);
+  const z = new Array<number>(items.length);
+  order.forEach((k, r) => { z[k] = items.length - r; });
+  return items.map((it, k) => ({ ...it, z: z[k] }));
+}
+
+export const canMoveLayer = (items: Item[], covers: Cover[], i: number, dir: 1 | -1) => {
+  const rank = stackRanks(items);
+  const me = covers.find(c => c.i === i);
+  return !!me && covers.some(c => c.i !== i && items[c.i] && overlaps(me, c) && (dir === 1 ? rank[c.i] < rank[i] : rank[c.i] > rank[i]));
+};
 
 export const CROP_MAX_ZOOM = 4;
 export const clampCrop = (c: Crop): Crop => {
@@ -81,7 +203,8 @@ export const cropBox = (c?: Crop) => {
   return { left: k.x - side / 2, top: k.y - side / 2, side };
 };
 export type Cover = { i: number; x: number; y: number; s: number };
-export type Layout = { covers: Cover[]; cols: number; rows: number; minVisible: number; W: number; H: number; inset: number };
+/** inset / insetY: margem (px do pôster) entre a borda do papel e a área da colagem, na horizontal e na vertical. */
+export type Layout = { covers: Cover[]; cols: number; rows: number; minVisible: number; W: number; H: number; inset: number; insetY: number };
 
 function rng(seed: number) {
   let s = seed >>> 0;
@@ -188,11 +311,12 @@ function attempt(spans: number[], c: number, r: number, cw: number, ch: number, 
     return { i, x: t.c0 * cw - rand() * (s - tw), y: t.r0 * ch - rand() * (s - th), s };
   });
 }
-/** Menor fração visível entre as capas (as de cima são as de índice menor). */
-function minVisible(covers: Cover[], w: number, h: number) {
+/** Menor fração visível entre as capas (rank: posição na pilha, 0 = por cima; sem rank, as de índice menor ficam por cima). */
+function minVisible(covers: Cover[], w: number, h: number, rank?: number[]) {
   const C = 10, gw = Math.ceil(w / C), gh = Math.ceil(h / C);
   const owner = new Int16Array(gw * gh).fill(-1);
-  for (const p of [...covers].sort((a, b) => a.i - b.i))
+  const r = (c: Cover) => (rank ? rank[c.i] : c.i);
+  for (const p of [...covers].sort((a, b) => r(a) - r(b)))
     for (let y = Math.max(0, Math.floor(p.y / C)); y < Math.min(gh, Math.ceil((p.y + p.s) / C)); y++)
       for (let x = Math.max(0, Math.floor(p.x / C)); x < Math.min(gw, Math.ceil((p.x + p.s) / C)); x++)
         if (owner[y * gw + x] < 0) owner[y * gw + x] = p.i;
@@ -203,9 +327,12 @@ function minVisible(covers: Cover[], w: number, h: number) {
 
 export function computeLayout(items: Item[], s: Settings): Layout | null {
   const W = BASE_W, H = posterHeight(s);
-  const inset = Math.round((s.border / paper(s).w) * W);
-  const w = W - 2 * inset, h = H - 2 * inset;
-  if (!items.length) return { covers: [], cols: 0, rows: 0, minVisible: 1, W, H, inset };
+  const mg = margins(s), pxPerMm = W / paper(s).w;
+  const inset = Math.round(mg.x * pxPerMm), insetY = Math.round(mg.y * pxPerMm);
+  const w = W - 2 * inset, h = H - 2 * insetY;
+  // com vão entre as capas elas não se sobrepõem
+  const overlap = (s.gap ?? 0) > 0 ? 0 : s.overlap;
+  if (!items.length) return { covers: [], cols: 0, rows: 0, minVisible: 1, W, H, inset, insetY };
   // casas de 25% de uma capa P, divididas pelo divisor comum: sem tamanhos quebrados fica a grade de sempre
   const quarters = items.map(it => clampScale(it.scale) / SCALE.step);
   const g = quarters.reduce(gcd);
@@ -222,14 +349,25 @@ export function computeLayout(items: Item[], s: Settings): Layout | null {
     let found = false;
     for (let k = 0; k < 60; k++) {
       if (k === 20 && !found) break;
-      const covers = attempt(spans, grid.c, grid.r, cw, ch, s.overlap, s.seed * 7919 + k, perP, align);
+      const covers = attempt(spans, grid.c, grid.r, cw, ch, overlap, s.seed * 7919 + k, perP, align);
       if (!covers) continue;
       found = true;
       const vis = minVisible(covers, w, h);
-      if (!best || vis > best.minVisible) best = { covers, cols: grid.c, rows: grid.r, minVisible: vis, W, H, inset };
+      if (!best || vis > best.minVisible) best = { covers, cols: grid.c, rows: grid.r, minVisible: vis, W, H, inset, insetY };
     }
     if (found && (best!.minVisible >= 0.3 || ++tried >= 4)) break;
   }
+  // a arrumação é escolhida pela ordem da lista (mudar camada ou mover capa não sorteia de novo)
+  if (best && items.some(it => it.pos)) {
+    best = { ...best, covers: best.covers.map(c => {
+      const p = items[c.i]?.pos;
+      if (!p) return c;
+      const s = p.s ? p.s * w : c.s;
+      return { ...c, s, x: p.x * w - s / 2, y: p.y * h - s / 2 };
+    }) };
+  }
+  // o aviso de capa escondida usa a pilha e os lugares de verdade
+  if (best && items.some(it => it.z !== undefined || it.pos)) best = { ...best, minVisible: minVisible(best.covers, w, h, stackRanks(items)) };
   return best;
 }
 
