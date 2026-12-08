@@ -96,6 +96,8 @@ export const normalizeItem = (it: Item & { size?: number }): Item => ({
   ...(it.flip ? { flip: true } : {}),
   ...(Number.isFinite(it.shadow) ? { shadow: Math.max(0, Math.min(100, it.shadow!)) } : {}),
   ...(Number.isFinite(it.opacity) && it.opacity! < 100 ? { opacity: Math.max(10, it.opacity!) } : {}),
+  ...(it.shape === 'disco' || it.shape === 'caixa' || it.shape === 'quadrado' ? { shape: it.shape } : {}),
+  ...(it.info && Array.isArray(it.info.tracks) ? { info: it.info } : {}),
 });
 
 /** O centro da capa fica sempre dentro do quadro (a capa pode passar da borda, como as do layout automático). */
@@ -332,7 +334,8 @@ export function computeLayout(items: Item[], s: Settings): Layout | null {
   const w = W - 2 * inset, h = H - 2 * insetY;
   // com vão entre as capas elas não se sobrepõem
   const overlap = (s.gap ?? 0) > 0 ? 0 : s.overlap;
-  if (!items.length) return { covers: [], cols: 0, rows: 0, minVisible: 1, W, H, inset, insetY };
+  // pôster de um álbum só: sem grade, só o papel e as margens
+  if (!items.length || (s.kind && s.kind !== 'colagem')) return { covers: [], cols: 0, rows: 0, minVisible: 1, W, H, inset, insetY };
   // casas de 25% de uma capa P, divididas pelo divisor comum: sem tamanhos quebrados fica a grade de sempre
   const quarters = items.map(it => clampScale(it.scale) / SCALE.step);
   const g = quarters.reduce(gcd);

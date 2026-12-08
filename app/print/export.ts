@@ -1,5 +1,6 @@
 import type { Item, Settings } from '@/lib/types';
 import { area, cropBox, hdUrl, paper, stackRanks, type Layout } from '@/lib/layout';
+import { discAssets, discHole, drawDiscAt, drawDiscInCase, drawSingle, isSingle, loadCoverImage, loadFonts, withInfo, type SingleAssets } from '@/lib/scene';
 import { coverAngle, coverBox, coverFilter, coverShadow, frameOn, marginColor, TEXTURE_BLEND, textureUrl } from '@/lib/look';
 
 export type FileFormat = 'png' | 'jpg' | 'webp' | 'pdf';
@@ -51,13 +52,24 @@ async function loadCover(url: string) {
 
 /** Desenha o poster num canvas, igual ao componente Poster (mesma ordem, recorte, moldura, edições e textura). */
 export async function renderPoster(layout: Layout, items: Item[], settings: Settings, size: { w: number; h: number }, onProgress?: (done: number, total: number) => void) {
-  const covers = layout.covers.filter(c => items[c.i]);
+  const single = isSingle(settings);
+  if (single && !items[0]) throw new Error('O pôster não tem capa: adicione uma no editor');
+  const covers = single ? [] : layout.covers.filter(c => items[c.i]);
+  const shapeOf = (it: Item) => it.shape ?? settings.shape ?? 'quadrado';
   let done = 0;
   const tex = settings.texture && settings.texture.kind !== 'none' && settings.texture.amount > 0 ? settings.texture : null;
-  const [images, texImg] = await Promise.all([
+  const [images, texImg, singleCover, fonts, singleItem] = await Promise.all([
     Promise.all(covers.map(c => loadCover(items[c.i].album.image).finally(() => onProgress?.(++done, covers.length)))),
     tex ? loadImage(textureUrl(tex.kind, layout.W, layout.H)) : Promise.resolve(null),
+    single ? loadCoverImage(items[0].album.image, true) : Promise.resolve(null),
+    single ? loadFonts() : Promise.resolve(null),
+    single ? withInfo(items[0], settings.kind) : Promise.resolve(null),
   ]);
+  // desenhos do disco e da caixa: no pôster "Disco" ou quando alguma capa da colagem usa esses formatos
+  const shapes = new Set(covers.map(c => shapeOf(items[c.i])));
+  const disc: Partial<SingleAssets> = single
+    ? settings.kind === 'disco' ? await discAssets(discHole(settings, singleCover!), true) : {}
+    : shapes.has('disco') || shapes.has('caixa') ? await discAssets(settings.background, shapes.has('caixa')) : {};
 
   const canvas = document.createElement('canvas');
   canvas.width = size.w;
@@ -81,6 +93,7 @@ export async function renderPoster(layout: Layout, items: Item[], settings: Sett
   ctx.fillStyle = settings.background;
   ctx.fillRect(ix, iy, aw * k, ah * k);
   ctx.translate(ix, iy);
+  if (single) drawSingle(ctx, { w: aw * k, h: ah * k, item: singleItem!, settings, assets: { cover: singleCover!, ...disc }, fonts: fonts!, state: 'ok' });
 
   const gap = (settings.gap ?? 0) * mm;
   const cb = settings.coverBorder && settings.coverBorder.width > 0 ? settings.coverBorder : null;
@@ -99,8 +112,10 @@ export async function renderPoster(layout: Layout, items: Item[], settings: Sett
     const angle = coverAngle(it);
     if (angle) ctx.rotate((angle * Math.PI) / 180);
 
+    const shape = shapeOf(it);
     const box = new Path2D();
-    box.roundRect(-half, -half, b.s, b.s, Math.min(radius, half));
+    if (shape === 'disco') box.arc(0, 0, half, 0, Math.PI * 2);
+    else box.roundRect(-half, -half, b.s, b.s, shape === 'caixa' ? b.s * 0.016 : Math.min(radius, half));
     const sh = coverShadow(settings, it);
     if (sh) {
       ctx.save();
@@ -110,11 +125,18 @@ export async function renderPoster(layout: Layout, items: Item[], settings: Sett
       ctx.fill(box);
       ctx.restore();
     }
+    if (shape === 'caixa') {
+      drawDiscInCase(ctx, { cover: img, ...disc }, it, settings, -half, -half, b.s, settings.background, 0);
+      ctx.restore();
+      continue;
+    }
     if (cb) { ctx.fillStyle = cb.color; ctx.fill(box); }
 
     // imagem dentro da borda, com o recorte, os ajustes e o espelho
     const inner = b.s - 2 * bw;
-    if (inner > 0) {
+    if (inner > 0 && shape === 'disco') {
+      drawDiscAt(ctx, { cover: img, ...disc }, it, settings, -inner / 2, -inner / 2, inner, settings.background);
+    } else if (inner > 0) {
       const clip = new Path2D();
       clip.roundRect(-inner / 2, -inner / 2, inner, inner, Math.max(0, Math.min(radius, half) - bw));
       ctx.clip(clip);

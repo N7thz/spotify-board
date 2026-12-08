@@ -31,6 +31,24 @@ export type Item = {
   shadow?: number;
   /** opacidade (10–100); sem valor, 100 */
   opacity?: number;
+  /** formato desta capa na colagem; sem valor, o do pôster */
+  shape?: CoverShape;
+  /** ficha do álbum buscada no Spotify (usada nos pôsteres de um álbum só) */
+  info?: AlbumInfo;
+};
+
+/** Colagem de capas ou pôster de um álbum só (a capa nº 1) */
+export type PosterKind = 'colagem' | 'player' | 'album' | 'disco';
+export type CoverShape = 'quadrado' | 'disco' | 'caixa';
+export type AlbumInfo = {
+  albumId: string;
+  tracks: { name: string; ms: number }[];
+  /** data de lançamento como o Spotify manda: AAAA, AAAA-MM ou AAAA-MM-DD */
+  release?: string;
+  label?: string;
+  /** a faixa deste álbum que a conta ativa mais ouviu (sem ela, o player usa a 1ª) */
+  topTrack?: string;
+  fetchedAt: string;
 };
 
 export type Tone = 'none' | 'sepia' | 'quente' | 'frio';
@@ -71,6 +89,12 @@ export type Settings = {
   fx?: Fx;
   /** textura por cima de tudo; amount 0–100 */
   texture?: { kind: TextureKind; amount: number };
+  /** tipo de pôster; sem valor, colagem */
+  kind?: PosterKind;
+  /** formato das capas na colagem */
+  shape?: CoverShape;
+  /** pôsteres de um álbum só: ponto da música (0–100), cor manual do card/fundo e cor do papel */
+  single?: { progress?: number; accent?: string; paper?: string };
 };
 
 export type PresetId = 'destaques' | 'gigante' | 'uniforme' | 'mosaico';

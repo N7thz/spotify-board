@@ -10,6 +10,7 @@ export const CONFIG_FILE = path.join(ROOT, 'poster.json');
 
 type RawTrack = {
   rank: number;
+  track?: string;
   album: { id: string; name: string; type: string; total_tracks: number; release_date?: string; url: string; image: string; artists: string[] };
 };
 
@@ -43,6 +44,20 @@ export async function readRanking(): Promise<{ ranking: Ranking; generatedAt: st
     };
   } catch {
     return { generatedAt: null, ranking: { long_term: [], medium_term: [], short_term: [] } };
+  }
+}
+
+/** A faixa do álbum que a conta ativa mais ouviu (soma 101 − posição em todos os períodos). */
+export async function topTrackOf(albumId: string): Promise<string | undefined> {
+  try {
+    const { activeId } = await listAccounts();
+    const data = JSON.parse(await fs.readFile(topFile(activeId!), 'utf8'));
+    const score = new Map<string, number>();
+    for (const list of Object.values(data.ranges ?? {}) as RawTrack[][])
+      for (const t of list) if (t.album.id === albumId && t.track) score.set(t.track, (score.get(t.track) ?? 0) + 101 - t.rank);
+    return [...score].sort((a, b) => b[1] - a[1])[0]?.[0];
+  } catch {
+    return undefined;
   }
 }
 

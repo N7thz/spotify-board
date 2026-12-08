@@ -1,7 +1,9 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
-import type { Item, Settings } from '@/lib/types';
+import type { CoverShape, Item, Settings } from '@/lib/types';
 import { area, clampPos, cropBox, hdUrl, paper, stackRanks, type Layout } from '@/lib/layout';
+import { caseBackUrl, caseFrontUrl, DISC_IN_CASE, discOverlayUrl } from '@/lib/disc';
+import { discAssets, discHole, drawSingle, isSingle, loadCoverImage, loadFonts, withInfo, type InfoState } from '@/lib/scene';
 import { coverAngle, coverBox, coverFilter, coverShadow, frameOn, marginColor, TEXTURE_BLEND, textureUrl } from '@/lib/look';
 
 type Props = {
@@ -13,6 +15,8 @@ type Props = {
   onSelect?: (i: number) => void;
   /** capa solta num lugar novo: centro em fração da área da colagem (0–1) */
   onMove?: (i: number, pos: { x: number; y: number }) => void;
+  /** pôsteres de um álbum só: a ficha do Spotify ainda está chegando ou falhou */
+  infoState?: InfoState;
 };
 
 type Drag = { i: number; px: number; py: number; k: number; dx: number; dy: number; moved: boolean; gx: number[]; gy: number[] };
@@ -20,7 +24,7 @@ type Drag = { i: number; px: number; py: number; k: number; dx: number; dy: numb
 const SNAP_PX = 6; // distância (px da tela) em que a capa gruda numa linha
 const EDGES = [0, 0.5, 1]; // borda inicial, centro e borda final da capa
 
-export default function Poster({ layout, items, settings, hd, selected = null, onSelect, onMove }: Props) {
+export default function Poster({ layout, items, settings, hd, selected = null, onSelect, onMove, infoState = 'ok' }: Props) {
   const shadowCss = (v: number) => (v ? `0 0 ${8 + v / 6}px rgba(0,0,0,${(v / 100) * 0.85})` : 'none');
   const pxPerMm = layout.W / paper(settings).w;
   const gapPx = (settings.gap ?? 0) * pxPerMm;
@@ -101,7 +105,11 @@ export default function Poster({ layout, items, settings, hd, selected = null, o
   return (
     <div ref={root} className="poster" style={{ width: layout.W, height: layout.H, background: marginColor(settings) }}>
       <div className="poster-inner" style={{ left: layout.inset, right: layout.inset, top: layout.insetY, bottom: layout.insetY, background: settings.background }}>
-        {layout.covers.map(c => {
+        {isSingle(settings) && items[0] && (
+          <SingleCanvas w={w} h={h} item={items[0]} settings={settings} state={infoState} scale={hd ? (150 / 25.4) / pxPerMm : undefined} />
+        )}
+        {isSingle(settings) && !items[0] && <p className="poster-empty">Adicione uma capa: o pôster mostra a nº 1 da lista.</p>}
+        {!isSingle(settings) && layout.covers.map(c => {
           const it = items[c.i];
           if (!it) return null;
           const label = `${c.i + 1}. ${it.album.name} — ${it.album.artists.join(', ')}`;
@@ -110,14 +118,16 @@ export default function Poster({ layout, items, settings, hd, selected = null, o
           const at = dragging ? center(c.i, drag.dx, drag.dy) : dropped?.i === c.i ? dropped.at : null;
           const b = coverBox(at ? { x: at.x * w - c.s / 2, y: at.y * h - c.s / 2, s: c.s } : c, gapPx);
           const angle = coverAngle(it);
+          const shape: CoverShape = it.shape ?? settings.shape ?? 'quadrado';
           const style: React.CSSProperties = {
             left: b.x, top: b.y, width: b.s, height: b.s, zIndex: 1000 - (rank[c.i] ?? c.i),
             boxShadow: shadowCss(coverShadow(settings, it)),
             ...(angle ? { transform: `rotate(${angle}deg)` } : {}),
             ...(it.opacity !== undefined && it.opacity < 100 ? { opacity: it.opacity / 100 } : {}),
-            ...(cb ? { border: `${cb.width * pxPerMm}px solid ${cb.color}`, background: cb.color } : {}),
-            ...(radiusPx ? { borderRadius: radiusPx } : {}),
+            ...(cb && shape !== 'caixa' ? { border: `${cb.width * pxPerMm}px solid ${cb.color}`, background: cb.color } : {}),
+            ...(radiusPx && shape === 'quadrado' ? { borderRadius: radiusPx } : {}),
           };
+          const shapeCls = shape === 'disco' ? ' is-disc' : shape === 'caixa' ? ' is-case' : '';
           const filter = coverFilter(settings, it);
           const imgFx: React.CSSProperties = { ...(filter !== 'none' ? { filter } : {}), ...(it.flip ? { transform: 'scaleX(-1)' } : {}) };
           const box = cropBox(it.crop);
@@ -131,13 +141,22 @@ export default function Poster({ layout, items, settings, hd, selected = null, o
               onError={e => { if (hd && e.currentTarget.src !== it.album.image) e.currentTarget.src = it.album.image; }}
             />
           );
-          if (!onSelect) return <div key={c.i} className="cover" style={style}>{img}</div>;
+          // disco: a capa recortada em círculo com miolo e brilho; caixa: o disco dentro da caixinha de acrílico
+          const overlay = <img className="disc-overlay" src={discOverlayUrl(settings.background)} alt="" draggable={false} />;
+          const body = shape === 'disco' ? <>{img}{overlay}</> : shape === 'caixa' ? (
+            <>
+              <img className="case-layer" src={caseBackUrl()} alt="" draggable={false} />
+              <span className="disc-wrap" style={{ left: `${(DISC_IN_CASE.cx - DISC_IN_CASE.d / 2) * 100}%`, top: `${(DISC_IN_CASE.cy - DISC_IN_CASE.d / 2) * 100}%`, width: `${DISC_IN_CASE.d * 100}%`, height: `${DISC_IN_CASE.d * 100}%` }}>{img}{overlay}</span>
+              <img className="case-layer" src={caseFrontUrl()} alt="" draggable={false} />
+            </>
+          ) : img;
+          if (!onSelect) return <div key={c.i} className={'cover' + shapeCls} style={style}>{body}</div>;
           const state = (selected === null ? '' : selected === c.i ? ' is-selected' : ' is-dimmed') + (dragging ? ' is-dragging' : '') + (onMove ? ' is-movable' : '');
           return (
             <button
               key={c.i}
               type="button"
-              className={'cover cover-btn' + state}
+              className={'cover cover-btn' + shapeCls + state}
               style={style}
               onClick={() => { if (justDragged.current) { justDragged.current = false; return; } onSelect(c.i); }}
               onPointerDown={e => onPointerDown(e, c.i)}
@@ -149,7 +168,7 @@ export default function Poster({ layout, items, settings, hd, selected = null, o
               aria-pressed={selected === c.i}
               aria-describedby={onMove ? 'cover-move-hint' : undefined}
             >
-              {img}
+              {body}
               <span className="cover-num">{c.i + 1}</span>
             </button>
           );
@@ -207,4 +226,36 @@ function PosterFrame({ settings, px }: { settings: Settings; px: number }) {
     style = { boxShadow: `inset 0 0 0 ${px}px ${f.color}` };
   }
   return <div className="poster-frame" aria-hidden style={style} />;
+}
+
+/** Pôster de um álbum só: desenhado no canvas pela mesma função do arquivo baixado (lib/scene.ts). */
+function SingleCanvas({ w, h, item, settings, state, scale }: { w: number; h: number; item: Item; settings: Settings; state: InfoState; scale?: number }) {
+  const ref = useRef<HTMLCanvasElement>(null);
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    let dead = false;
+    (async () => {
+      try {
+        const k = scale ?? Math.min(2, window.devicePixelRatio || 1);
+        // no /print (scale definido) a ficha é buscada aqui se o pôster ainda não a tiver salvo; no editor ela vem do Editor
+        const [cover, fonts, full] = await Promise.all([loadCoverImage(item.album.image, !!scale), loadFonts(), scale ? withInfo(item, settings.kind) : Promise.resolve(item)]);
+        const extra = settings.kind === 'disco' ? await discAssets(discHole(settings, cover), true) : {};
+        const c = ref.current;
+        if (dead || !c) return;
+        c.width = Math.round(w * k);
+        c.height = Math.round(h * k);
+        drawSingle(c.getContext('2d')!, { w: c.width, h: c.height, item: full, settings, assets: { cover, ...extra }, fonts, state });
+        setFailed(false);
+      } catch {
+        if (!dead) setFailed(true);
+      }
+    })();
+    return () => { dead = true; };
+  }, [w, h, item, settings, state, scale]);
+  return (
+    <>
+      <canvas ref={ref} className="single-canvas" style={{ width: w, height: h }} role="img" aria-label={`${item.album.name} — ${item.album.artists.join(', ')}`} />
+      {failed && <p className="poster-empty">Não consegui carregar a capa de “{item.album.name}”.</p>}
+    </>
+  );
 }

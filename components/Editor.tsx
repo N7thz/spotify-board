@@ -4,8 +4,10 @@ import Poster from './Poster';
 import CoverSearch from './CoverSearch';
 import CoverCrop from './CoverCrop';
 import PosterMenu, { type PosterMeta } from './PosterMenu';
+import KindMenu from './KindMenu';
 import { CoverListHandle, CoverListItem, CoverListRoot } from './CoverListParts';
-import type { Album, Config, Crop, Fx, Item, Orientation, PosterFormat, PresetId, Ranking, Settings, Tone } from '@/lib/types';
+import type { Album, AlbumInfo, Config, CoverShape, Crop, Fx, Item, Orientation, PosterFormat, PresetId, Ranking, Settings, Tone } from '@/lib/types';
+import { isSingle, KINDS, playerTrack, releaseText } from '@/lib/scene';
 import { DEFAULT_MAT, FRAME_STYLES, frameOn, fxIsDefault, isEdited, matOn, matStatus, TEXTURES, TONES } from '@/lib/look';
 import { canMoveLayer, computeLayout, FORMATS, paper, freezeAll, placeNew, sideFor, stackRanks, sizeName, SIZES, moveLayer, formatLabel, hdUrl, isSquare, PRESETS, SCALE } from '@/lib/layout';
 import { rangeFill } from '@/lib/range-fill';
@@ -139,6 +141,30 @@ export default function Editor({ posterId, posterName, posters, initial, ranking
     update(c => ({ items: c.items.map(loose), settings: { ...c.settings, seed: Math.floor(Math.random() * 1e6) } }),
       hadFixed() ? 'Nova arrumação sorteada: as capas saíram dos lugares fixos' : undefined);
 
+  // ---- pôster de um álbum só: ficha do álbum nº 1 (faixas, data, mais ouvida), buscada uma vez e salva no pôster ----
+  const single = isSingle(settings);
+  const first = items[0];
+  const [infoLoad, setInfoLoad] = useState<{ id: string; state: 'loading' | 'error'; msg?: string } | null>(null);
+  const fetchInfo = useCallback(async (id: string) => {
+    setInfoLoad({ id, state: 'loading' });
+    try {
+      const res = await fetch(`/api/album?id=${encodeURIComponent(id)}`);
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error);
+      const info = data as AlbumInfo;
+      setConfig(c => ({ ...c, items: c.items.map(it => (it.album.id === id ? { ...it, info } : it)) }));
+      setChanges(n => n + 1);
+      setInfoLoad(null);
+    } catch (e) {
+      setInfoLoad({ id, state: 'error', msg: e instanceof Error ? e.message : undefined });
+    }
+  }, []);
+  const needInfo = single && !!first && first.info?.albumId !== first.album.id;
+  useEffect(() => {
+    if (needInfo && infoLoad?.id !== first!.album.id) fetchInfo(first!.album.id);
+  }, [needInfo, first, infoLoad, fetchInfo]);
+  const infoState = single && first && infoLoad?.id === first.album.id ? infoLoad.state : 'ok';
+
   // ---- desfazer: some em 8 s ----
   useEffect(() => {
     if (!toast) return;
@@ -229,7 +255,9 @@ export default function Editor({ posterId, posterName, posters, initial, ranking
             {save === 'saving' ? 'Salvando…' : save === 'error' ? 'Não salvo' : changes ? `${changes} ${changes === 1 ? 'alteração não salva' : 'alterações não salvas'}` : 'Tudo salvo'}
           </p>
         </div>
-        <div className="topbar-center" role="group" aria-label="Modelo de layout">
+        <div className="topbar-center" role="group" aria-label="Tipo e modelo do pôster">
+          <KindMenu kind={settings.kind ?? 'colagem'} onChange={kind => setSettings({ kind: kind === 'colagem' ? undefined : kind })} />
+          {!single && <>
           <div className="presets-bar">
             {(Object.keys(PRESETS) as PresetId[]).map(id => (
               <button key={id} type="button" className="preset-pill" aria-pressed={settings.preset === id} onClick={() => applyPreset(id)} title={PRESETS[id].hint}>
@@ -244,6 +272,7 @@ export default function Editor({ posterId, posterName, posters, initial, ranking
           <button type="button" className="round-btn" onClick={reroll} aria-label={`Sortear outra arrumação (sorteio nº ${settings.seed})`} title="Sortear outra arrumação: as capas e os tamanhos continuam, só muda onde cada uma fica">
             <svg viewBox="0 0 16 16" aria-hidden><path d="M13.15 1.35a.75.75 0 0 1 1.06 0l1.5 1.5a.75.75 0 0 1 0 1.06l-1.5 1.5a.75.75 0 1 1-1.06-1.06l.22-.22H12a3.25 3.25 0 0 0-2.6 1.3L5.8 10.4A4.75 4.75 0 0 1 2 12.3H.75a.75.75 0 0 1 0-1.5H2a3.25 3.25 0 0 0 2.6-1.3l3.6-4.8A4.75 4.75 0 0 1 12 2.8h1.37l-.22-.22a.75.75 0 0 1 0-1.06ZM.75 3.7H2c1.5 0 2.9.7 3.8 1.9l.2.27-.94 1.25-.46-.62A3.25 3.25 0 0 0 2 5.2H.75a.75.75 0 0 1 0-1.5Zm8.2 6.68.94-1.25.46.62a3.25 3.25 0 0 0 2.6 1.3h1.37l-.22-.22a.75.75 0 1 1 1.06-1.06l1.5 1.5a.75.75 0 0 1 0 1.06l-1.5 1.5a.75.75 0 1 1-1.06-1.06l.22-.22H12c-1.5 0-2.9-.7-3.8-1.9l-.2-.27Z" /></svg>
           </button>
+          </>}
         </div>
         <div className="topbar-end">
           {accountSlot}
@@ -284,6 +313,7 @@ export default function Editor({ posterId, posterName, posters, initial, ranking
         <div className="side-body">
           {tab === 'capas' && (
             <>
+              {single && first && <p className="notice small"><span>O pôster “{KINDS.find(k => k.id === settings.kind)!.label}” mostra só a capa nº 1, <b>{first.album.name}</b>. Para mudar, arraste outra capa para o topo da lista ou selecione a nº 1 e troque. As outras continuam guardadas para a colagem.</span></p>}
               {lowCount > 0 && <p className="notice small">{lowCount} {lowCount === 1 ? 'capa só existe' : 'capas só existem'} em baixa resolução (640 px): vão sair menos nítidas na impressão.</p>}
               <CoverListRoot
                 className="items"
@@ -331,6 +361,51 @@ export default function Editor({ posterId, posterName, posters, initial, ranking
 
           {tab === 'ajustes' && (
             <div className="settings">
+              {single && (
+                <section className="settings-group" aria-labelledby="aj-single">
+                  <h3 id="aj-single" className="group-title">{KINDS.find(k => k.id === settings.kind)!.label}</h3>
+                  {settings.kind === 'player' && (() => {
+                    const t = first && playerTrack(first);
+                    const p = settings.single?.progress ?? 30;
+                    const at = t ? `${Math.floor((t.ms * p) / 100 / 60000)}:${String(Math.round(((t.ms * p) / 100 / 1000) % 60)).padStart(2, '0')}` : null;
+                    return <Range label="Ponto da música" value={p} min={0} max={100} unit="%" onChange={v => setSettings({ single: { ...settings.single, progress: v } })} hint={t ? `${at} de “${t.name}”` : undefined} />;
+                  })()}
+                  {settings.kind !== 'album' ? (
+                    <div className="field">
+                      <span className="field-label">Cor do fundo</span>
+                      <div className="row-gap">
+                        <div className="chips chips-sm" role="group" aria-label="Cor do fundo">
+                          <button type="button" className="chip" aria-pressed={!settings.single?.accent} onClick={() => setSettings({ single: { ...settings.single, accent: undefined } })}>Da capa</button>
+                          <button type="button" className="chip" aria-pressed={!!settings.single?.accent} onClick={() => setSettings({ single: { ...settings.single, accent: settings.single?.accent ?? '#7a1f1f' } })}>Escolher</button>
+                        </div>
+                        {settings.single?.accent && <input type="color" aria-label="Cor escolhida" value={settings.single.accent} onChange={e => setSettings({ single: { ...settings.single, accent: e.target.value } })} />}
+                      </div>
+                      <span className="muted small">“Da capa” tira a cor da própria capa e escurece até o texto ficar legível.</span>
+                    </div>
+                  ) : (
+                    <label className="field field-inline">
+                      <span className="field-label">Cor do papel</span>
+                      <input type="color" value={settings.single?.paper ?? '#efece6'} onChange={e => setSettings({ single: { ...settings.single, paper: e.target.value } })} />
+                    </label>
+                  )}
+                  {settings.kind !== 'disco' && first && (
+                    <div className="field">
+                      <span className="field-label">Dados do álbum</span>
+                      {infoState === 'loading' ? <span className="muted small" role="status">Buscando faixas no Spotify…</span>
+                        : infoState === 'error' ? <span className="small warn" role="alert">Não consegui buscar as faixas no Spotify{infoLoad?.msg ? ` (${infoLoad.msg})` : ''}. O pôster sai só com capa, título e artista.</span>
+                        : first.info?.albumId === first.album.id ? (
+                          <span className="muted small">
+                            {first.info.tracks.length} {first.info.tracks.length === 1 ? 'faixa' : 'faixas'}{first.info.release ? ` · ${releaseText(first.info.release)}` : ''}. Salvos no pôster.
+                            {settings.kind === 'player' && !first.info.topTrack && ' Sem dados de quanto você ouviu este álbum: mostrando a 1ª faixa.'}
+                          </span>
+                        ) : null}
+                      <button type="button" className="btn btn-sm" style={{ justifySelf: 'start' }} disabled={infoState === 'loading'} onClick={() => fetchInfo(first.album.id)}>
+                        {infoState === 'error' ? 'Tentar de novo' : 'Atualizar dados do álbum'}
+                      </button>
+                    </div>
+                  )}
+                </section>
+              )}
               <section className="settings-group" aria-labelledby="aj-poster">
                 <h3 id="aj-poster" className="group-title">Pôster</h3>
                 <label className="field">
@@ -415,8 +490,15 @@ export default function Editor({ posterId, posterName, posters, initial, ranking
                 ) : <p className="muted small">Impressa em volta do pôster, para pendurar sem moldura de verdade.</p>}
               </section>
 
-              <section className="settings-group" aria-labelledby="aj-covers">
+              {!single && <section className="settings-group" aria-labelledby="aj-covers">
                 <h3 id="aj-covers" className="group-title">Capas</h3>
+                <div className="field">
+                  <span className="field-label">Formato</span>
+                  <div className="chips chips-sm" role="group" aria-label="Formato das capas">
+                    {SHAPES.map(sh => <button key={sh.id} type="button" className="chip" aria-pressed={(settings.shape ?? 'quadrado') === sh.id} onClick={() => setSettings({ shape: sh.id === 'quadrado' ? undefined : sh.id })}>{sh.label}</button>)}
+                  </div>
+                  <span className="muted small">Capas com formato próprio (no painel da capa) não mudam.</span>
+                </div>
                 <Range label="Espaço entre capas" value={settings.gap ?? 0} min={0} max={20} unit=" mm" onChange={v => setSettings({ gap: v || undefined })} hint="Com espaço, as capas deixam de se sobrepor" />
                 <Range label="Sobreposição" value={(settings.gap ?? 0) > 0 ? 0 : settings.overlap} min={0} max={30} unit="%" onChange={v => setSettings({ overlap: v })} disabled={(settings.gap ?? 0) > 0}
                   hint={(settings.gap ?? 0) > 0 ? 'Desligada enquanto houver espaço entre as capas.' : 'Quanto cada capa avança sobre as vizinhas'} />
@@ -429,7 +511,7 @@ export default function Editor({ posterId, posterName, posters, initial, ranking
                 )}
                 <Range label="Cantos arredondados" value={settings.coverBorder?.radius ?? 0} min={0} max={20} unit=" mm" onChange={v => setSettings({ coverBorder: { color: '#ffffff', width: 0, ...settings.coverBorder, radius: v } })} />
                 <Range label="Sombra" value={settings.shadow} min={0} max={100} unit="%" onChange={v => setSettings({ shadow: v })} hint="Capas com sombra própria não mudam" />
-              </section>
+              </section>}
 
               <section className="settings-group" aria-labelledby="aj-fx">
                 <h3 id="aj-fx" className="group-title">Imagem do pôster todo</h3>
@@ -460,7 +542,7 @@ export default function Editor({ posterId, posterName, posters, initial, ranking
           {layout ? (
             <div className="stage-poster" style={{ width: layout.W * scale, height: layout.H * scale }}>
               <div style={{ transform: `scale(${scale})`, transformOrigin: '0 0' }}>
-                <Poster layout={layout} items={shown.items} settings={shown.settings} selected={selected} onSelect={selectFromPoster} onMove={moveCover} />
+                <Poster layout={layout} items={shown.items} settings={shown.settings} selected={selected} onSelect={selectFromPoster} onMove={moveCover} infoState={infoState} />
               </div>
             </div>
           ) : (
@@ -471,7 +553,13 @@ export default function Editor({ posterId, posterName, posters, initial, ranking
           )}
         </div>
         <p className="stage-info">
-          {items.length ? (
+          {single ? (
+            first ? <>
+              <span>{KINDS.find(k => k.id === settings.kind)!.label} · {first.album.name} · {matOn(settings) ? paper(settings).label : formatLabel(settings.format, isSquare(settings.format) ? 'retrato' : settings.orientation)}</span>
+              {infoState === 'loading' && settings.kind !== 'disco' && <span>Buscando faixas no Spotify…</span>}
+              {infoState === 'error' && settings.kind !== 'disco' && <span className="warn">Não consegui buscar as faixas no Spotify · <button type="button" className="link-btn" onClick={() => fetchInfo(first.album.id)}>tentar de novo</button></span>}
+            </> : <span>Pôster vazio: adicione uma capa pela busca à esquerda.</span>
+          ) : items.length ? (
             <>
               <span>{items.length} capas · {matOn(settings) ? paper(settings).label : formatLabel(settings.format, isSquare(settings.format) ? 'retrato' : settings.orientation)}{layout && ` · grade ${layout.cols}×${layout.rows}`} · {settings.preset === 'custom' ? 'personalizado' : PRESETS[settings.preset].label.toLowerCase()}, sorteio nº {settings.seed}</span>
               {pinned > 0 && (
@@ -504,7 +592,14 @@ export default function Editor({ posterId, posterName, posters, initial, ranking
                 </div>
               }
             />
-            <section className="card" aria-label="Tamanho">
+            {!single && <section className="card" aria-label="Formato">
+              <span className="card-title">Formato</span>
+              <div className="chips chips-sm" role="group" aria-label="Formato desta capa">
+                <button type="button" className="chip" aria-pressed={!sel.shape} onClick={() => setItem(selected, { shape: undefined })}>Igual ao pôster</button>
+                {SHAPES.map(sh => <button key={sh.id} type="button" className="chip" aria-pressed={sel.shape === sh.id} onClick={() => setItem(selected, { shape: sh.id })}>{sh.label}</button>)}
+              </div>
+            </section>}
+            {!single && <section className="card" aria-label="Tamanho">
               <div className="row-between">
                 <span className="card-title">Tamanho</span>
                 <output className="small tabular muted">{sizeName(sel.scale)} · {sel.scale}%</output>
@@ -528,13 +623,13 @@ export default function Editor({ posterId, posterName, posters, initial, ranking
                 />
                 <span className="hint">PP 50% · P 100% · M 200% · G 300% · GG 400%. O controle vai de 25 em 25% entre eles.</span>
               </label>
-            </section>
+            </section>}
             <section className="card" aria-label="Imagem desta capa">
               <span className="card-title">Imagem</span>
               <FxControls fx={sel.fx} onChange={fx => setItem(selected, { fx })} />
               {!fxIsDefault(settings.fx) && <span className="hint">Soma com os ajustes do pôster todo (Ajustes › Imagem).</span>}
             </section>
-            <section className="card" aria-label="Girar e espelhar">
+            {!single && <><section className="card" aria-label="Girar e espelhar">
               <span className="card-title">Girar e espelhar</span>
               <Range label="Inclinação" value={sel.tilt ?? 0} min={-15} max={15} unit="°" onChange={v => setItem(selected, { tilt: v || undefined })} />
               <div className="row-gap">
@@ -563,7 +658,7 @@ export default function Editor({ posterId, posterName, posters, initial, ranking
                 <button type="button" className="btn btn-sm" onClick={() => shiftLayer(selected, -1)} disabled={!layout || !canMoveLayer(items, layout.covers, selected, -1)}>Descer camada</button>
               </div>
               <span className="hint">Passa por cima (ou por baixo) da próxima capa que encosta nesta.</span>
-            </section>
+            </section></>}
             <div className="detail-actions">
               <button type="button" className="btn" onClick={swapSearch}>Trocar por outra</button>
               <button type="button" className="btn btn-danger" onClick={() => remove(selected)}>Remover do pôster</button>
@@ -581,6 +676,12 @@ export default function Editor({ posterId, posterName, posters, initial, ranking
     </div>
   );
 }
+
+const SHAPES: { id: CoverShape; label: string }[] = [
+  { id: 'quadrado', label: 'Quadrado' },
+  { id: 'disco', label: 'Disco' },
+  { id: 'caixa', label: 'Disco na caixa' },
+];
 
 function Range({ label, value, min, max, unit, hint, step = 1, disabled, onChange }: { label: string; value: number; min: number; max: number; unit: string; hint?: string; step?: number; disabled?: boolean; onChange: (v: number) => void }) {
   return (

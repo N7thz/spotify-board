@@ -377,3 +377,27 @@ select:disabled { opacity: .5; cursor: default; }
 .switch-knob { position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: #000; transition: translate .15s; }
 .switch[aria-checked="true"] .switch-knob { translate: 18px 0; }
 @media (prefers-reduced-motion: reduce) { .switch, .switch-knob { transition: none; } }
+
+/* ---------- capa como disco / disco na caixa de acrílico ---------- */
+.cover.is-disc, .cover.is-disc::after { border-radius: 50%; }
+.cover.is-case { background: transparent; overflow: visible; }
+.cover .disc-overlay, .cover .case-layer { position: absolute; inset: 0; pointer-events: none; }
+.cover .disc-wrap { position: absolute; border-radius: 50%; overflow: hidden; background: #222; }
+
+/* ---------- pôster de um álbum só (canvas) ---------- */
+.single-canvas { display: block; }
+.poster-empty { position: absolute; inset: 0; display: grid; place-items: center; padding: 10%; color: rgba(255,255,255,.7); font: 600 32px/1.3 var(--font); text-align: center; }
+
+/* ---------- tipo de pôster (barra do topo) ---------- */
+.kind-menu { position: relative; }
+.kind-switch { display: inline-flex; align-items: center; gap: var(--s2); height: 48px; padding: 0 var(--s4) 0 var(--s3); border: 0; border-radius: var(--pill); background: var(--raised); color: var(--ink); font-size: var(--fs-sm); font-weight: 700; white-space: nowrap; cursor: pointer; transition: background-color .15s; }
+.kind-switch:hover, .kind-switch[aria-expanded="true"] { background: var(--hover); }
+.kind-switch .chev { width: 14px; height: 14px; fill: currentColor; }
+.kind-icon { flex: none; width: 14px; height: 18px; fill: currentColor; }
+.kind-panel { width: 340px; }
+.kind-panel .poster-row { justify-content: flex-start; gap: var(--s3); }
+.kind-panel .poster-row .check { margin-left: auto; }
+.kind-panel .poster-row-text .muted { white-space: normal; }
+@media (prefers-reduced-motion: reduce) { .kind-switch { transition: none; } }
+.topbar-start .side-status { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex-shrink: 1; }
+@media (max-width: 1600px) { .has-detail .topbar-start .side-status { display: none; } }
